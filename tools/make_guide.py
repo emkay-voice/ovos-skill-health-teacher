@@ -41,7 +41,7 @@ WORDS = {
     "da": {
         "title": "Sundhedslæreren – en vejledning",
         "not_reviewed": "**Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) "
-                        "har læst teksterne igennem endnu. Læreren er udgivet som alpha – prøv den sammen med barnet.",
+                        "har læst teksterne igennem endnu. Prøv læreren sammen med barnet, og lyt med.",
         "talks": "Samtalerne",
         "talks_intro": "Hver samtale er ét emne: et par rolige sætninger, nogle små spørgsmål med to svar og en afslutning. "
                        "Herunder står alt, hvad læreren siger, i den rækkefølge det siges, med kilden under hver sætning – "
@@ -120,7 +120,7 @@ WORDS = {
     "en": {
         "title": "The Health Teacher – a guide",
         "not_reviewed": "**Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read "
-                        "the texts through yet. The teacher is out as an alpha – try it together with the child.",
+                        "the texts through yet. Try the teacher together with the child, and listen along.",
         "talks": "The talks",
         "talks_intro": "Each talk is one topic: a few calm sentences, some small questions with two answers and a close. "
                        "Below is everything the teacher says, in the order it is said, with the source under each sentence – "

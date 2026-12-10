@@ -1,10 +1,9 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Health teacher
 
-> **Alpha, not reviewed** – none of the texts have been read through by a
-> health professional (a doctor, a nurse, a health visitor or a pharmacist)
-> yet, and twelve of the fourteen languages are machine translated. It is out
-> as an alpha, marked as not reviewed here, on PyPI, in the control panel and
-> in the Emkay store: try it together with the child, and read
+> **Not reviewed by health professionals** – none of the texts have been read
+> through by a doctor, a nurse, a health visitor or a pharmacist yet, and
+> twelve of the fourteen languages are machine translated. It says so here, on
+> PyPI, in the control panel and in the Emkay store: try it together with the child, and read
 > [the guide](https://github.com/emkay-voice/ovos-skill-health-teacher/blob/main/docs/guide/README.md)
 > first. The child never hears this warning. See [Review](#review).
 
@@ -118,9 +117,9 @@ must be checked again then.
 Every text is in [review.json](https://github.com/emkay-voice/ovos-skill-health-teacher/blob/main/review.json),
 marked as not reviewed. A text counts as reviewed when it has a reviewer – a
 doctor, a nurse, a health visitor or a pharmacist – and a date. Until every
-text in every language is reviewed, only alphas go out (v0.1.0a1, …) – the
-workflow's `reviewed` job refuses anything else – and the README, PyPI, the
-control panel and the Emkay store say it isn't reviewed.
+text in every language is reviewed, the README, PyPI, the control panel and
+the Emkay store say it isn't reviewed, and the workflow's `reviewed` job
+warns on every release.
 
 `python tools/review.py --left` shows what's left. `python tools/transcript.py
 da-DK bakterier "Sofie" "6 år" …` prints a whole talk as it is said, with each

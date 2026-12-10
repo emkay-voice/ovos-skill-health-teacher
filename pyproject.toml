@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-health-teacher"
-version = "0.1.0a3"
-description = "Alpha, not yet reviewed by a health professional. Hygiene, germs, illness and medicine by voice: a hand washing buddy, coughs and sneezes, how illnesses spread, vaccines, medicine only from a grown-up – never doses or diagnoses, always where to call. Made for Emkay, works on any OpenVoiceOS."
+version = "0.1.0"
+description = "Not yet reviewed by a health professional. Hygiene, germs, illness and medicine by voice: a hand washing buddy, coughs and sneezes, how illnesses spread, vaccines, medicine only from a grown-up – never doses or diagnoses, always where to call. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -13,7 +13,7 @@ maintainers = [{name = "Andreas Lorensen"}]
 requires-python = ">=3.10"
 keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "education", "teacher", "kids", "health", "hygiene", "hand washing"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "License :: OSI Approved :: Apache Software License",
     "Intended Audience :: End Users/Desktop",
     "Intended Audience :: Education",

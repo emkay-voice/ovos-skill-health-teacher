@@ -2,7 +2,7 @@
 
 *A guide for parents, pedagogues, teachers, and those who review the texts.*
 
-> **Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read the texts through yet. The teacher is out as an alpha: try it together with the child, and listen along.
+> **Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read the texts through yet. Try the teacher together with the child, and listen along.
 
 Emkay is a voice assistant with a face. It is built on OpenVoiceOS, the open-source voice platform, and runs in a web browser on a tablet, a phone or a computer. The **Health Teacher** is one of Emkay's teachers. It has two parts. **Part A, hygiene**, is about hands, coughing and sneezing, nails, hair and towels – with a **hand washing buddy** that washes hands together with the child for 20–30 seconds, with a little song and a drawing of the hands. **Part B, illness and medicine**, is about germs, being ill, medicine and safety, the doctor and vaccines, for the older children the immune system, how illnesses spread, how vaccines work, antibiotics and a little first aid, and for teenagers and grown-ups bacteria, viruses and fungi and resistance, how medicine works and side effects, reliable health information, and chronic illnesses such as asthma, type 1 diabetes and food allergy.
 
@@ -24,7 +24,7 @@ Most of this guide is **made from the teacher itself** by `tools/make_guide.py`:
 - **Medicine only from a grown-up.** The teacher says it again and again.
 - **It never asks about the child's own illnesses** and keeps nothing about health.
 - **Not a replacement** for a doctor, a nurse or a health visitor. It can repeat and explain at home, at the child's pace.
-- **Not reviewed yet.** Until a health professional has read every text, the teacher is out only as an alpha, marked as not reviewed in the README, on PyPI, in the control panel and on its card in Emkay's store. The child never hears that warning – it is for the grown-ups.
+- **Not reviewed yet.** Until a health professional has read every text, the teacher is marked as not reviewed in the README, on PyPI, in the control panel and on its card in Emkay's store. The child never hears that warning – it is for the grown-ups.
 
 ## How this guide is built
 

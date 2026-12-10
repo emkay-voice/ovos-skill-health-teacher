@@ -1,6 +1,6 @@
 # Til jer, der gennemser teksterne
 
-Tak fordi I læser med. Sundhedslæreren er kun ude som alpha, markeret som ikke gennemset, indtil en sundhedsfaglig – en læge, en sygeplejerske, en sundhedsplejerske eller en farmaceut – har læst hver tekst igennem.
+Tak fordi I læser med. Sundhedslæreren er markeret som ikke gennemset, indtil en sundhedsfaglig – en læge, en sygeplejerske, en sundhedsplejerske eller en farmaceut – har læst hver tekst igennem.
 
 ## Hvad jeg gerne vil have, I kigger efter
 
@@ -19,7 +19,7 @@ Tak fordi I læser med. Sundhedslæreren er kun ude som alpha, markeret som ikke
 - *Gennemsynsarket* har én linje pr. tekst med en tom kolonne til bemærkninger. Skriv i PDF'en, i et regneark eller i en mail – hvad der passer jer.
 - Vil I hellere lytte end læse, kan læreren prøves på en Emkay. `python tools/transcript.py da-DK bakterier …` skriver en hel samtale ud og `python tools/transcript.py da-DK wash` håndvasken.
 
-Når en tekst er gennemset, får den jeres navn, rolle (læge, sygeplejerske, sundhedsplejerske eller farmaceut) og datoen i `review.json`. Indtil hver tekst er gennemset, udgives læreren kun som alpha – udgivelsens workflow afviser alt andet. Først derefter kommer en rigtig udgivelse.
+Når en tekst er gennemset, får den jeres navn, rolle (læge, sygeplejerske, sundhedsplejerske eller farmaceut) og datoen i `review.json`. Indtil hver tekst er gennemset, står der »ikke gennemset« i README'en, på PyPI, i kontrolpanelet og i Emkay-butikken.
 
 ## Andre sprog
 

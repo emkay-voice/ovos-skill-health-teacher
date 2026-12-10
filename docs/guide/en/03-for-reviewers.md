@@ -1,6 +1,6 @@
 # For those who review the texts
 
-Thank you for reading along. The Health Teacher is out only as an alpha, marked as not reviewed, until a health professional – a doctor, a nurse, a health visitor or a pharmacist – has read every text through.
+Thank you for reading along. The Health Teacher is marked as not reviewed until a health professional – a doctor, a nurse, a health visitor or a pharmacist – has read every text through.
 
 ## What I would like you to look for
 
@@ -19,7 +19,7 @@ Thank you for reading along. The Health Teacher is out only as an alpha, marked 
 - The *review sheet* has one line per text with an empty column for comments. Write in the PDF, in a spreadsheet or in an email – whatever suits you.
 - If you would rather listen than read, the teacher can be tried on an Emkay. `python tools/transcript.py en-US germs …` prints a whole talk and `python tools/transcript.py en-US wash` the hand washing.
 
-When a text is reviewed, it gets your name, your role (doctor, nurse, health visitor or pharmacist) and the date in `review.json`. Until every text is reviewed, the teacher is released only as an alpha – the release workflow refuses anything else. Only then does a proper release follow.
+When a text is reviewed, it gets your name, your role (doctor, nurse, health visitor or pharmacist) and the date in `review.json`. Until every text is reviewed, the README, PyPI, the control panel and the Emkay store say "not reviewed".
 
 ## Other languages
 

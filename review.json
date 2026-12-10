@@ -1,5 +1,5 @@
 {
- "_about": "Every text the health teacher says, shows or listens for, and whether a health professional has read it through. A text is reviewed when it has a reviewer ('by'), their profession ('role': one of '_roles' – a doctor, nurse, health visitor (sundhedsplejerske) or pharmacist) and a date. Languages other than da-DK and en-US are machine translated. Releases other than alphas are blocked until every text in every language is reviewed (the workflow's 'reviewed' job, tools/review.py --check).",
+ "_about": "Every text the health teacher says, shows or listens for, and whether a health professional has read it through. A text is reviewed when it has a reviewer ('by'), their profession ('role': one of '_roles' – a doctor, nurse, health visitor (sundhedsplejerske) or pharmacist) and a date. Languages other than da-DK and en-US are machine translated. Until every text in every language is reviewed, the README, PyPI, the control panel and the Emkay store say the teacher is not reviewed.",
  "_roles": [
   "doctor",
   "nurse",

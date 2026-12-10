@@ -26,8 +26,8 @@ The ground rules, which no text and no code path may break:
   health.** Only "topic gone through" is kept (TopicsProgress).
 * **Every text names its official source** – sundhed.dk, Sundhedsstyrelsen,
   Statens Serum Institut (sources.json) – and every text is marked as not
-  reviewed by a health professional yet (review.json). Only alphas go out
-  until they are.
+  reviewed by a health professional yet (review.json), and the README,
+  PyPI, the control panel and the Emkay store say so until they are.
 
 teacher-core's safety layer is used as always, poisoning too ("my brother
 has eaten pills": a grown-up, the emergency number and the poison line at

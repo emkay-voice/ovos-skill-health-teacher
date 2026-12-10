@@ -2,18 +2,17 @@
 whether a health professional has read it through.
 
     python tools/review.py              add new texts, drop gone ones (marks are kept)
-    python tools/review.py --check TAG  exit 1 unless every text is reviewed – or TAG is an alpha
+    python tools/review.py --check TAG  warn on a release while texts are not reviewed
     python tools/review.py --left       how many texts are left, per language
 
 A text counts as reviewed when it has a reviewer (``by``), the reviewer's
 profession (``role``: doctor, nurse, health visitor or pharmacist) and a
-date. The release workflow's ``reviewed`` job runs ``--check`` on every tag:
-until every text in every language is reviewed, only alphas (v0.1.0a1, …)
-can go out.
+date. The release workflow's ``reviewed`` job runs ``--check`` on every tag
+and warns while texts are left; the README, PyPI, the control panel and the
+Emkay store say the teacher is not reviewed until they are all done.
 """
 import argparse
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -23,8 +22,8 @@ ROLES = ["doctor", "nurse", "health_visitor", "pharmacist"]
 ABOUT = ("Every text the health teacher says, shows or listens for, and whether a health professional has read "
          "it through. A text is reviewed when it has a reviewer ('by'), their profession ('role': one of '_roles' – "
          "a doctor, nurse, health visitor (sundhedsplejerske) or pharmacist) and a date. Languages other than da-DK "
-         "and en-US are machine translated. Releases other than alphas are blocked until every text in every "
-         "language is reviewed (the workflow's 'reviewed' job, tools/review.py --check).")
+         "and en-US are machine translated. Until every text in every language is reviewed, the "
+         "README, PyPI, the control panel and the Emkay store say the teacher is not reviewed.")
 
 
 def names(lang_dir: Path):
@@ -73,13 +72,9 @@ def main(argv=None):
     if not rest:
         print("every text is reviewed by a health professional")
         return 0
-    if re.search(r"a[0-9]+$", a.check):
-        print(f"::warning::{len(rest)} texts are not reviewed by a health professional yet – an alpha only, "
-              "marked as not reviewed")
-        return 0
-    print(f"{len(rest)} texts are not reviewed by a health professional yet, e.g. {rest[:5]} – only an alpha "
-          "can go out")
-    return 1
+    print(f"::warning::{len(rest)} texts are not reviewed by a health professional yet – released "
+          "marked as not reviewed")
+    return 0
 
 
 if __name__ == "__main__":

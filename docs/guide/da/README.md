@@ -1,6 +1,6 @@
 # Sundhedslæreren – en vejledning
 
-> **Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) har læst teksterne igennem endnu. Læreren er udgivet som alpha – prøv den sammen med barnet.
+> **Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) har læst teksterne igennem endnu. Prøv læreren sammen med barnet, og lyt med.
 
 **[Hele vejledningen som PDF](sundhedslaereren-vejledning.pdf)**
 

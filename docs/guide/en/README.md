@@ -1,6 +1,6 @@
 # The Health Teacher – a guide
 
-> **Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read the texts through yet. The teacher is out as an alpha – try it together with the child.
+> **Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read the texts through yet. Try the teacher together with the child, and listen along.
 
 **[The whole guide as a PDF](health-teacher-guide.pdf)**
 

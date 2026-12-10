@@ -2,7 +2,7 @@
 
 *En vejledning til forældre, pædagoger, lærere og jer, der gennemser teksterne.*
 
-> **Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) har læst teksterne igennem endnu. Læreren er udgivet som alpha: prøv den sammen med barnet, og lyt med.
+> **Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) har læst teksterne igennem endnu. Prøv læreren sammen med barnet, og lyt med.
 
 Emkay er en stemmeassistent med et ansigt. Den er bygget på OpenVoiceOS, den åbne stemmeplatform, og kører i en browser på en tablet, en telefon eller en computer. **Sundhedslæreren** er en af Emkays lærere. Den har to dele. **Del A, hygiejne**, handler om hænder, hoste og nys, negle, hår og håndklæder – med en **håndvaskemakker**, der vasker hænder sammen med barnet i 20–30 sekunder, med en lille sang og en tegning af hænderne. **Del B, sygdom og medicin**, handler om bakterier og virus, at være syg, medicin og sikkerhed, lægen og vacciner, for de større børn immunforsvaret, smitte og sygdomme, hvordan vacciner virker, antibiotika og lidt førstehjælp, og for unge og voksne bakterier, virus og svampe og resistens, hvordan medicin virker og bivirkninger, pålidelig sundhedsviden og kroniske sygdomme som astma, type 1-diabetes og fødevareallergi.
 
@@ -24,7 +24,7 @@ Det meste af vejledningen er **lavet ud fra læreren selv** af `tools/make_guide
 - **Medicin kun fra en voksen.** Det siger læreren igen og igen.
 - **Den spørger aldrig til barnets egne sygdomme** og gemmer intet om helbred.
 - **Ikke en erstatning** for lægen, sygeplejersken eller sundhedsplejersken. Den kan gentage og forklare derhjemme, i barnets tempo.
-- **Ikke gennemset endnu.** Indtil en sundhedsfaglig har læst hver tekst, er læreren kun ude som alpha, markeret som ikke gennemset i README'en, på PyPI, i kontrolpanelet og på dens kort i Emkay-butikken. Barnet hører aldrig advarslen – den er til de voksne.
+- **Ikke gennemset endnu.** Indtil en sundhedsfaglig har læst hver tekst, er læreren markeret som ikke gennemset i README'en, på PyPI, i kontrolpanelet og på dens kort i Emkay-butikken. Barnet hører aldrig advarslen – den er til de voksne.
 
 ## Sådan er vejledningen bygget op
 

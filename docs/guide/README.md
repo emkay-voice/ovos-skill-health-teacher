@@ -2,7 +2,7 @@
 
 > **Not reviewed yet.** No health professional (doctor, nurse, health visitor
 > or pharmacist) has read the texts through yet. Until one has, the teacher is
-> out only as an alpha, marked as not reviewed.
+> marked as not reviewed.
 
 For parents, pedagogues, teachers – and for the health professionals who
 review the texts.
