@@ -4,7 +4,7 @@
 
 > **Ikke gennemset endnu.** Ingen sundhedsfaglig (læge, sygeplejerske, sundhedsplejerske eller farmaceut) har læst teksterne igennem endnu. Læreren er udgivet som alpha: prøv den sammen med barnet, og lyt med.
 
-Emkay er en stemmeassistent med et ansigt. Den er bygget på OpenVoiceOS, den åbne stemmeplatform, og kører i en browser på en tablet, en telefon eller en computer. **Sundhedslæreren** er en af Emkays lærere. Den har to dele. **Del A, hygiejne**, handler om hænder, hoste og nys, negle, hår og håndklæder – med en **håndvaskemakker**, der vasker hænder sammen med barnet i 20–30 sekunder, med en lille sang og en tegning af hænderne. **Del B, sygdom og medicin**, handler om bakterier og virus, at være syg, medicin og sikkerhed, lægen og vacciner, og for de større børn immunforsvaret, smitte og sygdomme, hvordan vacciner virker, antibiotika og lidt førstehjælp.
+Emkay er en stemmeassistent med et ansigt. Den er bygget på OpenVoiceOS, den åbne stemmeplatform, og kører i en browser på en tablet, en telefon eller en computer. **Sundhedslæreren** er en af Emkays lærere. Den har to dele. **Del A, hygiejne**, handler om hænder, hoste og nys, negle, hår og håndklæder – med en **håndvaskemakker**, der vasker hænder sammen med barnet i 20–30 sekunder, med en lille sang og en tegning af hænderne. **Del B, sygdom og medicin**, handler om bakterier og virus, at være syg, medicin og sikkerhed, lægen og vacciner, for de større børn immunforsvaret, smitte og sygdomme, hvordan vacciner virker, antibiotika og lidt førstehjælp, og for unge og voksne bakterier, virus og svampe og resistens, hvordan medicin virker og bivirkninger, pålidelig sundhedsviden og kroniske sygdomme som astma, type 1-diabetes og fødevareallergi.
 
 Det meste af vejledningen er **lavet ud fra læreren selv** af `tools/make_guide.py`: hver sætning, hvert spørgsmål, hver forklaring, hvert nummer, man kan ringe til, og hver kilde. Det, du læser, er præcis det, læreren siger. Når en tekst ændres, laves vejledningen igen.
 
@@ -13,7 +13,7 @@ Det meste af vejledningen er **lavet ud fra læreren selv** af `tools/make_guide
 - **Samtaler – og en makker ved vasken.** Hver samtale er et par korte sætninger, nogle små spørgsmål med to svar og en afslutning. Håndvaskemakkeren tager ét lille skridt ad gangen.
 - **En kilde til hver sætning.** Alt om sundhed bygger på officielle danske kilder: sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Kilden står under sætningen på skærmen, mens den bliver sagt.
 - **Altid hvor man ringer.** Hver samtale i del B slutter med, hvor man ringer: egen læge, lægevagten og alarmnummeret – ud fra landet i Emkays placering, hvert nummer med kilde og den dag, det er tjekket.
-- **To niveauer.** Niveau 1 til ca. 4–8 år (hygiejne og første del af B), niveau 2 til ca. 8–12 år.
+- **Tre niveauer.** Niveau 1 til ca. 4–8 år (hygiejne og første del af B), niveau 2 til ca. 8–12 år og niveau 3 til ca. 13 år og op – også voksne.
 - **På 14 sprog.** Dansk og engelsk er skrevet i hånden. De andre er maskinoversat og bygger indtil videre på de danske kilder.
 - **På enheden.** Alt kører på enheden. Kun *emne gennemgået* gemmes – intet om helbred.
 

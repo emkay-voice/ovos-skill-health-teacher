@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Husk: medisin bare fra en voksen, og spørsmål om medisin til apoteket eller legen."
  ],
+ "close_medicine_body_1": [
+  "Hvor mye medisin man skal ta, står på pakningen eller resepten. Apoteket eller legen kan svare på spørsmål om medisin."
+ ],
  "close_medicine_safety_1": [
   "Hvor mye medisin man skal ta, står på pakningen eller resepten. Apoteket eller legen kan svare på spørsmål om medisin."
  ],
  "hint_being_sick": [
   "Tenk på hva kroppen trenger for å bli frisk."
+ ],
+ "hint_chronic": [
+  "Tenk på hva som hjelper vennen din."
  ],
  "hint_clean": [
   "Tenk på hvor bakterier kan gjemme seg."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Tenk på hvor skitt kan gjemme seg."
  ],
+ "hint_health_info": [
+  "Tenk på hvem som har skrevet det."
+ ],
  "hint_immune": [
   "Kroppen har sine egne forsvarere."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotika virker på bakterier."
  ],
+ "hint_medicine_body": [
+  "Når man er i tvil om medisin, spør man legen eller apoteket."
+ ],
  "hint_medicine_safety": [
   "Medisin får man bare av en voksen."
+ ],
+ "hint_microbes": [
+  "Antibiotika virker bare på bakterier."
  ],
  "hint_sneeze": [
   "Tenk på hva hånden tar på etterpå."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "han er ferdig"
  ],
+ "opt_back_pharmacy": [
+  "levere den på apoteket"
+ ],
  "opt_bacteria": [
   "bakterie"
  ],
+ "opt_bare_feet": [
+  "der man går barbeint"
+ ],
  "opt_be_quiet": [
   "man skal være stille"
+ ],
+ "opt_body_itself": [
+  "kroppen lager det selv"
  ],
  "opt_broken": [
   "immunforsvaret er ødelagt"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "den kommer bare av seg selv"
  ],
+ "opt_call_and_pen": [
+  "ringe og bruke adrenalinpennen"
+ ],
  "opt_call_emergency": [
   "ringe etter hjelp"
  ],
  "opt_can_see": [
   "ja"
+ ],
+ "opt_change_self": [
+  "endre det selv"
+ ],
+ "opt_check_first": [
+  "sjekke det først"
+ ],
+ "opt_check_food": [
+  "sjekke maten sammen med ham"
  ],
  "opt_clean_plaster": [
   "vaske det rent og sette på et plaster"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "forsvarer kroppen"
  ],
+ "opt_doctors_page": [
+  "en side skrevet av leger"
+ ],
+ "opt_drowsy": [
+  "at den kan gjøre deg døsig"
+ ],
  "opt_eat_now": [
   "spise med en gang"
  ],
  "opt_expensive": [
   "de er dyre"
+ ],
+ "opt_extra_strong": [
+  "at den er ekstra sterk"
  ],
  "opt_fact": [
   "fakta"
@@ -128,11 +173,20 @@
  "opt_false": [
   "usant"
  ],
+ "opt_finish_course": [
+  "gjøre ferdig kuren"
+ ],
  "opt_free": [
   "de er gratis"
  ],
+ "opt_from_outside": [
+  "utenfra"
+ ],
  "opt_get_grownup": [
   "hente en voksen"
+ ],
+ "opt_give_anything": [
+  "gi ham hva som helst"
  ],
  "opt_go_anyway": [
   "gå på skolen likevel"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "det står hvordan den skal brukes"
  ],
+ "opt_in_bin": [
+  "kaste den i søpla"
+ ],
  "opt_in_hand": [
   "i hånden"
+ ],
+ "opt_in_leaflet": [
+  "i pakningsvedlegget"
  ],
  "opt_in_sleeve": [
   "i ermet"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "si nei takk og si det til en voksen"
  ],
+ "opt_on_social": [
+  "på sosiale medier"
+ ],
  "opt_palms_enough": [
   "håndflatene holder"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "løpe rundt hele dagen"
  ],
+ "opt_sales_page": [
+  "en side som selger en mirakelkur"
+ ],
+ "opt_share_now": [
+  "dele det med en gang"
+ ],
  "opt_share_ok": [
   "ta tabletten"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "være hjemme"
  ],
+ "opt_stop_early": [
+  "slutte nå"
+ ],
+ "opt_talk_doctor": [
+  "snakke med legen"
+ ],
  "opt_tell_grownup": [
   "si det til en voksen"
+ ],
+ "opt_the_bacteria": [
+  "bakteriene"
+ ],
+ "opt_the_person": [
+  "mennesket"
+ ],
+ "opt_through_air": [
+  "gjennom lufta"
  ],
  "opt_too_small": [
   "nei, det er for lite"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "lunkent vann og hente en voksen"
  ],
- "poison_emergency": [
-  "Har noen det dårlig, eller går de ikke an å vekke, ring {emergency} nå."
- ],
- "poison_heard": [
-  "Fint at du sier det. Hent en voksen med en gang."
- ],
- "poison_line": [
-  "Den voksne kan ringe {poison} på {poison_number}. De vet hva man skal gjøre."
- ],
- "poison_no_line": [
-  "Den voksne kan ringe legen og fortelle hva som har skjedd."
- ],
  "progress_none": [
   "Vi har ikke gått gjennom noe om helse ennå, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofie har pusset nesen. Hva nå – vaske hendene, eller leke videre?"
  ],
+ "q_allergy_shock": [
+  "Venninnen din har nøtteallergi, og etter et kakestykke hovner hun opp og får ikke puste ordentlig. Hva gjør man – ringer {emergency} og bruker adrenalinpennen hennes, eller venter og ser?"
+ ],
  "q_antibiotics_cold": [
   "Myte eller fakta: antibiotika hjelper mot forkjølelse."
+ ],
+ "q_antibiotics_more": [
+  "Sant eller usant: jo mer antibiotika et samfunn bruker, jo flere resistente bakterier finnes det."
  ],
  "q_ask_doctor": [
   "Kan man stille legen spørsmål, eller skal man være stille?"
  ],
  "q_ask_who": [
   "Hvem kan svare på hvor mye medisin man skal ta – apoteket eller legen, eller en venn?"
+ ],
+ "q_asthma_sport": [
+  "Myte eller fakta: barn med astma skal holde seg unna idrett."
  ],
  "q_before_food": [
   "Ida har lekt i hagen, og nå er det mat. Skal hun vaske hendene først, eller spise med en gang?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke er forkjølet. Hva hjelper kroppen best – hvile og noe å drikke, eller å løpe rundt hele dagen?"
  ],
+ "q_finish_course": [
+  "Mads har tatt antibiotika i noen dager og har det bra igjen. Skal han gjøre ferdig kuren slik legen sa, eller slutte nå?"
+ ],
  "q_forgotten_spots": [
   "Noah vasker bare innsiden av hendene. Har han glemt tomlene og mellom fingrene, eller er han ferdig?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Freja har vondt i hodet. Venninnen hennes sier: «Du kan få en av tablettene mine.» Skal Freja si nei takk og si det til en voksen, eller ta tabletten?"
  ],
+ "q_fungus_spread": [
+  "Hvor smitter fotsopp oftest – der man går barbeint, som i garderoben, eller gjennom lufta?"
+ ],
  "q_germs_see": [
   "Kan man se et virus med øynene? Nei, det er for lite – eller ja?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Sant eller usant: alle bakterier er farlige."
+ ],
+ "q_insulin_from": [
+  "Ved diabetes type 1 – hvor kommer insulinet fra: utenfra med sprøyter eller en pumpe, eller lager kroppen det selv?"
+ ],
+ "q_leaflet": [
+  "Hvor kan man lese om bivirkningene til en medisin – i pakningsvedlegget eller på sosiale medier?"
  ],
  "q_lice_dirty": [
   "Sant eller usant: man får bare lus hvis man er skitten."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clara har skitt under neglene. Skal hun vaske fingertuppene også, eller holder det med håndflatene?"
  ],
+ "q_old_medicine": [
+  "Hva gjør man med gammel medisin – leverer den på apoteket eller kaster den i søpla?"
+ ],
  "q_own_towel": [
   "I klasserommet henger det ett stort håndkle som alle bruker. Er et rent håndkle til hver bedre, eller er det store fint?"
+ ],
+ "q_party_food": [
+  "Jonas har melkeallergi. På festen – skal man sjekke maten sammen med ham, eller bare gi ham hva som helst?"
  ],
  "q_read_package": [
   "Hvorfor leser den voksne pakningen før man får medisin – fordi det står hvordan den skal brukes, eller fordi den ser fin ut?"
  ],
+ "q_resistant_who": [
+  "Hvem blir resistent mot antibiotika – bakteriene eller mennesket?"
+ ],
+ "q_ringworm": [
+  "Myte eller fakta: ringorm skyldes ormer."
+ ],
+ "q_share_claim": [
+  "Emma ser en video med et overraskende helseråd. Skal hun sjekke det et pålitelig sted først, eller dele det med en gang?"
+ ],
  "q_sick_home": [
   "Malte har feber og har det dårlig. Skal han være hjemme, eller gå på skolen likevel?"
+ ],
+ "q_side_effect": [
+  "Ida tror den nye medisinen hennes gir henne en bivirkning. Hva er det lure neste steget – snakke med legen, eller selv endre hvordan hun tar den?"
  ],
  "q_small_cut": [
   "Sebastian har fått et lite skrubbsår på kneet. Hva er det lure neste steget – vaske det rent og sette på et plaster, eller la jorda være igjen?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "Når det går omgangssyke – skal man vaske hendene med såpe og vann, eller holder det med antibac?"
  ],
+ "q_t1_sweets": [
+  "Myte eller fakta: diabetes type 1 kommer av å spise for mye godteri."
+ ],
  "q_tell_grownup": [
   "Oscar har vondt i magen og har det dårlig. Skal han si det til en voksen, eller holde det for seg selv?"
+ ],
+ "q_triangle": [
+  "Hva betyr en rød varseltrekant på en medisinpakning – at medisinen kan gjøre deg døsig, eller at den er ekstra sterk?"
  ],
  "q_vaccine_free": [
   "Hva koster barnevaksinene i Danmark – de er gratis, eller de er dyre?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Hvem kan gi deg medisin – en voksen, eller kan du ta den selv?"
+ ],
+ "q_who_wrote": [
+  "Hvor er det best å sjekke en påstand om helse – på en side skrevet av leger som ikke selger noe, eller på en side som selger en mirakelkur?"
  ],
  "qa_antibiotics_cold": [
   "Nei. Antibiotika virker ikke mot forkjølelse, for forkjølelse skyldes virus. Den går over av seg selv. Det skriver danske sundhed.dk."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "Når man har pusset nesen, vasker man hendene. Da blir ikke viruset sittende på dem."
  ],
+ "step_why_allergy_shock": [
+  "Ringer {emergency} og bruker adrenalinpennen. Allergisk sjokk er livsfarlig og må behandles med en gang."
+ ],
  "step_why_antibiotics_cold": [
   "Myte. Forkjølelse skyldes virus, og antibiotika virker ikke mot virus."
+ ],
+ "step_why_antibiotics_more": [
+  "Sant. Derfor bruker man bare antibiotika når det trengs."
  ],
  "step_why_ask_doctor": [
   "Man kan alltid spørre legen hva som skal skje, og hvorfor."
  ],
  "step_why_ask_who": [
   "Apoteket eller legen. Det står også på pakningen eller resepten."
+ ],
+ "step_why_asthma_sport": [
+  "Myte. Barn og unge med astma skal være fysisk aktive akkurat som alle andre."
  ],
  "step_why_before_food": [
   "Før man spiser, vasker man hendene – særlig når man har lekt ute. Da havner ikke skitt og bakterier i maten."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Hvile og noe å drikke. Da kan kroppen bruke kreftene på å bli frisk."
  ],
+ "step_why_finish_course": [
+  "Gjøre ferdig kuren slik legen sa – også selv om man føler seg frisk."
+ ],
  "step_why_forgotten_spots": [
   "Tomlene, mellom fingrene og fingertuppene blir ofte glemt. Såpen må nå alle sammen."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Nei takk, og si det til en voksen. Man tar aldri andres medisin."
  ],
+ "step_why_fungus_spread": [
+  "Der man går barbeint. Fotsopp smitter med hudflak, ikke gjennom lufta."
+ ],
  "step_why_germs_see": [
   "Nei. Bakterier og virus er altfor små til å se."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Usant. Mange bakterier er gode og bor i oss hele tiden. Bare noen få gjør oss syke."
+ ],
+ "step_why_insulin_from": [
+  "Utenfra. Ved diabetes type 1 kan ikke kroppen lage insulin selv."
+ ],
+ "step_why_leaflet": [
+  "I pakningsvedlegget som følger med medisinen. Man kan også spørre på apoteket."
  ],
  "step_why_lice_dirty": [
   "Usant. Alle kan få lus, og vanlig sjampo vasker dem ikke bort. Lus har ingenting med skitt å gjøre."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Fingertuppene og neglene også. Det er der skitten gjemmer seg."
  ],
+ "step_why_old_medicine": [
+  "Leverer den på apoteket."
+ ],
  "step_why_own_towel": [
   "Et rent håndkle til hver er best. Et håndkle som mange bruker, kan spre bakterier."
+ ],
+ "step_why_party_food": [
+  "Sjekke maten sammen med ham. Da får han ikke noe han ikke tåler."
  ],
  "step_why_read_package": [
   "Fordi det står hvordan medisinen skal brukes. Det gjør man alltid først."
  ],
+ "step_why_resistant_who": [
+  "Bakteriene. En resistent bakterie blir ikke drept av det antibiotikumet, så det kan ikke lenger brukes mot den."
+ ],
+ "step_why_ringworm": [
+  "Myte. Ringorm er en soppinfeksjon i huden – den har ingenting med ormer å gjøre."
+ ],
+ "step_why_share_claim": [
+  "Sjekke det først. Da sprer hun ikke noe som er feil."
+ ],
  "step_why_sick_home": [
   "Når man er syk, er man hjemme til man er frisk igjen. Det er bra for en selv – og de andre blir ikke smittet."
+ ],
+ "step_why_side_effect": [
+  "Snakke med legen. Man endrer ikke selv hvordan man tar medisinen."
  ],
  "step_why_small_cut": [
   "Vaske det rent og sette på et plaster. Da kommer ikke bakteriene inn."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Såpe og vann. Ved omgangssyke er ikke antibac alene nok."
  ],
+ "step_why_t1_sweets": [
+  "Myte. Ved diabetes type 1 blir cellene i bukspyttkjertelen som lager insulin, ødelagt."
+ ],
  "step_why_tell_grownup": [
   "Si det til en voksen. Den voksne kan passe på ham og finne ut om de skal ringe legen."
+ ],
+ "step_why_triangle": [
+  "At den kan gjøre deg døsig og gi langsommere reaksjoner. Det må man tenke på før man kjører."
  ],
  "step_why_vaccine_free": [
   "De er gratis. Barnevaksinasjonsprogrammet er et tilbud til alle barn."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "En voksen. Medisin får man bare av en voksen."
  ],
+ "step_why_who_wrote": [
+  "På en side skrevet av leger som ikke selger noe – for eksempel pasienthåndboka på sundhed.dk."
+ ],
  "subject": [
   "helse"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Takk for at du snakket med meg, {name}."
+ ],
+ "talk_chronic_1": [
+  "En kronisk sykdom er en sykdom man har lenge – ofte hele livet. Astma er den vanligste kroniske sykdommen hos barn."
+ ],
+ "talk_chronic_2": [
+  "Ved astma er luftveiene irriterte og blir trange. Det gir hoste, særlig om natten og når man anstrenger seg, og noen ganger tung pust. Medisinen pustes som regel inn."
+ ],
+ "talk_chronic_3": [
+  "Barn og unge med astma skal være fysisk aktive akkurat som alle andre."
+ ],
+ "talk_chronic_4": [
+  "Ved diabetes type 1 kan ikke kroppen lage insulin selv. Insulinet gis utenfra med sprøyter eller en pumpe, og man måler blodsukkeret flere ganger om dagen."
+ ],
+ "talk_chronic_5": [
+  "Matallergi betyr at kroppen reagerer på en bestemt type mat, for eksempel melk, egg, peanøtter eller nøtter. Mange barn vokser det av seg."
+ ],
+ "talk_chronic_6": [
+  "Allergisk sjokk er livsfarlig og kommer i løpet av få minutter. Ring {emergency} med en gang, og har personen en adrenalinpenn, skal den brukes."
+ ],
+ "talk_chronic_7": [
+  "Familie og venner bør kjenne tegnene. En god venn spør hvordan man kan hjelpe, husker hva den andre ikke tåler, og henter raskt en voksen hvis noe er galt."
  ],
  "talk_clean_1": [
   "Under neglene kan skitt gjemme seg. Derfor vasker man også fingertuppene og neglene når man vasker hendene."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "Såpen skal gnis inn i 15 til 20 sekunder – like lenge som en liten sang. Så skyller man av såpen og tørker hendene."
  ],
+ "talk_health_info_1": [
+  "På internett og sosiale medier står det mye om helse – noe er riktig, og noe er feil."
+ ],
+ "talk_health_info_2": [
+  "Spør deg selv: hvem har skrevet det, hva vet de om det, og vil de selge meg noe?"
+ ],
+ "talk_health_info_3": [
+  "Patienthåndbogen, pasienthåndboka på danske sundhed.dk, er laget av leger, er gratis for alle og betalt av det offentlige – den selger ingenting."
+ ],
+ "talk_health_info_4": [
+  "Når det gjelder medisin, er pakningsvedlegget og apoteket gode steder å få svar."
+ ],
+ "talk_health_info_5": [
+  "Høres noe for godt ut til å være sant, så sjekk det et sted du kan stole på, eller spør en lege."
+ ],
  "talk_immune_1": [
   "Kroppen har sitt eget forsvar mot bakterier og virus. Det heter immunforsvaret."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Medisin får man bare av en voksen, og den står der små barn ikke når den."
  ],
+ "talk_medicine_body_1": [
+  "Medisin trenger litt tid i kroppen før den begynner å virke – og hvor lang tid er forskjellig fra medisin til medisin."
+ ],
+ "talk_medicine_body_2": [
+  "Medisin kan gi bivirkninger: virkninger man ikke ønsker, i tillegg til den man tar medisinen for. Man kan lese om dem i pakningsvedlegget som følger med medisinen."
+ ],
+ "talk_medicine_body_3": [
+  "Tror man at man har en bivirkning, skal man snakke med legen sin – og ikke selv endre hvordan man tar medisinen."
+ ],
+ "talk_medicine_body_4": [
+  "Noe medisin må ikke tas sammen med annen medisin – heller ikke med medisin man kan kjøpe uten resept. Spør legen eller apoteket først."
+ ],
+ "talk_medicine_body_5": [
+  "En rød varseltrekant på pakningen betyr at medisinen kan gjøre deg døsig og gi langsommere reaksjoner. Det må man tenke på før man kjører."
+ ],
+ "talk_medicine_body_6": [
+  "Man tar aldri andres medisin eller medisin etter utløpsdatoen, og gammel medisin leverer man på apoteket."
+ ],
  "talk_medicine_safety_1": [
   "Medisin kan hjelpe når man er syk. Men feil medisin kan være farlig."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Medisin skal stå der små barn ikke når den."
+ ],
+ "talk_microbes_1": [
+  "Mikroorganismer finnes i flere slag: bakterier, virus og sopp. Antibiotika virker bare mot bakterier – ikke mot virus."
+ ],
+ "talk_microbes_2": [
+  "Sopp kan gi infeksjoner i huden og neglene. Fotsopp er den vanligste – omtrent hver tiende har det."
+ ],
+ "talk_microbes_3": [
+  "Fotsopp smitter med små hudflak der man går barbeint. Man forebygger det ved å tørke godt mellom tærne etter dusjen og bruke luftige sko."
+ ],
+ "talk_microbes_4": [
+  "Bakterier kan endre genene sine så et antibiotikum ikke lenger virker på dem. Det heter resistens – det er bakteriene som blir resistente, ikke mennesket."
+ ],
+ "talk_microbes_5": [
+  "Jo mer antibiotika et samfunn bruker, jo flere resistente bakterier blir det. Derfor gir legen bare antibiotika når det trengs."
+ ],
+ "talk_microbes_6": [
+  "Har man begynt på en antibiotikakur, skal den gjøres helt ferdig slik legen har sagt – også selv om man føler seg frisk."
  ],
  "talk_sneeze_1": [
   "Når man hoster og nyser, kommer det ut små dråper. I dem kan det være virus som smitter."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "å være syk"
  ],
+ "topic_chronic": [
+  "kroniske sykdommer"
+ ],
  "topic_clean": [
   "negler, hår og håndklær"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "hender og håndvask"
  ],
+ "topic_health_info": [
+  "pålitelig helsekunnskap"
+ ],
  "topic_immune": [
   "immunforsvaret"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "medisin og antibiotika"
  ],
+ "topic_medicine_body": [
+  "hvordan medisin virker"
+ ],
  "topic_medicine_safety": [
   "medisin og sikkerhet"
+ ],
+ "topic_microbes": [
+  "bakterier, virus og sopp"
  ],
  "topic_sneeze": [
   "hoste og nysing"

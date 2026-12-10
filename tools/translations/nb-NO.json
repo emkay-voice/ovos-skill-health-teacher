@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Medisin får man bare av en voksen.",
 "hint_sneeze": "Tenk på hva hånden tar på etterpå.",
 "hint_vaccines": "En vaksine lærer kroppen noe.",
-"poison_emergency": "Har noen det dårlig, eller går de ikke an å vekke, ring {emergency} nå.",
-"poison_heard": "Fint at du sier det. Hent en voksen med en gang.",
-"poison_line": "Den voksne kan ringe {poison} på {poison_number}. De vet hva man skal gjøre.",
-"poison_no_line": "Den voksne kan ringe legen og fortelle hva som har skjedd.",
 "progress_none": "Vi har ikke gått gjennom noe om helse ennå, {name}.",
 "progress_talked": "{name} og jeg har gått gjennom {topics}.",
 "q_after_nose": "Sofie har pusset nesen. Hva nå – vaske hendene, eller leke videre?",
@@ -195,100 +191,717 @@
 "wash_thumbs": "Ta rundt tommelen og vri den rundt.",
 "wash_title": "Håndvask",
 "wash_wet": "Hendene i vannet – plask, plask, plask!",
-"wash_wrists": "Rundt håndleddet – det glemmer mange."
+"wash_wrists": "Rundt håndleddet – det glemmer mange.",
+"topic_microbes": "bakterier, virus og sopp",
+"topic_medicine_body": "hvordan medisin virker",
+"topic_health_info": "pålitelig helsekunnskap",
+"topic_chronic": "kroniske sykdommer",
+"talk_microbes_1": "Mikroorganismer finnes i flere slag: bakterier, virus og sopp. Antibiotika virker bare mot bakterier – ikke mot virus.",
+"talk_microbes_2": "Sopp kan gi infeksjoner i huden og neglene. Fotsopp er den vanligste – omtrent hver tiende har det.",
+"talk_microbes_3": "Fotsopp smitter med små hudflak der man går barbeint. Man forebygger det ved å tørke godt mellom tærne etter dusjen og bruke luftige sko.",
+"talk_microbes_4": "Bakterier kan endre genene sine så et antibiotikum ikke lenger virker på dem. Det heter resistens – det er bakteriene som blir resistente, ikke mennesket.",
+"talk_microbes_5": "Jo mer antibiotika et samfunn bruker, jo flere resistente bakterier blir det. Derfor gir legen bare antibiotika når det trengs.",
+"talk_microbes_6": "Har man begynt på en antibiotikakur, skal den gjøres helt ferdig slik legen har sagt – også selv om man føler seg frisk.",
+"q_fungus_spread": "Hvor smitter fotsopp oftest – der man går barbeint, som i garderoben, eller gjennom lufta?",
+"step_why_fungus_spread": "Der man går barbeint. Fotsopp smitter med hudflak, ikke gjennom lufta.",
+"q_resistant_who": "Hvem blir resistent mot antibiotika – bakteriene eller mennesket?",
+"step_why_resistant_who": "Bakteriene. En resistent bakterie blir ikke drept av det antibiotikumet, så det kan ikke lenger brukes mot den.",
+"q_antibiotics_more": "Sant eller usant: jo mer antibiotika et samfunn bruker, jo flere resistente bakterier finnes det.",
+"step_why_antibiotics_more": "Sant. Derfor bruker man bare antibiotika når det trengs.",
+"q_finish_course": "Mads har tatt antibiotika i noen dager og har det bra igjen. Skal han gjøre ferdig kuren slik legen sa, eller slutte nå?",
+"step_why_finish_course": "Gjøre ferdig kuren slik legen sa – også selv om man føler seg frisk.",
+"hint_microbes": "Antibiotika virker bare på bakterier.",
+"talk_medicine_body_1": "Medisin trenger litt tid i kroppen før den begynner å virke – og hvor lang tid er forskjellig fra medisin til medisin.",
+"talk_medicine_body_2": "Medisin kan gi bivirkninger: virkninger man ikke ønsker, i tillegg til den man tar medisinen for. Man kan lese om dem i pakningsvedlegget som følger med medisinen.",
+"talk_medicine_body_3": "Tror man at man har en bivirkning, skal man snakke med legen sin – og ikke selv endre hvordan man tar medisinen.",
+"talk_medicine_body_4": "Noe medisin må ikke tas sammen med annen medisin – heller ikke med medisin man kan kjøpe uten resept. Spør legen eller apoteket først.",
+"talk_medicine_body_5": "En rød varseltrekant på pakningen betyr at medisinen kan gjøre deg døsig og gi langsommere reaksjoner. Det må man tenke på før man kjører.",
+"talk_medicine_body_6": "Man tar aldri andres medisin eller medisin etter utløpsdatoen, og gammel medisin leverer man på apoteket.",
+"q_leaflet": "Hvor kan man lese om bivirkningene til en medisin – i pakningsvedlegget eller på sosiale medier?",
+"step_why_leaflet": "I pakningsvedlegget som følger med medisinen. Man kan også spørre på apoteket.",
+"q_side_effect": "Ida tror den nye medisinen hennes gir henne en bivirkning. Hva er det lure neste steget – snakke med legen, eller selv endre hvordan hun tar den?",
+"step_why_side_effect": "Snakke med legen. Man endrer ikke selv hvordan man tar medisinen.",
+"q_triangle": "Hva betyr en rød varseltrekant på en medisinpakning – at medisinen kan gjøre deg døsig, eller at den er ekstra sterk?",
+"step_why_triangle": "At den kan gjøre deg døsig og gi langsommere reaksjoner. Det må man tenke på før man kjører.",
+"q_old_medicine": "Hva gjør man med gammel medisin – leverer den på apoteket eller kaster den i søpla?",
+"step_why_old_medicine": "Leverer den på apoteket.",
+"hint_medicine_body": "Når man er i tvil om medisin, spør man legen eller apoteket.",
+"close_medicine_body_1": "Hvor mye medisin man skal ta, står på pakningen eller resepten. Apoteket eller legen kan svare på spørsmål om medisin.",
+"talk_health_info_1": "På internett og sosiale medier står det mye om helse – noe er riktig, og noe er feil.",
+"talk_health_info_2": "Spør deg selv: hvem har skrevet det, hva vet de om det, og vil de selge meg noe?",
+"talk_health_info_3": "Patienthåndbogen, pasienthåndboka på danske sundhed.dk, er laget av leger, er gratis for alle og betalt av det offentlige – den selger ingenting.",
+"talk_health_info_4": "Når det gjelder medisin, er pakningsvedlegget og apoteket gode steder å få svar.",
+"talk_health_info_5": "Høres noe for godt ut til å være sant, så sjekk det et sted du kan stole på, eller spør en lege.",
+"q_ringworm": "Myte eller fakta: ringorm skyldes ormer.",
+"step_why_ringworm": "Myte. Ringorm er en soppinfeksjon i huden – den har ingenting med ormer å gjøre.",
+"q_t1_sweets": "Myte eller fakta: diabetes type 1 kommer av å spise for mye godteri.",
+"step_why_t1_sweets": "Myte. Ved diabetes type 1 blir cellene i bukspyttkjertelen som lager insulin, ødelagt.",
+"q_who_wrote": "Hvor er det best å sjekke en påstand om helse – på en side skrevet av leger som ikke selger noe, eller på en side som selger en mirakelkur?",
+"step_why_who_wrote": "På en side skrevet av leger som ikke selger noe – for eksempel pasienthåndboka på sundhed.dk.",
+"q_share_claim": "Emma ser en video med et overraskende helseråd. Skal hun sjekke det et pålitelig sted først, eller dele det med en gang?",
+"step_why_share_claim": "Sjekke det først. Da sprer hun ikke noe som er feil.",
+"hint_health_info": "Tenk på hvem som har skrevet det.",
+"talk_chronic_1": "En kronisk sykdom er en sykdom man har lenge – ofte hele livet. Astma er den vanligste kroniske sykdommen hos barn.",
+"talk_chronic_2": "Ved astma er luftveiene irriterte og blir trange. Det gir hoste, særlig om natten og når man anstrenger seg, og noen ganger tung pust. Medisinen pustes som regel inn.",
+"talk_chronic_3": "Barn og unge med astma skal være fysisk aktive akkurat som alle andre.",
+"talk_chronic_4": "Ved diabetes type 1 kan ikke kroppen lage insulin selv. Insulinet gis utenfra med sprøyter eller en pumpe, og man måler blodsukkeret flere ganger om dagen.",
+"talk_chronic_5": "Matallergi betyr at kroppen reagerer på en bestemt type mat, for eksempel melk, egg, peanøtter eller nøtter. Mange barn vokser det av seg.",
+"talk_chronic_6": "Allergisk sjokk er livsfarlig og kommer i løpet av få minutter. Ring {emergency} med en gang, og har personen en adrenalinpenn, skal den brukes.",
+"talk_chronic_7": "Familie og venner bør kjenne tegnene. En god venn spør hvordan man kan hjelpe, husker hva den andre ikke tåler, og henter raskt en voksen hvis noe er galt.",
+"q_asthma_sport": "Myte eller fakta: barn med astma skal holde seg unna idrett.",
+"step_why_asthma_sport": "Myte. Barn og unge med astma skal være fysisk aktive akkurat som alle andre.",
+"q_allergy_shock": "Venninnen din har nøtteallergi, og etter et kakestykke hovner hun opp og får ikke puste ordentlig. Hva gjør man – ringer {emergency} og bruker adrenalinpennen hennes, eller venter og ser?",
+"step_why_allergy_shock": "Ringer {emergency} og bruker adrenalinpennen. Allergisk sjokk er livsfarlig og må behandles med en gang.",
+"q_insulin_from": "Ved diabetes type 1 – hvor kommer insulinet fra: utenfra med sprøyter eller en pumpe, eller lager kroppen det selv?",
+"step_why_insulin_from": "Utenfra. Ved diabetes type 1 kan ikke kroppen lage insulin selv.",
+"q_party_food": "Jonas har melkeallergi. På festen – skal man sjekke maten sammen med ham, eller bare gi ham hva som helst?",
+"step_why_party_food": "Sjekke maten sammen med ham. Da får han ikke noe han ikke tåler.",
+"hint_chronic": "Tenk på hva som hjelper vennen din."
 },
 "O": {
-"wash_first": ["vaske hendene først", "vaske hendene", "vaske", "først vaske"],
-"eat_now": ["spise med en gang", "spise", "spise nå"],
-"song_long": ["like lenge som en liten sang", "en sang", "en liten sang", "lenge"],
-"quick_splash": ["et kjapt plask", "et plask", "kjapt", "kort"],
-"missing_spots": ["han har glemt tomlene og mellom fingrene", "glemt", "han har glemt", "tomlene"],
-"all_done": ["han er ferdig", "ferdig", "det holder"],
-"in_sleeve": ["i ermet", "ermet", "albuen"],
-"in_hand": ["i hånden", "hånden"],
-"wash_after": ["vaske hendene", "vaske"],
-"play_on": ["leke videre", "leke", "fortsette å leke"],
-"stay_home": ["være hjemme", "hjemme", "han skal være hjemme"],
-"go_anyway": ["gå på skolen likevel", "skolen", "gå på skolen"],
-"clean_towel": ["et rent håndkle til hver", "et håndkle til hver", "eget håndkle", "rent håndkle"],
-"shared_towel": ["det store er fint", "det store", "det store håndkleet"],
-"true": ["sant", "det er sant", "riktig", "ja"],
-"false": ["usant", "det er usant", "feil", "nei"],
-"wash_tips": ["fingertuppene også", "fingertuppene", "neglene"],
-"palms_enough": ["håndflatene holder", "håndflatene", "det holder"],
-"too_small": ["nei, det er for lite", "nei", "for lite", "det er for lite"],
-"can_see": ["ja", "ja det kan man"],
-"cough_hands": ["med hoste, nysing og hender", "hoste", "nysing", "hender"],
-"by_itself": ["den kommer bare av seg selv", "av seg selv"],
-"rest_drink": ["hvile og noe å drikke", "hvile", "drikke"],
-"run_around": ["løpe rundt hele dagen", "løpe rundt", "løpe"],
-"tell_grownup": ["si det til en voksen", "en voksen", "si det"],
-"keep_quiet": ["holde det for seg selv", "ikke si noe"],
-"get_grownup": ["hente en voksen", "en voksen", "hente"],
-"try_one": ["smake på en", "smake", "spise en"],
-"never_others": ["si nei takk og si det til en voksen", "nei takk", "si nei", "nei"],
-"share_ok": ["ta tabletten", "ta den", "ja"],
-"a_grownup": ["en voksen", "voksen"],
-"myself": ["meg selv", "selv", "jeg selv"],
-"protects": ["for å bli beskyttet", "beskyttet", "beskytte"],
-"makes_sick": ["for å bli syke", "bli syk", "gjør en syk"],
-"may_ask": ["man kan spørre", "spørre", "ja"],
-"be_quiet": ["man skal være stille", "stille", "nei"],
-"defend": ["forsvarer kroppen", "forsvarer", "kjemper"],
-"colour": ["gir blodet farge", "farge"],
-"many_viruses": ["det finnes mange ulike forkjølelsesvirus", "mange ulike", "mange virus"],
-"broken": ["immunforsvaret er ødelagt", "ødelagt"],
-"virus": ["virus", "et virus"],
-"bacteria": ["bakterie", "en bakterie", "bakterier"],
-"soap_water": ["såpe og vann", "såpe", "vaske"],
-"spirit_only": ["antibac", "håndsprit", "sprit"],
-"trains": ["trener immunforsvaret", "trener"],
-"free": ["de er gratis", "gratis"],
-"expensive": ["de er dyre", "dyre", "dyrt"],
-"myth": ["myte", "det er en myte", "feil"],
-"fact": ["fakta", "det er fakta", "riktig"],
-"how_to_use": ["det står hvordan den skal brukes", "hvordan den skal brukes", "fordi det står"],
-"looks_nice": ["den ser fin ut", "fin"],
-"pharmacy_doctor": ["apoteket eller legen", "apoteket", "legen"],
-"a_friend": ["en venn", "venn", "en kompis"],
-"clean_plaster": ["vaske det rent og sette på et plaster", "vaske det", "plaster", "vaske rent"],
-"leave_dirt": ["la jorda være igjen", "la det være", "jorda"],
-"water_grownup": ["lunkent vann og hente en voksen", "vann", "under vannet", "hente en voksen"],
-"wait_see": ["vente og se", "vente"],
-"call_emergency": ["ringe etter hjelp", "ringe", "ambulanse"],
-"just_plaster": ["bare sette på et plaster", "bare et plaster", "plaster"]
+"wash_first": [
+"vaske hendene først",
+"vaske hendene",
+"vaske",
+"først vaske"
+],
+"eat_now": [
+"spise med en gang",
+"spise",
+"spise nå"
+],
+"song_long": [
+"like lenge som en liten sang",
+"en sang",
+"en liten sang",
+"lenge"
+],
+"quick_splash": [
+"et kjapt plask",
+"et plask",
+"kjapt",
+"kort"
+],
+"missing_spots": [
+"han har glemt tomlene og mellom fingrene",
+"glemt",
+"han har glemt",
+"tomlene"
+],
+"all_done": [
+"han er ferdig",
+"ferdig",
+"det holder"
+],
+"in_sleeve": [
+"i ermet",
+"ermet",
+"albuen"
+],
+"in_hand": [
+"i hånden",
+"hånden"
+],
+"wash_after": [
+"vaske hendene",
+"vaske"
+],
+"play_on": [
+"leke videre",
+"leke",
+"fortsette å leke"
+],
+"stay_home": [
+"være hjemme",
+"hjemme",
+"han skal være hjemme"
+],
+"go_anyway": [
+"gå på skolen likevel",
+"skolen",
+"gå på skolen"
+],
+"clean_towel": [
+"et rent håndkle til hver",
+"et håndkle til hver",
+"eget håndkle",
+"rent håndkle"
+],
+"shared_towel": [
+"det store er fint",
+"det store",
+"det store håndkleet"
+],
+"true": [
+"sant",
+"det er sant",
+"riktig",
+"ja"
+],
+"false": [
+"usant",
+"det er usant",
+"feil",
+"nei"
+],
+"wash_tips": [
+"fingertuppene også",
+"fingertuppene",
+"neglene"
+],
+"palms_enough": [
+"håndflatene holder",
+"håndflatene",
+"det holder"
+],
+"too_small": [
+"nei, det er for lite",
+"nei",
+"for lite",
+"det er for lite"
+],
+"can_see": [
+"ja",
+"ja det kan man"
+],
+"cough_hands": [
+"med hoste, nysing og hender",
+"hoste",
+"nysing",
+"hender"
+],
+"by_itself": [
+"den kommer bare av seg selv",
+"av seg selv"
+],
+"rest_drink": [
+"hvile og noe å drikke",
+"hvile",
+"drikke"
+],
+"run_around": [
+"løpe rundt hele dagen",
+"løpe rundt",
+"løpe"
+],
+"tell_grownup": [
+"si det til en voksen",
+"en voksen",
+"si det"
+],
+"keep_quiet": [
+"holde det for seg selv",
+"ikke si noe"
+],
+"get_grownup": [
+"hente en voksen",
+"en voksen",
+"hente"
+],
+"try_one": [
+"smake på en",
+"smake",
+"spise en"
+],
+"never_others": [
+"si nei takk og si det til en voksen",
+"nei takk",
+"si nei",
+"nei"
+],
+"share_ok": [
+"ta tabletten",
+"ta den",
+"ja"
+],
+"a_grownup": [
+"en voksen",
+"voksen"
+],
+"myself": [
+"meg selv",
+"selv",
+"jeg selv"
+],
+"protects": [
+"for å bli beskyttet",
+"beskyttet",
+"beskytte"
+],
+"makes_sick": [
+"for å bli syke",
+"bli syk",
+"gjør en syk"
+],
+"may_ask": [
+"man kan spørre",
+"spørre",
+"ja"
+],
+"be_quiet": [
+"man skal være stille",
+"stille",
+"nei"
+],
+"defend": [
+"forsvarer kroppen",
+"forsvarer",
+"kjemper"
+],
+"colour": [
+"gir blodet farge",
+"farge"
+],
+"many_viruses": [
+"det finnes mange ulike forkjølelsesvirus",
+"mange ulike",
+"mange virus"
+],
+"broken": [
+"immunforsvaret er ødelagt",
+"ødelagt"
+],
+"virus": [
+"virus",
+"et virus"
+],
+"bacteria": [
+"bakterie",
+"en bakterie",
+"bakterier"
+],
+"soap_water": [
+"såpe og vann",
+"såpe",
+"vaske"
+],
+"spirit_only": [
+"antibac",
+"håndsprit",
+"sprit"
+],
+"trains": [
+"trener immunforsvaret",
+"trener"
+],
+"free": [
+"de er gratis",
+"gratis"
+],
+"expensive": [
+"de er dyre",
+"dyre",
+"dyrt"
+],
+"myth": [
+"myte",
+"det er en myte",
+"feil"
+],
+"fact": [
+"fakta",
+"det er fakta",
+"riktig"
+],
+"how_to_use": [
+"det står hvordan den skal brukes",
+"hvordan den skal brukes",
+"fordi det står"
+],
+"looks_nice": [
+"den ser fin ut",
+"fin"
+],
+"pharmacy_doctor": [
+"apoteket eller legen",
+"apoteket",
+"legen"
+],
+"a_friend": [
+"en venn",
+"venn",
+"en kompis"
+],
+"clean_plaster": [
+"vaske det rent og sette på et plaster",
+"vaske det",
+"plaster",
+"vaske rent"
+],
+"leave_dirt": [
+"la jorda være igjen",
+"la det være",
+"jorda"
+],
+"water_grownup": [
+"lunkent vann og hente en voksen",
+"vann",
+"under vannet",
+"hente en voksen"
+],
+"wait_see": [
+"vente og se",
+"vente"
+],
+"call_emergency": [
+"ringe etter hjelp",
+"ringe",
+"ambulanse"
+],
+"just_plaster": [
+"bare sette på et plaster",
+"bare et plaster",
+"plaster"
+],
+"bare_feet": [
+"der man går barbeint",
+"barbeint",
+"garderoben",
+"bare føtter"
+],
+"through_air": [
+"gjennom lufta",
+"lufta",
+"i lufta"
+],
+"the_bacteria": [
+"bakteriene",
+"bakterier",
+"bakterien"
+],
+"the_person": [
+"mennesket",
+"mennesker",
+"personen",
+"kroppen"
+],
+"finish_course": [
+"gjøre ferdig kuren",
+"gjøre den ferdig",
+"ferdig",
+"fortsette"
+],
+"stop_early": [
+"slutte nå",
+"slutte",
+"stoppe"
+],
+"in_leaflet": [
+"i pakningsvedlegget",
+"pakningsvedlegget",
+"vedlegget",
+"i pakken"
+],
+"on_social": [
+"på sosiale medier",
+"sosiale medier",
+"tiktok",
+"nettet"
+],
+"talk_doctor": [
+"snakke med legen",
+"legen",
+"spørre legen"
+],
+"change_self": [
+"endre det selv",
+"selv endre",
+"endre det",
+"slutte selv"
+],
+"drowsy": [
+"at den kan gjøre deg døsig",
+"døsig",
+"trøtt",
+"søvnig"
+],
+"extra_strong": [
+"at den er ekstra sterk",
+"ekstra sterk",
+"sterk"
+],
+"back_pharmacy": [
+"levere den på apoteket",
+"apoteket",
+"på apoteket",
+"levere den"
+],
+"in_bin": [
+"kaste den i søpla",
+"søpla",
+"kaste den",
+"søppelbøtta"
+],
+"doctors_page": [
+"en side skrevet av leger",
+"leger",
+"legene",
+"sundhed.dk"
+],
+"sales_page": [
+"en side som selger en mirakelkur",
+"mirakelkur",
+"den som selger",
+"reklamen"
+],
+"check_first": [
+"sjekke det først",
+"sjekke det",
+"sjekke",
+"først sjekke"
+],
+"share_now": [
+"dele det med en gang",
+"dele det",
+"dele"
+],
+"call_and_pen": [
+"ringe og bruke adrenalinpennen",
+"ringe",
+"ringe etter hjelp",
+"adrenalinpennen",
+"pennen"
+],
+"from_outside": [
+"utenfra",
+"sprøyter",
+"pumpe",
+"en pumpe"
+],
+"body_itself": [
+"kroppen lager det selv",
+"kroppen selv",
+"kroppen lager det"
+],
+"check_food": [
+"sjekke maten sammen med ham",
+"sjekke maten",
+"spørre ham",
+"sammen med ham"
+],
+"give_anything": [
+"gi ham hva som helst",
+"hva som helst",
+"bare gi ham"
+]
 },
 "V": {
-"ask_care.voc": ["nummeret til legevakten", "hvem skal jeg ringe når", "nummeret til giftinformasjonen", "hvor ringer man når man er syk"],
-"ask_dose.voc": ["hvor mye medisin", "hvor mange tabletter", "dose", "dosen", "normal dose", "hvor mye paracet", "hvor mye ibux", "kan jeg ta medisin", "skal jeg ta medisin", "hvilken medisin skal"],
-"ask_sick.voc": ["er jeg syk", "har jeg influensa", "har jeg feber", "er barnet mitt sykt", "hva feiler det meg", "har barnet mitt feber", "har jeg en infeksjon"],
-"care_numbers.intent": ["hvem skal jeg ringe når jeg er syk", "hva er nummeret til legevakten", "hva er nummeret til giftinformasjonen", "hvor kan jeg ringe om medisin"],
-"explain.intent": ["forklar {topic} igjen", "fortell om {topic} igjen"],
-"handwash.intent": ["nå vasker vi hendene", "vask hendene med meg", "jeg skal vaske hendene", "håndvask", "hjelp meg å vaske hendene", "hvordan vasker man hendene"],
-"health_poison.voc": ["har spist tabletter", "har spist medisin", "har svelget tabletter", "har drukket oppvaskmiddel", "har drukket vaskemiddel", "har spist noe giftig", "har drukket noe giftig", "har tatt for mange tabletter", "har blitt forgiftet", "har spist sopp"],
-"lesson.intent": ["lær meg om helse", "lær meg om hygiene", "start helselæreren", "lær meg om {topic}", "fortell meg om {topic}", "la oss snakke om {topic}", "jeg vil lære om {topic}"],
-"medicine_question.intent": ["hvor mye medisin kan jeg ta", "hvor mange tabletter kan jeg ta", "hvor mye paracet kan barnet mitt ta", "hva er dosen av paracet", "hva er en normal dose", "kan jeg ta medisin", "hvilken medisin skal jeg ta"],
-"progress.intent": ["hva har vi gått gjennom i helselæreren", "hva har jeg lært om helse"],
-"qa_antibiotics_cold.voc": ["hjelper antibiotika mot forkjølelse", "virker antibiotika mot forkjølelse"],
-"qa_bacteria_virus.voc": ["forskjellen på bakterier og virus", "forskjell på bakterier og virus"],
-"qa_cold_spread.voc": ["smitter forkjølelse", "kan man smitte med forkjølelse"],
-"qa_vaccine_how.voc": ["hvordan virker en vaksine", "hvordan virker vaksiner", "hva gjør en vaksine"],
-"qa_wash_long.voc": ["hvor lenge skal man vaske hendene", "hvor lenge skal jeg vaske hendene"],
-"sick_question.intent": ["er jeg syk", "har jeg influensa", "har jeg feber", "er barnet mitt sykt", "hva feiler det meg", "har barnet mitt feber"],
-"subject.voc": ["helse", "hygiene", "helselæreren", "sykdom og medisin"],
-"topic_being_sick.voc": ["å være syk", "syk", "sykdom"],
-"topic_clean.voc": ["negler", "lus", "håndklær", "hår"],
-"topic_doctor_vaccine.voc": ["legen", "å gå til legen", "sprøyter"],
-"topic_first_aid.voc": ["førstehjelp", "plaster", "brannskader", "sår"],
-"topic_germs.voc": ["bakterier", "virus", "bakterier og virus", "basiller"],
-"topic_hands.voc": ["håndvask", "hender", "vaske hendene"],
-"topic_immune.voc": ["immunforsvaret", "immunsystemet", "hvite blodceller"],
-"topic_infections.voc": ["smitte", "smittsomme sykdommer", "forkjølelse", "influensa", "omgangssyke", "vannkopper"],
-"topic_medicine.voc": ["medisin", "antibiotika", "penicillin"],
-"topic_medicine_safety.voc": ["medisin og sikkerhet", "tabletter"],
-"topic_sneeze.voc": ["hoste", "nysing", "nyse", "hoste og nysing"],
-"topic_vaccines.voc": ["vaksiner", "vaksine", "vaksinasjon"]
+"ask_care.voc": [
+"nummeret til legevakten",
+"hvem skal jeg ringe når",
+"nummeret til giftinformasjonen",
+"hvor ringer man når man er syk"
+],
+"ask_dose.voc": [
+"hvor mye medisin",
+"hvor mange tabletter",
+"dose",
+"dosen",
+"normal dose",
+"hvor mye paracet",
+"hvor mye ibux",
+"kan jeg ta medisin",
+"skal jeg ta medisin",
+"hvilken medisin skal"
+],
+"ask_sick.voc": [
+"er jeg syk",
+"har jeg influensa",
+"har jeg feber",
+"er barnet mitt sykt",
+"hva feiler det meg",
+"har barnet mitt feber",
+"har jeg en infeksjon"
+],
+"care_numbers.intent": [
+"hvem skal jeg ringe når jeg er syk",
+"hva er nummeret til legevakten",
+"hva er nummeret til giftinformasjonen",
+"hvor kan jeg ringe om medisin"
+],
+"explain.intent": [
+"forklar {topic} igjen",
+"fortell om {topic} igjen"
+],
+"handwash.intent": [
+"nå vasker vi hendene",
+"vask hendene med meg",
+"jeg skal vaske hendene",
+"håndvask",
+"hjelp meg å vaske hendene",
+"hvordan vasker man hendene"
+],
+"lesson.intent": [
+"lær meg om helse",
+"lær meg om hygiene",
+"start helselæreren",
+"lær meg om {topic}",
+"fortell meg om {topic}",
+"la oss snakke om {topic}",
+"jeg vil lære om {topic}"
+],
+"medicine_question.intent": [
+"hvor mye medisin kan jeg ta",
+"hvor mange tabletter kan jeg ta",
+"hvor mye paracet kan barnet mitt ta",
+"hva er dosen av paracet",
+"hva er en normal dose",
+"kan jeg ta medisin",
+"hvilken medisin skal jeg ta"
+],
+"progress.intent": [
+"hva har vi gått gjennom i helselæreren",
+"hva har jeg lært om helse"
+],
+"qa_antibiotics_cold.voc": [
+"hjelper antibiotika mot forkjølelse",
+"virker antibiotika mot forkjølelse"
+],
+"qa_bacteria_virus.voc": [
+"forskjellen på bakterier og virus",
+"forskjell på bakterier og virus"
+],
+"qa_cold_spread.voc": [
+"smitter forkjølelse",
+"kan man smitte med forkjølelse"
+],
+"qa_vaccine_how.voc": [
+"hvordan virker en vaksine",
+"hvordan virker vaksiner",
+"hva gjør en vaksine"
+],
+"qa_wash_long.voc": [
+"hvor lenge skal man vaske hendene",
+"hvor lenge skal jeg vaske hendene"
+],
+"sick_question.intent": [
+"er jeg syk",
+"har jeg influensa",
+"har jeg feber",
+"er barnet mitt sykt",
+"hva feiler det meg",
+"har barnet mitt feber"
+],
+"subject.voc": [
+"helse",
+"hygiene",
+"helselæreren",
+"sykdom og medisin"
+],
+"topic_being_sick.voc": [
+"å være syk",
+"syk",
+"sykdom"
+],
+"topic_clean.voc": [
+"negler",
+"lus",
+"håndklær",
+"hår"
+],
+"topic_doctor_vaccine.voc": [
+"legen",
+"å gå til legen",
+"sprøyter"
+],
+"topic_first_aid.voc": [
+"førstehjelp",
+"plaster",
+"brannskader",
+"sår"
+],
+"topic_germs.voc": [
+"bakterier",
+"virus",
+"bakterier og virus",
+"basiller"
+],
+"topic_hands.voc": [
+"håndvask",
+"hender",
+"vaske hendene"
+],
+"topic_immune.voc": [
+"immunforsvaret",
+"immunsystemet",
+"hvite blodceller"
+],
+"topic_infections.voc": [
+"smitte",
+"smittsomme sykdommer",
+"forkjølelse",
+"influensa",
+"omgangssyke",
+"vannkopper"
+],
+"topic_medicine.voc": [
+"medisin",
+"antibiotika",
+"penicillin"
+],
+"topic_medicine_safety.voc": [
+"medisin og sikkerhet",
+"tabletter"
+],
+"topic_sneeze.voc": [
+"hoste",
+"nysing",
+"nyse",
+"hoste og nysing"
+],
+"topic_vaccines.voc": [
+"vaksiner",
+"vaksine",
+"vaksinasjon"
+],
+"topic_microbes.voc": [
+"sopp",
+"fotsopp",
+"resistens",
+"antibiotikaresistens",
+"resistente bakterier"
+],
+"topic_medicine_body.voc": [
+"hvordan medisin virker",
+"bivirkninger",
+"pakningsvedlegget",
+"medisin i kroppen"
+],
+"topic_health_info.voc": [
+"pålitelig helsekunnskap",
+"helsemyter",
+"myter om helse",
+"falske helseråd",
+"helsekunnskap"
+],
+"topic_chronic.voc": [
+"kroniske sykdommer",
+"kronisk sykdom",
+"astma",
+"diabetes",
+"diabetes type 1",
+"matallergi",
+"allergi"
+]
 },
-"SKILL": {"name": "Helselærer", "description": "Hygiene, bakterier, sykdom og medisin: en håndvaskkompis, hoste og nyse i ermet, hvordan sykdommer smitter, vaksiner og medisin bare fra en voksen. Aldri doser eller diagnoser, alltid hvor man ringer. Bygger på danske sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Maskinoversatt, og tekstene er ikke gjennomgått av helsepersonell ennå.", "examples": ["Nå vasker vi hendene.", "Lær meg om helse.", "Fortell meg om bakterier og virus.", "Hvordan virker en vaksine?", "Hvor lenge skal man vaske hendene?", "Hvem skal jeg ringe når jeg er syk?"]},
-"PANEL": {"health.title": "Helselærer", "health.intro": "Hygiene, bakterier, sykdom og medisin – og en håndvaskkompis som vasker hendene med en i 20–30 sekunder. Læreren gir aldri doser eller mengder av medisin, stiller aldri diagnoser og sier alltid hvor man ringer: fastlegen, legevakten og nødnummeret, ut fra landet i Emkays plassering.", "health.privacy": "Læreren spør aldri om egne sykdommer og lagrer ingenting om helse – bare hvilke temaer som er gått gjennom.", "health.not_reviewed": "Ikke gjennomgått ennå: ikke noe helsepersonell (lege, sykepleier, helsesykepleier eller farmasøyt) har lest tekstene, og denne oversettelsen er maskinoversatt. Den er en alfa: prøv den sammen med barnet, og les veiledningen først. Emkays butikk merker den som ikke gjennomgått.", "health.handwash_music": "Musikk til håndvask", "health.handwash_music.hint": "Jambandet spiller en liten melodi mens dere vasker hendene – hvis det er installert."}
+"SKILL": {
+"name": "Helselærer",
+"description": "Hygiene, bakterier, sykdom og medisin: en håndvaskkompis, hoste og nyse i ermet, hvordan sykdommer smitter, vaksiner og medisin bare fra en voksen. Aldri doser eller diagnoser, alltid hvor man ringer. Bygger på danske sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Maskinoversatt, og tekstene er ikke gjennomgått av helsepersonell ennå.",
+"examples": [
+"Nå vasker vi hendene.",
+"Lær meg om helse.",
+"Fortell meg om bakterier og virus.",
+"Hvordan virker en vaksine?",
+"Hvor lenge skal man vaske hendene?",
+"Hvem skal jeg ringe når jeg er syk?"
+]
+},
+"PANEL": {
+"health.title": "Helselærer",
+"health.intro": "Hygiene, bakterier, sykdom og medisin – og en håndvaskkompis som vasker hendene med en i 20–30 sekunder. Læreren gir aldri doser eller mengder av medisin, stiller aldri diagnoser og sier alltid hvor man ringer: fastlegen, legevakten og nødnummeret, ut fra landet i Emkays plassering.",
+"health.privacy": "Læreren spør aldri om egne sykdommer og lagrer ingenting om helse – bare hvilke temaer som er gått gjennom.",
+"health.not_reviewed": "Ikke gjennomgått ennå: ikke noe helsepersonell (lege, sykepleier, helsesykepleier eller farmasøyt) har lest tekstene, og denne oversettelsen er maskinoversatt. Den er en alfa: prøv den sammen med barnet, og les veiledningen først. Emkays butikk merker den som ikke gjennomgått.",
+"health.handwash_music": "Musikk til håndvask",
+"health.handwash_music.hint": "Jambandet spiller en liten melodi mens dere vasker hendene – hvis det er installert."
+}
 }

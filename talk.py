@@ -11,11 +11,13 @@ On top of that:
   numbers are the country's (care.py), each said, written big on the screen,
   and with the page it was checked against and the date small under it.
 * **The country's emergency number in the texts.** "For big burns you call
-  {emergency}" says 112, 999, 911 or 113 – whatever the country's is.
+  {emergency}" says 112, 999, 911 or 113 – whatever the country's is (the
+  Talk's ``fill``, teacher-core's Said.number: said digit by digit, written
+  as the number).
 
 The talk never asks about the learner's own body, illnesses or medicine. If
 someone says something serious – or that someone has swallowed something –
-the safety layer takes over (safety.py), and the talk stops there.
+teacher-core's safety layer takes over (safety.py), and the talk stops there.
 """
 from datetime import date
 from typing import Callable, List, Optional
@@ -23,9 +25,10 @@ from urllib.parse import urlparse
 
 from ovos_teacher_core.lesson import Talk
 from ovos_teacher_core.safety import said_number
+from ovos_teacher_core.speech import Said
 
 #: topics that also give the poison line
-POISON_TOPICS = ("medicine_safety", "medicine")
+POISON_TOPICS = ("medicine_safety", "medicine", "medicine_body")
 
 MONTHS = {
     "da": ("jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."),
@@ -47,8 +50,9 @@ def when(iso: str, lang: str) -> str:
 
 
 def fill(care: dict) -> dict:
-    """The care fields texts can use, the numbers as they are said."""
-    return {"emergency": said_number(care.get("emergency", "112"))}
+    """The fields every text of a talk can use: the country's emergency number,
+    said digit by digit and written as the number."""
+    return {"emergency": Said.number(care.get("emergency", "112"))}
 
 
 def checked_label(r, source: Optional[str], checked: Optional[str]) -> str:
@@ -101,33 +105,10 @@ class HealthTalk(Talk):
     def __init__(self, teacher, learner: dict, engine_id: str, covered: Optional[Callable] = None,
                  questions: Optional[list] = None, sources: Optional[Callable] = None,
                  care: Optional[dict] = None, with_care: bool = False, seed: Optional[int] = None):
-        super().__init__(teacher, learner, engine_id, covered=covered, questions=questions, sources=sources,
-                         seed=seed)
         self.care = care or {"emergency": "112"}
+        super().__init__(teacher, learner, engine_id, covered=covered, questions=questions, sources=sources,
+                         seed=seed, fill=fill(self.care))
         self.with_care = with_care
-        self.fill = fill(self.care)
-        self.written_fill = {"emergency": self.care.get("emergency", "112")}
-
-    def say_text(self, key: str, data=None):
-        found = self.sources(key) if self.sources else None
-        for x in found or []:
-            if x not in self.used:
-                self.used.append(x)
-        said = self.r.pair(key, {**(data or {}), **self.fill})[0]
-        written = self.r.pair(key, {**(data or {}), **self.written_fill})[1]
-        self._emit((said, written))
-        if found:
-            names = []
-            for x in found:
-                if x.get("name") and x["name"] not in names:
-                    names.append(x["name"])
-            snap = self._boards[-1]
-            snap["source"] = [dict(x) for x in found]
-            snap["source_label"] = self.r.pair("source_line", {"sources": self.r.join(names)})[1]
-
-    def question(self, p):
-        return (self.r.pair("q_" + p.question, {**p.data, **self.fill})[0],
-                self.r.pair("q_" + p.question, {**p.data, **self.written_fill})[1])
 
     def _run(self):
         yield from super()._run()

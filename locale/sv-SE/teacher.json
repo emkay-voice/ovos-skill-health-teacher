@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Kom ihåg: medicin bara från en vuxen, och frågor om medicin till apoteket eller läkaren."
  ],
+ "close_medicine_body_1": [
+  "Hur mycket medicin man ska ta står på förpackningen eller receptet. Apoteket eller läkaren kan svara på frågor om medicin."
+ ],
  "close_medicine_safety_1": [
   "Hur mycket medicin man ska ta står på förpackningen eller receptet. Apoteket eller läkaren kan svara på frågor om medicin."
  ],
  "hint_being_sick": [
   "Tänk på vad kroppen behöver för att bli frisk."
+ ],
+ "hint_chronic": [
+  "Tänk på vad som hjälper din vän."
  ],
  "hint_clean": [
   "Tänk på var bakterier kan gömma sig."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Tänk på var smuts kan gömma sig."
  ],
+ "hint_health_info": [
+  "Tänk på vem som har skrivit det."
+ ],
  "hint_immune": [
   "Kroppen har sina egna försvarare."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotika verkar på bakterier."
  ],
+ "hint_medicine_body": [
+  "När man är osäker på medicin frågar man läkaren eller apoteket."
+ ],
  "hint_medicine_safety": [
   "Medicin får man bara av en vuxen."
+ ],
+ "hint_microbes": [
+  "Antibiotika fungerar bara på bakterier."
  ],
  "hint_sneeze": [
   "Tänk på vad handen rör vid efteråt."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "han är klar"
  ],
+ "opt_back_pharmacy": [
+  "lämna den till apoteket"
+ ],
  "opt_bacteria": [
   "bakterie"
  ],
+ "opt_bare_feet": [
+  "där man går barfota"
+ ],
  "opt_be_quiet": [
   "man ska vara tyst"
+ ],
+ "opt_body_itself": [
+  "kroppen gör det själv"
  ],
  "opt_broken": [
   "immunförsvaret är trasigt"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "den kommer bara av sig själv"
  ],
+ "opt_call_and_pen": [
+  "ringa och använda adrenalinpennan"
+ ],
  "opt_call_emergency": [
   "ringa efter hjälp"
  ],
  "opt_can_see": [
   "ja"
+ ],
+ "opt_change_self": [
+  "ändra själv"
+ ],
+ "opt_check_first": [
+  "kolla det först"
+ ],
+ "opt_check_food": [
+  "kolla maten tillsammans med honom"
  ],
  "opt_clean_plaster": [
   "tvätta rent och sätta på ett plåster"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "försvarar kroppen"
  ],
+ "opt_doctors_page": [
+  "en sida skriven av läkare"
+ ],
+ "opt_drowsy": [
+  "att den kan göra en dåsig"
+ ],
  "opt_eat_now": [
   "äta direkt"
  ],
  "opt_expensive": [
   "de är dyra"
+ ],
+ "opt_extra_strong": [
+  "att den är extra stark"
  ],
  "opt_fact": [
   "fakta"
@@ -128,11 +173,20 @@
  "opt_false": [
   "falskt"
  ],
+ "opt_finish_course": [
+  "göra färdigt kuren"
+ ],
  "opt_free": [
   "de är gratis"
  ],
+ "opt_from_outside": [
+  "utifrån"
+ ],
  "opt_get_grownup": [
   "hämta en vuxen"
+ ],
+ "opt_give_anything": [
+  "ge honom vad som helst"
  ],
  "opt_go_anyway": [
   "gå till skolan ändå"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "det står hur den ska användas"
  ],
+ "opt_in_bin": [
+  "slänga den i soporna"
+ ],
  "opt_in_hand": [
   "i handen"
+ ],
+ "opt_in_leaflet": [
+  "i bipacksedeln"
  ],
  "opt_in_sleeve": [
   "i ärmen"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "säga nej tack och berätta för en vuxen"
  ],
+ "opt_on_social": [
+  "på sociala medier"
+ ],
  "opt_palms_enough": [
   "handflatorna räcker"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "springa runt hela dagen"
  ],
+ "opt_sales_page": [
+  "en sida som säljer en mirakelkur"
+ ],
+ "opt_share_now": [
+  "dela det direkt"
+ ],
  "opt_share_ok": [
   "ta tabletten"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "stanna hemma"
  ],
+ "opt_stop_early": [
+  "sluta nu"
+ ],
+ "opt_talk_doctor": [
+  "prata med läkaren"
+ ],
  "opt_tell_grownup": [
   "säga det till en vuxen"
+ ],
+ "opt_the_bacteria": [
+  "bakterierna"
+ ],
+ "opt_the_person": [
+  "människan"
+ ],
+ "opt_through_air": [
+  "genom luften"
  ],
  "opt_too_small": [
   "nej, det är för litet"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "ljummet vatten och hämta en vuxen"
  ],
- "poison_emergency": [
-  "Mår någon dåligt, eller går inte att väcka, ring {emergency} nu."
- ],
- "poison_heard": [
-  "Bra att du säger det. Hämta en vuxen direkt."
- ],
- "poison_line": [
-  "Den vuxna kan ringa {poison} på {poison_number}. De vet vad man ska göra."
- ],
- "poison_no_line": [
-  "Den vuxna kan ringa läkaren och berätta vad som har hänt."
- ],
  "progress_none": [
   "Vi har inte gått igenom något om hälsa än, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofie har snutit sig. Vad nu – tvätta händerna, eller leka vidare?"
  ],
+ "q_allergy_shock": [
+  "Din vän har nötallergi, och efter en bit tårta svullnar hon upp och kan inte andas ordentligt. Vad gör man – ringer {emergency} och använder hennes adrenalinpenna, eller väntar och ser?"
+ ],
  "q_antibiotics_cold": [
   "Myt eller fakta: antibiotika hjälper mot förkylning."
+ ],
+ "q_antibiotics_more": [
+  "Sant eller falskt: ju mer antibiotika ett samhälle använder, desto fler resistenta bakterier finns det."
  ],
  "q_ask_doctor": [
   "Får man ställa frågor till läkaren, eller ska man vara tyst?"
  ],
  "q_ask_who": [
   "Vem kan svara på hur mycket medicin man ska ta – apoteket eller läkaren, eller en kompis?"
+ ],
+ "q_asthma_sport": [
+  "Myt eller fakta: barn med astma ska hålla sig borta från idrott."
  ],
  "q_before_food": [
   "Ida har lekt i trädgården, och nu är det mat. Ska hon tvätta händerna först, eller äta direkt?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke är förkyld. Vad hjälper kroppen bäst – vila och något att dricka, eller att springa runt hela dagen?"
  ],
+ "q_finish_course": [
+  "Mads har tagit antibiotika i några dagar och mår bra igen. Ska han göra färdigt kuren så som läkaren sa, eller sluta nu?"
+ ],
  "q_forgotten_spots": [
   "Noah tvättar bara insidan av händerna. Har han missat tummarna och mellan fingrarna, eller är han klar?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Freja har ont i huvudet. Hennes kompis säger: ”Du kan få en av mina tabletter.” Ska Freja säga nej tack och berätta för en vuxen, eller ta tabletten?"
  ],
+ "q_fungus_spread": [
+  "Var smittar fotsvamp oftast – där man går barfota, som i omklädningsrummet, eller genom luften?"
+ ],
  "q_germs_see": [
   "Kan man se ett virus med ögonen? Nej, det är för litet – eller ja?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Sant eller falskt: alla bakterier är farliga."
+ ],
+ "q_insulin_from": [
+  "Vid typ 1-diabetes – var kommer insulinet ifrån: utifrån med sprutor eller en pump, eller gör kroppen det själv?"
+ ],
+ "q_leaflet": [
+  "Var kan man läsa om en medicins biverkningar – i bipacksedeln eller på sociala medier?"
  ],
  "q_lice_dirty": [
   "Sant eller falskt: man får bara löss om man är smutsig."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clara har smuts under naglarna. Ska hon tvätta fingertopparna också, eller räcker handflatorna?"
  ],
+ "q_old_medicine": [
+  "Vad gör man med gammal medicin – lämnar den till apoteket eller slänger den i soporna?"
+ ],
  "q_own_towel": [
   "I klassrummet hänger en stor handduk som alla använder. Är en ren handduk var bättre, eller är den stora bra?"
+ ],
+ "q_party_food": [
+  "Jonas har mjölkallergi. På festen – ska man kolla maten tillsammans med honom, eller bara ge honom vad som helst?"
  ],
  "q_read_package": [
   "Varför läser den vuxna förpackningen innan man får medicin – för att det står hur den ska användas, eller för att den ser fin ut?"
  ],
+ "q_resistant_who": [
+  "Vem blir resistent mot antibiotika – bakterierna eller människan?"
+ ],
+ "q_ringworm": [
+  "Myt eller fakta: revorm orsakas av maskar."
+ ],
+ "q_share_claim": [
+  "Emma ser en video med ett överraskande hälsoråd. Ska hon kolla det på ett pålitligt ställe först, eller dela det direkt?"
+ ],
  "q_sick_home": [
   "Malte har feber och mår dåligt. Ska han stanna hemma, eller gå till skolan ändå?"
+ ],
+ "q_side_effect": [
+  "Ida tror att hennes nya medicin ger henne en biverkning. Vad är det smarta nästa steget – prata med läkaren, eller själv ändra hur hon tar den?"
  ],
  "q_small_cut": [
   "Sebastian har fått ett litet skrubbsår på knät. Vad är nästa bra steg – tvätta rent och sätta på ett plåster, eller låta jorden sitta kvar?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "När det går magsjuka – ska man tvätta händerna med tvål och vatten, eller räcker handsprit?"
  ],
+ "q_t1_sweets": [
+  "Myt eller fakta: typ 1-diabetes kommer av att äta för mycket godis."
+ ],
  "q_tell_grownup": [
   "Oscar har ont i magen och mår dåligt. Ska han säga det till en vuxen, eller hålla det för sig själv?"
+ ],
+ "q_triangle": [
+  "Vad betyder en röd varningstriangel på en medicinförpackning – att medicinen kan göra en dåsig, eller att den är extra stark?"
  ],
  "q_vaccine_free": [
   "Vad kostar barnvaccinationerna i Danmark – de är gratis, eller de är dyra?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Vem får ge dig medicin – en vuxen, eller får du ta den själv?"
+ ],
+ "q_who_wrote": [
+  "Var är det bäst att kolla ett påstående om hälsa – på en sida skriven av läkare som inte säljer något, eller på en sida som säljer en mirakelkur?"
  ],
  "qa_antibiotics_cold": [
   "Nej. Antibiotika hjälper inte mot förkylning, för förkylning orsakas av virus. Den går över av sig själv. Det skriver sundhed.dk."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "När man har snutit sig tvättar man händerna. Då stannar viruset inte på dem."
  ],
+ "step_why_allergy_shock": [
+  "Ringer {emergency} och använder adrenalinpennan. Allergisk chock är livsfarligt och ska behandlas direkt."
+ ],
  "step_why_antibiotics_cold": [
   "Myt. Förkylning orsakas av virus, och antibiotika verkar inte mot virus."
+ ],
+ "step_why_antibiotics_more": [
+  "Sant. Därför använder man bara antibiotika när det behövs."
  ],
  "step_why_ask_doctor": [
   "Man får alltid fråga läkaren vad som ska hända, och varför."
  ],
  "step_why_ask_who": [
   "Apoteket eller läkaren. Det står också på förpackningen eller receptet."
+ ],
+ "step_why_asthma_sport": [
+  "Myt. Barn och unga med astma ska vara fysiskt aktiva precis som alla andra."
  ],
  "step_why_before_food": [
   "Innan man äter tvättar man händerna – särskilt efter att ha lekt ute. Då hamnar smuts och bakterier inte i maten."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Vila och något att dricka. Då kan kroppen använda krafterna till att bli frisk."
  ],
+ "step_why_finish_course": [
+  "Göra färdigt kuren så som läkaren sa – även om man känner sig frisk."
+ ],
  "step_why_forgotten_spots": [
   "Tummarna, mellan fingrarna och fingertopparna glöms ofta. Tvålen måste nå dem alla."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Nej tack, och berätta för en vuxen. Man tar aldrig någon annans medicin."
  ],
+ "step_why_fungus_spread": [
+  "Där man går barfota. Fotsvamp smittar med hudflagor, inte genom luften."
+ ],
  "step_why_germs_see": [
   "Nej. Bakterier och virus är alldeles för små för att se."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Falskt. Många bakterier är bra och bor i oss hela tiden. Bara några få gör oss sjuka."
+ ],
+ "step_why_insulin_from": [
+  "Utifrån. Vid typ 1-diabetes kan kroppen inte själv göra insulin."
+ ],
+ "step_why_leaflet": [
+  "I bipacksedeln som följer med medicinen. Man kan också fråga på apoteket."
  ],
  "step_why_lice_dirty": [
   "Falskt. Alla kan få löss, och vanligt schampo tvättar inte bort dem. Löss har inget med smuts att göra."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Fingertopparna och naglarna också. Det är där smutsen gömmer sig."
  ],
+ "step_why_old_medicine": [
+  "Lämnar den till apoteket."
+ ],
  "step_why_own_towel": [
   "En ren handduk var är bäst. En handduk som många använder kan sprida bakterier."
+ ],
+ "step_why_party_food": [
+  "Kolla maten tillsammans med honom. Då får han inte något han inte tål."
  ],
  "step_why_read_package": [
   "För att det står hur medicinen ska användas. Det gör man alltid först."
  ],
+ "step_why_resistant_who": [
+  "Bakterierna. En resistent bakterie dör inte av det antibiotikumet, så det kan inte längre användas mot den."
+ ],
+ "step_why_ringworm": [
+  "Myt. Revorm är en svampinfektion i huden – den har ingenting med maskar att göra."
+ ],
+ "step_why_share_claim": [
+  "Kolla det först. Då sprider hon inte något som är fel."
+ ],
  "step_why_sick_home": [
   "När man är sjuk stannar man hemma tills man är frisk igen. Det är bra för en själv – och de andra smittas inte."
+ ],
+ "step_why_side_effect": [
+  "Prata med läkaren. Man ändrar inte själv hur man tar medicinen."
  ],
  "step_why_small_cut": [
   "Tvätta rent och sätta på ett plåster. Då kommer bakterierna inte in."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Tvål och vatten. Vid magsjuka räcker inte handsprit ensamt."
  ],
+ "step_why_t1_sweets": [
+  "Myt. Vid typ 1-diabetes förstörs de celler i bukspottkörteln som gör insulin."
+ ],
  "step_why_tell_grownup": [
   "Säga det till en vuxen. Den vuxna kan ta hand om honom och ta reda på om man ska ringa läkaren."
+ ],
+ "step_why_triangle": [
+  "Att den kan göra en dåsig och ge långsammare reaktioner. Det ska man tänka på innan man kör."
  ],
  "step_why_vaccine_free": [
   "De är gratis. Barnvaccinationsprogrammet erbjuds alla barn."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "En vuxen. Medicin får man bara av en vuxen."
  ],
+ "step_why_who_wrote": [
+  "På en sida skriven av läkare som inte säljer något – till exempel patienthandboken på sundhed.dk."
+ ],
  "subject": [
   "hälsa"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Tack för att du pratade med mig, {name}."
+ ],
+ "talk_chronic_1": [
+  "En kronisk sjukdom är en sjukdom man har länge – ofta hela livet. Astma är den vanligaste kroniska sjukdomen hos barn."
+ ],
+ "talk_chronic_2": [
+  "Vid astma är luftvägarna irriterade och blir trånga. Det ger hosta, särskilt på natten och när man anstränger sig, och ibland svårt att andas. Medicinen andas man oftast in."
+ ],
+ "talk_chronic_3": [
+  "Barn och unga med astma ska vara fysiskt aktiva precis som alla andra."
+ ],
+ "talk_chronic_4": [
+  "Vid typ 1-diabetes kan kroppen inte själv göra insulin. Insulinet ges utifrån med sprutor eller en pump, och man mäter sitt blodsocker flera gånger om dagen."
+ ],
+ "talk_chronic_5": [
+  "Födoämnesallergi betyder att kroppen reagerar på en viss sorts mat, till exempel mjölk, ägg, jordnötter eller nötter. Många barn växer ifrån det."
+ ],
+ "talk_chronic_6": [
+  "Allergisk chock är livsfarligt och kommer inom några minuter. Ring {emergency} direkt, och har personen en adrenalinpenna ska den användas."
+ ],
+ "talk_chronic_7": [
+  "Familj och vänner bör känna till tecknen. En god kamrat frågar hur man kan hjälpa, kommer ihåg vad den andra inte tål, och hämtar snabbt en vuxen om något är fel."
  ],
  "talk_clean_1": [
   "Under naglarna kan smuts gömma sig. Därför tvättar man också fingertopparna och naglarna när man tvättar händerna."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "Tvålen ska gnidas in i 15 till 20 sekunder – lika länge som en liten sång. Sedan sköljer man av tvålen och torkar händerna."
  ],
+ "talk_health_info_1": [
+  "På internet och sociala medier finns det mycket om hälsa – en del är rätt, och en del är fel."
+ ],
+ "talk_health_info_2": [
+  "Fråga dig själv: vem har skrivit det, vad vet de om det, och vill de sälja något till mig?"
+ ],
+ "talk_health_info_3": [
+  "Patienthåndbogen, patienthandboken på danska sundhed.dk, är gjord av läkare, gratis för alla och betald av det allmänna – den säljer ingenting."
+ ],
+ "talk_health_info_4": [
+  "När det gäller medicin är bipacksedeln och apoteket bra ställen att få svar."
+ ],
+ "talk_health_info_5": [
+  "Låter något för bra för att vara sant, så kolla det någonstans du kan lita på, eller fråga en läkare."
+ ],
  "talk_immune_1": [
   "Kroppen har ett eget försvar mot bakterier och virus. Det heter immunförsvaret."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Medicin får man bara av en vuxen, och den förvaras där små barn inte når den."
  ],
+ "talk_medicine_body_1": [
+  "Medicin behöver lite tid i kroppen innan den börjar verka – och hur lång tid skiljer sig från medicin till medicin."
+ ],
+ "talk_medicine_body_2": [
+  "Medicin kan ge biverkningar: verkningar man inte vill ha, utöver den man tar medicinen för. Man kan läsa om dem i bipacksedeln som följer med medicinen."
+ ],
+ "talk_medicine_body_3": [
+  "Tror man att man har en biverkning ska man prata med sin läkare – och inte själv ändra hur man tar medicinen."
+ ],
+ "talk_medicine_body_4": [
+  "Viss medicin får inte tas tillsammans med annan medicin – inte heller med medicin man kan köpa utan recept. Fråga läkaren eller apoteket först."
+ ],
+ "talk_medicine_body_5": [
+  "En röd varningstriangel på förpackningen betyder att medicinen kan göra en dåsig och ge långsammare reaktioner. Det ska man tänka på innan man kör."
+ ],
+ "talk_medicine_body_6": [
+  "Man tar aldrig någon annans medicin eller medicin efter utgångsdatum, och gammal medicin lämnar man till apoteket."
+ ],
  "talk_medicine_safety_1": [
   "Medicin kan hjälpa när man är sjuk. Men fel medicin kan vara farlig."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Medicin ska förvaras där små barn inte når den."
+ ],
+ "talk_microbes_1": [
+  "Mikroorganismer finns i flera sorter: bakterier, virus och svampar. Antibiotika fungerar bara mot bakterier – inte mot virus."
+ ],
+ "talk_microbes_2": [
+  "Svampar kan ge infektioner i huden och naglarna. Fotsvamp är vanligast – ungefär var tionde person har det."
+ ],
+ "talk_microbes_3": [
+  "Fotsvamp smittar med små hudflagor där man går barfota. Man förebygger det genom att torka ordentligt mellan tårna efter duschen och ha luftiga skor."
+ ],
+ "talk_microbes_4": [
+  "Bakterier kan ändra sina gener så att ett antibiotikum inte längre fungerar på dem. Det kallas resistens – det är bakterierna som blir resistenta, inte människan."
+ ],
+ "talk_microbes_5": [
+  "Ju mer antibiotika ett samhälle använder, desto fler resistenta bakterier blir det. Därför ger läkaren bara antibiotika när det behövs."
+ ],
+ "talk_microbes_6": [
+  "Har man börjat på en antibiotikakur ska den göras helt färdig, så som läkaren har sagt – även om man känner sig frisk."
  ],
  "talk_sneeze_1": [
   "När man hostar och nyser kommer det ut små droppar. I dem kan det finnas virus som smittar."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "att vara sjuk"
  ],
+ "topic_chronic": [
+  "kroniska sjukdomar"
+ ],
  "topic_clean": [
   "naglar, hår och handdukar"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "händer och handtvätt"
  ],
+ "topic_health_info": [
+  "pålitlig hälsokunskap"
+ ],
  "topic_immune": [
   "immunförsvaret"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "medicin och antibiotika"
  ],
+ "topic_medicine_body": [
+  "hur medicin fungerar"
+ ],
  "topic_medicine_safety": [
   "medicin och säkerhet"
+ ],
+ "topic_microbes": [
+  "bakterier, virus och svampar"
  ],
  "topic_sneeze": [
   "hosta och nysningar"

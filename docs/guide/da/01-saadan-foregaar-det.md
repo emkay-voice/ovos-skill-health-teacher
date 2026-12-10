@@ -33,5 +33,6 @@ Undervejs kan barnet sige »hint«, »sig det igen«, »det ved jeg ikke«, »je
 |---|---|---|
 | 1 | ca. 4–8 år | Hænder og håndvask · hoste og nys · negle, hår og håndklæder · bakterier og virus · at være syg · medicin og sikkerhed · lægen og vacciner |
 | 2 | ca. 8–12 år | Immunforsvaret · smitte og sygdomme · hvordan vacciner virker · medicin og antibiotika · lidt førstehjælp |
+| 3 | ca. 13 år og op, også voksne | Bakterier, virus og svampe · sådan virker medicin · pålidelig sundhedsviden · kroniske sygdomme |
 
-En forælder sætter barnets klassetrin i kontrolpanelet, som ved Emkays andre lærere; fra 3. klasse får barnet niveau 2.
+En forælder sætter barnets klassetrin i kontrolpanelet, som ved Emkays andre lærere; fra 3. klasse får barnet niveau 2 og fra 7. klasse niveau 3, ligesom voksne.

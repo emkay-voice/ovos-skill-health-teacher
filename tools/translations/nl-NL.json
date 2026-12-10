@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Medicijnen krijg je alleen van een volwassene.",
 "hint_sneeze": "Denk aan wat je hand daarna aanraakt.",
 "hint_vaccines": "Een vaccin leert het lichaam iets.",
-"poison_emergency": "Voelt iemand zich slecht, of wordt hij niet wakker, bel nu {emergency}.",
-"poison_heard": "Goed dat je het zegt. Haal meteen een volwassene.",
-"poison_line": "De volwassene kan {poison} bellen op {poison_number}. Zij weten wat je moet doen.",
-"poison_no_line": "De volwassene kan de dokter bellen en vertellen wat er is gebeurd.",
 "progress_none": "We hebben nog niets over gezondheid besproken, {name}.",
 "progress_talked": "{name} en ik hebben {topics} besproken.",
 "q_after_nose": "Sofie heeft haar neus gesnoten. En nu – handen wassen, of verder spelen?",
@@ -195,100 +191,718 @@
 "wash_thumbs": "Pak je duim vast en draai hem rond.",
 "wash_title": "Handen wassen",
 "wash_wet": "Handen in het water – plons, plons, plons!",
-"wash_wrists": "Rond je pols – die vergeten veel mensen."
+"wash_wrists": "Rond je pols – die vergeten veel mensen.",
+"topic_microbes": "bacteriën, virussen en schimmels",
+"topic_medicine_body": "hoe medicijnen werken",
+"topic_health_info": "betrouwbare kennis over gezondheid",
+"topic_chronic": "chronische ziektes",
+"talk_microbes_1": "Micro-organismen zijn er in verschillende soorten: bacteriën, virussen en schimmels. Antibiotica werken alleen tegen bacteriën – niet tegen virussen.",
+"talk_microbes_2": "Schimmels kunnen infecties in de huid en nagels geven. Voetschimmel komt het meest voor – ongeveer een op de tien mensen heeft het.",
+"talk_microbes_3": "Voetschimmel gaat over via kleine huidschilfers, waar mensen op blote voeten lopen. Je voorkomt het door na het douchen goed tussen je tenen af te drogen en luchtige schoenen te dragen.",
+"talk_microbes_4": "Bacteriën kunnen hun genen veranderen, zodat een antibioticum niet meer op ze werkt. Dat heet resistentie – de bacteriën worden resistent, niet de mens.",
+"talk_microbes_5": "Hoe meer antibiotica een samenleving gebruikt, hoe meer resistente bacteriën er komen. Daarom geeft de dokter alleen antibiotica als het nodig is.",
+"talk_microbes_6": "Ben je begonnen met een antibioticakuur, maak hem dan helemaal af zoals de dokter zei – ook als je je beter voelt.",
+"q_fungus_spread": "Waar gaat voetschimmel het meest over – waar mensen op blote voeten lopen, zoals in de kleedkamer, of via de lucht?",
+"step_why_fungus_spread": "Waar mensen op blote voeten lopen. Voetschimmel gaat over via huidschilfers, niet via de lucht.",
+"q_resistant_who": "Wie wordt resistent tegen antibiotica – de bacteriën of de mens?",
+"step_why_resistant_who": "De bacteriën. Een resistente bacterie wordt niet gedood door dat antibioticum, dus het werkt er niet meer tegen.",
+"q_antibiotics_more": "Waar of niet waar: hoe meer antibiotica een samenleving gebruikt, hoe meer resistente bacteriën er zijn.",
+"step_why_antibiotics_more": "Waar. Daarom gebruik je antibiotica alleen als het nodig is.",
+"q_finish_course": "Mads neemt al een paar dagen antibiotica en voelt zich weer goed. Moet hij de kuur afmaken zoals de dokter zei, of nu stoppen?",
+"step_why_finish_course": "De kuur afmaken zoals de dokter zei – ook als je je beter voelt.",
+"hint_microbes": "Antibiotica werken alleen op bacteriën.",
+"talk_medicine_body_1": "Een medicijn heeft wat tijd nodig in het lichaam voordat het gaat werken – en hoe lang verschilt per medicijn.",
+"talk_medicine_body_2": "Medicijnen kunnen bijwerkingen hebben: effecten die je niet wilt, naast het effect waarvoor je het neemt. Je kunt erover lezen in de bijsluiter die bij het medicijn zit.",
+"talk_medicine_body_3": "Denk je dat je een bijwerking hebt, praat dan met je dokter – en verander niet zelf hoe je het medicijn neemt.",
+"talk_medicine_body_4": "Sommige medicijnen mag je niet samen met andere nemen – ook niet met medicijnen die je zonder recept kunt kopen. Vraag het eerst aan de dokter of de apotheek.",
+"talk_medicine_body_5": "Een rode waarschuwingsdriehoek op de verpakking betekent dat het medicijn je slaperig kan maken en je reacties trager. Denk daaraan voordat je gaat rijden.",
+"talk_medicine_body_6": "Je neemt nooit het medicijn van iemand anders of een medicijn na de houdbaarheidsdatum, en oude medicijnen breng je terug naar de apotheek.",
+"q_leaflet": "Waar kun je lezen over de bijwerkingen van een medicijn – in de bijsluiter of op sociale media?",
+"step_why_leaflet": "In de bijsluiter die bij het medicijn zit. Je kunt het ook vragen bij de apotheek.",
+"q_side_effect": "Ida denkt dat haar nieuwe medicijn haar een bijwerking geeft. Wat is de slimme volgende stap – met de dokter praten, of zelf veranderen hoe ze het neemt?",
+"step_why_side_effect": "Met de dokter praten. Je verandert niet zelf hoe je een medicijn neemt.",
+"q_triangle": "Wat betekent een rode waarschuwingsdriehoek op een medicijnverpakking – dat het je slaperig kan maken, of dat het extra sterk is?",
+"step_why_triangle": "Dat het je slaperig kan maken en je reacties trager. Denk daaraan voordat je gaat rijden.",
+"q_old_medicine": "Wat doe je met oude medicijnen – terugbrengen naar de apotheek of in de vuilnisbak gooien?",
+"step_why_old_medicine": "Terugbrengen naar de apotheek.",
+"hint_medicine_body": "Twijfel je over een medicijn, vraag het dan aan de dokter of de apotheek.",
+"close_medicine_body_1": "Hoeveel medicijn je neemt, staat op de verpakking of het recept. De apotheek of de dokter beantwoordt vragen over medicijnen.",
+"talk_health_info_1": "Op internet en sociale media staat veel over gezondheid – sommige dingen kloppen, andere niet.",
+"talk_health_info_2": "Vraag jezelf af: wie heeft het geschreven, wat weten ze ervan, en willen ze me iets verkopen?",
+"talk_health_info_3": "Het Patienthåndbogen, het patiëntenhandboek op het Deense sundhed.dk, is gemaakt door artsen, gratis voor iedereen en betaald met publiek geld – het verkoopt niets.",
+"talk_health_info_4": "Over medicijnen zijn de bijsluiter en de apotheek goede plekken voor antwoorden.",
+"talk_health_info_5": "Klinkt iets te mooi om waar te zijn, check het dan op een plek die je kunt vertrouwen, of vraag het een dokter.",
+"q_ringworm": "Fabel of feit: ringworm komt door wormen.",
+"step_why_ringworm": "Fabel. Ringworm is een schimmelinfectie van de huid – het heeft niets met wormen te maken.",
+"q_t1_sweets": "Fabel of feit: diabetes type 1 komt van te veel snoep eten.",
+"step_why_t1_sweets": "Fabel. Bij diabetes type 1 worden de cellen in de alvleesklier die insuline maken kapotgemaakt.",
+"q_who_wrote": "Waar kun je een bewering over gezondheid het best checken – op een pagina van artsen die niets verkopen, of op een pagina die een wondermiddel verkoopt?",
+"step_why_who_wrote": "Op een pagina van artsen die niets verkopen – bijvoorbeeld het patiëntenhandboek op sundhed.dk.",
+"q_share_claim": "Emma ziet een video met een verrassende gezondheidstip. Moet ze die eerst op een betrouwbare plek checken, of meteen delen?",
+"step_why_share_claim": "Eerst checken. Dan verspreidt ze niets wat niet klopt.",
+"hint_health_info": "Denk aan wie het geschreven heeft.",
+"talk_chronic_1": "Een chronische ziekte heb je lang – vaak je hele leven. Astma is de meest voorkomende chronische ziekte bij kinderen.",
+"talk_chronic_2": "Bij astma zijn de luchtwegen geïrriteerd en worden ze nauw. Dat geeft hoesten, vooral 's nachts en bij inspanning, en soms benauwdheid. Het medicijn adem je meestal in.",
+"talk_chronic_3": "Kinderen en jongeren met astma moeten net zo veel bewegen als iedereen.",
+"talk_chronic_4": "Bij diabetes type 1 kan het lichaam zelf geen insuline maken. De insuline wordt van buitenaf gegeven, met spuiten of een pomp, en je meet je bloedsuiker een paar keer per dag.",
+"talk_chronic_5": "Voedselallergie betekent dat het lichaam reageert op een bepaald soort eten, bijvoorbeeld melk, eieren, pinda's of noten. Veel kinderen groeien eroverheen.",
+"talk_chronic_6": "Een allergische shock is levensgevaarlijk en komt binnen een paar minuten. Bel meteen {emergency}, en heeft de persoon een adrenalinepen, dan moet die gebruikt worden.",
+"talk_chronic_7": "Familie en vrienden moeten de tekens kennen. Een goede vriend vraagt hoe hij kan helpen, onthoudt wat de ander niet verdraagt, en haalt snel een volwassene als er iets mis is.",
+"q_asthma_sport": "Fabel of feit: kinderen met astma moeten niet sporten.",
+"step_why_asthma_sport": "Fabel. Kinderen en jongeren met astma moeten net zo veel bewegen als iedereen.",
+"q_allergy_shock": "Je vriendin heeft een notenallergie, en na een stuk taart zwelt ze op en kan ze niet goed ademen. Wat doe je – {emergency} bellen en haar adrenalinepen gebruiken, of afwachten?",
+"step_why_allergy_shock": "{emergency} bellen en de adrenalinepen gebruiken. Een allergische shock is levensgevaarlijk en moet meteen behandeld worden.",
+"q_insulin_from": "Bij diabetes type 1 – waar komt de insuline vandaan: van buitenaf met spuiten of een pomp, of maakt het lichaam het zelf?",
+"step_why_insulin_from": "Van buitenaf. Bij diabetes type 1 kan het lichaam zelf geen insuline maken.",
+"q_party_food": "Jonas heeft een melkallergie. Op het feest – moet je het eten samen met hem checken, of hem gewoon van alles geven?",
+"step_why_party_food": "Het eten samen met hem checken. Dan krijgt hij niets wat hij niet verdraagt.",
+"hint_chronic": "Denk aan wat je vriend helpt."
 },
 "O": {
-"wash_first": ["eerst haar handen wassen", "handen wassen", "wassen", "eerst wassen"],
-"eat_now": ["meteen eten", "eten", "nu eten"],
-"song_long": ["zo lang als een liedje", "een liedje", "liedje", "lang"],
-"quick_splash": ["een snelle spetter", "een spetter", "snel", "kort"],
-"missing_spots": ["hij is zijn duimen en tussen zijn vingers vergeten", "vergeten", "hij is iets vergeten", "duimen"],
-"all_done": ["hij is klaar", "klaar", "dat is genoeg"],
-"in_sleeve": ["in zijn mouw", "mouw", "elleboog"],
-"in_hand": ["in zijn hand", "hand"],
-"wash_after": ["handen wassen", "wassen"],
-"play_on": ["verder spelen", "spelen", "doorspelen"],
-"stay_home": ["thuisblijven", "thuis", "hij blijft thuis"],
-"go_anyway": ["toch naar school", "school", "naar school gaan"],
-"clean_towel": ["een schone handdoek voor iedereen", "een handdoek voor iedereen", "eigen handdoek", "schone handdoek"],
-"shared_towel": ["die grote is prima", "die grote", "de grote handdoek"],
-"true": ["waar", "dat is waar", "klopt", "ja"],
-"false": ["niet waar", "dat is niet waar", "fout", "nee"],
-"wash_tips": ["vingertoppen ook", "vingertoppen", "nagels"],
-"palms_enough": ["handpalmen zijn genoeg", "handpalmen", "dat is genoeg"],
-"too_small": ["nee, het is te klein", "nee", "te klein", "het is te klein"],
-"can_see": ["ja", "ja dat kan"],
-"cough_hands": ["door hoesten, niezen en handen", "hoesten", "niezen", "handen"],
-"by_itself": ["hij komt gewoon vanzelf", "vanzelf"],
-"rest_drink": ["rust en iets drinken", "rust", "drinken"],
-"run_around": ["de hele dag rondrennen", "rondrennen", "rennen"],
-"tell_grownup": ["het tegen een volwassene zeggen", "een volwassene", "het zeggen"],
-"keep_quiet": ["voor zichzelf houden", "niets zeggen"],
-"get_grownup": ["een volwassene halen", "volwassene halen", "halen"],
-"try_one": ["er een proeven", "proeven", "er een eten"],
-"never_others": ["nee dank je zeggen en het tegen een volwassene zeggen", "nee dank je", "nee zeggen", "nee"],
-"share_ok": ["de pil nemen", "nemen", "ja"],
-"a_grownup": ["een volwassene", "volwassene"],
-"myself": ["mezelf", "zelf", "ik zelf"],
-"protects": ["om beschermd te zijn", "beschermd", "beschermen"],
-"makes_sick": ["om ziek te worden", "ziek worden", "maakt ziek"],
-"may_ask": ["je mag vragen stellen", "vragen", "ja"],
-"be_quiet": ["je moet stil zijn", "stil", "nee"],
-"defend": ["het lichaam verdedigen", "verdedigen", "vechten"],
-"colour": ["het bloed kleur geven", "kleur"],
-"many_viruses": ["er zijn veel verschillende verkoudheidsvirussen", "veel verschillende", "veel virussen"],
-"broken": ["de afweer is kapot", "kapot"],
-"virus": ["virus", "een virus"],
-"bacteria": ["bacterie", "een bacterie", "bacteriën"],
-"soap_water": ["zeep en water", "zeep", "wassen"],
-"spirit_only": ["handgel", "alcohol", "desinfectie"],
-"trains": ["traint de afweer", "traint", "trainen"],
-"free": ["ze zijn gratis", "gratis"],
-"expensive": ["ze zijn duur", "duur"],
-"myth": ["fabel", "dat is een fabel", "fout"],
-"fact": ["feit", "dat is een feit", "klopt"],
-"how_to_use": ["erop staat hoe je het gebruikt", "hoe je het gebruikt", "omdat het erop staat"],
-"looks_nice": ["hij ziet er mooi uit", "mooi"],
-"pharmacy_doctor": ["de apotheek of de dokter", "apotheek", "dokter"],
-"a_friend": ["een vriend", "vriend", "een vriendin"],
-"clean_plaster": ["schoonwassen en een pleister erop", "wassen", "pleister", "schoonmaken"],
-"leave_dirt": ["de aarde erin laten", "erin laten", "aarde"],
-"water_grownup": ["lauw water en een volwassene halen", "water", "onder water", "volwassene halen"],
-"wait_see": ["afwachten", "wachten"],
-"call_emergency": ["om hulp bellen", "bellen", "ambulance"],
-"just_plaster": ["alleen een pleister erop", "alleen een pleister", "pleister"]
+"wash_first": [
+"eerst haar handen wassen",
+"handen wassen",
+"wassen",
+"eerst wassen"
+],
+"eat_now": [
+"meteen eten",
+"eten",
+"nu eten"
+],
+"song_long": [
+"zo lang als een liedje",
+"een liedje",
+"liedje",
+"lang"
+],
+"quick_splash": [
+"een snelle spetter",
+"een spetter",
+"snel",
+"kort"
+],
+"missing_spots": [
+"hij is zijn duimen en tussen zijn vingers vergeten",
+"vergeten",
+"hij is iets vergeten",
+"duimen"
+],
+"all_done": [
+"hij is klaar",
+"klaar",
+"dat is genoeg"
+],
+"in_sleeve": [
+"in zijn mouw",
+"mouw",
+"elleboog"
+],
+"in_hand": [
+"in zijn hand",
+"hand"
+],
+"wash_after": [
+"handen wassen",
+"wassen"
+],
+"play_on": [
+"verder spelen",
+"spelen",
+"doorspelen"
+],
+"stay_home": [
+"thuisblijven",
+"thuis",
+"hij blijft thuis"
+],
+"go_anyway": [
+"toch naar school",
+"school",
+"naar school gaan"
+],
+"clean_towel": [
+"een schone handdoek voor iedereen",
+"een handdoek voor iedereen",
+"eigen handdoek",
+"schone handdoek"
+],
+"shared_towel": [
+"die grote is prima",
+"die grote",
+"de grote handdoek"
+],
+"true": [
+"waar",
+"dat is waar",
+"klopt",
+"ja"
+],
+"false": [
+"niet waar",
+"dat is niet waar",
+"fout",
+"nee"
+],
+"wash_tips": [
+"vingertoppen ook",
+"vingertoppen",
+"nagels"
+],
+"palms_enough": [
+"handpalmen zijn genoeg",
+"handpalmen",
+"dat is genoeg"
+],
+"too_small": [
+"nee, het is te klein",
+"nee",
+"te klein",
+"het is te klein"
+],
+"can_see": [
+"ja",
+"ja dat kan"
+],
+"cough_hands": [
+"door hoesten, niezen en handen",
+"hoesten",
+"niezen",
+"handen"
+],
+"by_itself": [
+"hij komt gewoon vanzelf",
+"vanzelf"
+],
+"rest_drink": [
+"rust en iets drinken",
+"rust",
+"drinken"
+],
+"run_around": [
+"de hele dag rondrennen",
+"rondrennen",
+"rennen"
+],
+"tell_grownup": [
+"het tegen een volwassene zeggen",
+"een volwassene",
+"het zeggen"
+],
+"keep_quiet": [
+"voor zichzelf houden",
+"niets zeggen"
+],
+"get_grownup": [
+"een volwassene halen",
+"volwassene halen",
+"halen"
+],
+"try_one": [
+"er een proeven",
+"proeven",
+"er een eten"
+],
+"never_others": [
+"nee dank je zeggen en het tegen een volwassene zeggen",
+"nee dank je",
+"nee zeggen",
+"nee"
+],
+"share_ok": [
+"de pil nemen",
+"nemen",
+"ja"
+],
+"a_grownup": [
+"een volwassene",
+"volwassene"
+],
+"myself": [
+"mezelf",
+"zelf",
+"ik zelf"
+],
+"protects": [
+"om beschermd te zijn",
+"beschermd",
+"beschermen"
+],
+"makes_sick": [
+"om ziek te worden",
+"ziek worden",
+"maakt ziek"
+],
+"may_ask": [
+"je mag vragen stellen",
+"vragen",
+"ja"
+],
+"be_quiet": [
+"je moet stil zijn",
+"stil",
+"nee"
+],
+"defend": [
+"het lichaam verdedigen",
+"verdedigen",
+"vechten"
+],
+"colour": [
+"het bloed kleur geven",
+"kleur"
+],
+"many_viruses": [
+"er zijn veel verschillende verkoudheidsvirussen",
+"veel verschillende",
+"veel virussen"
+],
+"broken": [
+"de afweer is kapot",
+"kapot"
+],
+"virus": [
+"virus",
+"een virus"
+],
+"bacteria": [
+"bacterie",
+"een bacterie",
+"bacteriën"
+],
+"soap_water": [
+"zeep en water",
+"zeep",
+"wassen"
+],
+"spirit_only": [
+"handgel",
+"alcohol",
+"desinfectie"
+],
+"trains": [
+"traint de afweer",
+"traint",
+"trainen"
+],
+"free": [
+"ze zijn gratis",
+"gratis"
+],
+"expensive": [
+"ze zijn duur",
+"duur"
+],
+"myth": [
+"fabel",
+"dat is een fabel",
+"fout"
+],
+"fact": [
+"feit",
+"dat is een feit",
+"klopt"
+],
+"how_to_use": [
+"erop staat hoe je het gebruikt",
+"hoe je het gebruikt",
+"omdat het erop staat"
+],
+"looks_nice": [
+"hij ziet er mooi uit",
+"mooi"
+],
+"pharmacy_doctor": [
+"de apotheek of de dokter",
+"apotheek",
+"dokter"
+],
+"a_friend": [
+"een vriend",
+"vriend",
+"een vriendin"
+],
+"clean_plaster": [
+"schoonwassen en een pleister erop",
+"wassen",
+"pleister",
+"schoonmaken"
+],
+"leave_dirt": [
+"de aarde erin laten",
+"erin laten",
+"aarde"
+],
+"water_grownup": [
+"lauw water en een volwassene halen",
+"water",
+"onder water",
+"volwassene halen"
+],
+"wait_see": [
+"afwachten",
+"wachten"
+],
+"call_emergency": [
+"om hulp bellen",
+"bellen",
+"ambulance"
+],
+"just_plaster": [
+"alleen een pleister erop",
+"alleen een pleister",
+"pleister"
+],
+"bare_feet": [
+"waar mensen op blote voeten lopen",
+"blote voeten",
+"de kleedkamer",
+"kleedkamer"
+],
+"through_air": [
+"via de lucht",
+"de lucht",
+"lucht"
+],
+"the_bacteria": [
+"de bacteriën",
+"bacteriën",
+"de bacterie"
+],
+"the_person": [
+"de mens",
+"mensen",
+"de persoon",
+"het lichaam"
+],
+"finish_course": [
+"de kuur afmaken",
+"afmaken",
+"doorgaan"
+],
+"stop_early": [
+"nu stoppen",
+"stoppen",
+"ophouden"
+],
+"in_leaflet": [
+"in de bijsluiter",
+"bijsluiter",
+"de bijsluiter",
+"in de verpakking"
+],
+"on_social": [
+"op sociale media",
+"sociale media",
+"tiktok",
+"online"
+],
+"talk_doctor": [
+"met de dokter praten",
+"de dokter",
+"dokter",
+"de dokter vragen"
+],
+"change_self": [
+"zelf veranderen",
+"zelf",
+"het veranderen",
+"zelf stoppen"
+],
+"drowsy": [
+"dat het je slaperig kan maken",
+"slaperig",
+"moe",
+"suf"
+],
+"extra_strong": [
+"dat het extra sterk is",
+"extra sterk",
+"sterk"
+],
+"back_pharmacy": [
+"terugbrengen naar de apotheek",
+"apotheek",
+"de apotheek",
+"terugbrengen"
+],
+"in_bin": [
+"in de vuilnisbak gooien",
+"vuilnisbak",
+"weggooien",
+"in de prullenbak"
+],
+"doctors_page": [
+"een pagina van artsen",
+"artsen",
+"de artsen",
+"sundhed.dk"
+],
+"sales_page": [
+"een pagina die een wondermiddel verkoopt",
+"wondermiddel",
+"die iets verkoopt",
+"de reclame"
+],
+"check_first": [
+"eerst checken",
+"checken",
+"het checken",
+"controleren"
+],
+"share_now": [
+"meteen delen",
+"delen",
+"het delen"
+],
+"call_and_pen": [
+"bellen en de adrenalinepen gebruiken",
+"bellen",
+"hulp bellen",
+"de pen",
+"adrenalinepen"
+],
+"from_outside": [
+"van buitenaf",
+"spuiten",
+"pomp",
+"een pomp"
+],
+"body_itself": [
+"het lichaam maakt het zelf",
+"het lichaam zelf",
+"het lichaam"
+],
+"check_food": [
+"het eten samen met hem checken",
+"het eten checken",
+"hem vragen",
+"samen met hem"
+],
+"give_anything": [
+"hem gewoon van alles geven",
+"van alles",
+"gewoon geven"
+]
 },
 "V": {
-"ask_care.voc": ["nummer van de huisartsenpost", "wie moet ik bellen als", "nummer van de vergiftigingen", "waar bel je als je ziek bent"],
-"ask_dose.voc": ["hoeveel medicijn", "hoeveel pillen", "dosis", "de dosis", "normale dosis", "hoeveel paracetamol", "hoeveel ibuprofen", "mag ik medicijnen nemen", "moet ik medicijnen nemen", "welk medicijn moet"],
-"ask_sick.voc": ["ben ik ziek", "heb ik griep", "heb ik koorts", "is mijn kind ziek", "wat heb ik", "heeft mijn kind koorts", "heb ik een infectie"],
-"care_numbers.intent": ["wie moet ik bellen als ik ziek ben", "wat is het nummer van de huisartsenpost", "wat is het nummer voor vergiftigingen", "waar kan ik bellen over medicijnen"],
-"explain.intent": ["leg {topic} nog eens uit", "vertel nog eens over {topic}"],
-"handwash.intent": ["nu wassen we onze handen", "was je handen met mij", "ik moet mijn handen wassen", "handen wassen", "help me mijn handen wassen", "hoe was je je handen"],
-"health_poison.voc": ["heeft pillen gegeten", "heeft medicijnen gegeten", "heeft pillen ingeslikt", "heeft afwasmiddel gedronken", "heeft wasmiddel gedronken", "heeft iets giftigs gegeten", "heeft iets giftigs gedronken", "heeft te veel pillen genomen", "is vergiftigd", "heeft paddenstoelen gegeten"],
-"lesson.intent": ["leer me over gezondheid", "leer me over hygiëne", "start de gezondheidsleraar", "leer me over {topic}", "vertel me over {topic}", "laten we praten over {topic}", "ik wil leren over {topic}"],
-"medicine_question.intent": ["hoeveel medicijn mag ik nemen", "hoeveel pillen mag ik nemen", "hoeveel paracetamol mag mijn kind", "wat is de dosis paracetamol", "wat is een normale dosis", "mag ik medicijnen nemen", "welk medicijn moet ik nemen"],
-"progress.intent": ["wat hebben we besproken bij de gezondheidsleraar", "wat heb ik geleerd over gezondheid"],
-"qa_antibiotics_cold.voc": ["helpen antibiotica tegen verkoudheid", "werken antibiotica tegen verkoudheid"],
-"qa_bacteria_virus.voc": ["verschil tussen bacteriën en virussen", "verschil bacteriën en virussen"],
-"qa_cold_spread.voc": ["is verkoudheid besmettelijk", "kun je verkoudheid overdragen"],
-"qa_vaccine_how.voc": ["hoe werkt een vaccin", "hoe werken vaccins", "wat doet een vaccin"],
-"qa_wash_long.voc": ["hoe lang moet je je handen wassen", "hoe lang moet ik mijn handen wassen"],
-"sick_question.intent": ["ben ik ziek", "heb ik griep", "heb ik koorts", "is mijn kind ziek", "wat heb ik", "heeft mijn kind koorts"],
-"subject.voc": ["gezondheid", "hygiëne", "gezondheidsleraar", "ziekte en medicijnen"],
-"topic_being_sick.voc": ["ziek zijn", "ziek", "ziekte"],
-"topic_clean.voc": ["nagels", "luizen", "handdoeken", "haar"],
-"topic_doctor_vaccine.voc": ["de dokter", "naar de dokter", "prikken"],
-"topic_first_aid.voc": ["eerste hulp", "pleisters", "brandwonden", "wondjes"],
-"topic_germs.voc": ["bacteriën", "virussen", "bacteriën en virussen", "bacillen"],
-"topic_hands.voc": ["handen wassen", "handen", "handhygiëne"],
-"topic_immune.voc": ["het afweersysteem", "afweer", "witte bloedcellen"],
-"topic_infections.voc": ["besmetting", "besmettelijke ziektes", "verkoudheid", "griep", "buikgriep", "waterpokken"],
-"topic_medicine.voc": ["medicijnen", "antibiotica", "penicilline"],
-"topic_medicine_safety.voc": ["medicijnen en veiligheid", "pillen"],
-"topic_sneeze.voc": ["hoesten", "niezen", "hoesten en niezen", "nies"],
-"topic_vaccines.voc": ["vaccins", "vaccin", "vaccinatie"]
+"ask_care.voc": [
+"nummer van de huisartsenpost",
+"wie moet ik bellen als",
+"nummer van de vergiftigingen",
+"waar bel je als je ziek bent"
+],
+"ask_dose.voc": [
+"hoeveel medicijn",
+"hoeveel pillen",
+"dosis",
+"de dosis",
+"normale dosis",
+"hoeveel paracetamol",
+"hoeveel ibuprofen",
+"mag ik medicijnen nemen",
+"moet ik medicijnen nemen",
+"welk medicijn moet"
+],
+"ask_sick.voc": [
+"ben ik ziek",
+"heb ik griep",
+"heb ik koorts",
+"is mijn kind ziek",
+"wat heb ik",
+"heeft mijn kind koorts",
+"heb ik een infectie"
+],
+"care_numbers.intent": [
+"wie moet ik bellen als ik ziek ben",
+"wat is het nummer van de huisartsenpost",
+"wat is het nummer voor vergiftigingen",
+"waar kan ik bellen over medicijnen"
+],
+"explain.intent": [
+"leg {topic} nog eens uit",
+"vertel nog eens over {topic}"
+],
+"handwash.intent": [
+"nu wassen we onze handen",
+"was je handen met mij",
+"ik moet mijn handen wassen",
+"handen wassen",
+"help me mijn handen wassen",
+"hoe was je je handen"
+],
+"lesson.intent": [
+"leer me over gezondheid",
+"leer me over hygiëne",
+"start de gezondheidsleraar",
+"leer me over {topic}",
+"vertel me over {topic}",
+"laten we praten over {topic}",
+"ik wil leren over {topic}"
+],
+"medicine_question.intent": [
+"hoeveel medicijn mag ik nemen",
+"hoeveel pillen mag ik nemen",
+"hoeveel paracetamol mag mijn kind",
+"wat is de dosis paracetamol",
+"wat is een normale dosis",
+"mag ik medicijnen nemen",
+"welk medicijn moet ik nemen"
+],
+"progress.intent": [
+"wat hebben we besproken bij de gezondheidsleraar",
+"wat heb ik geleerd over gezondheid"
+],
+"qa_antibiotics_cold.voc": [
+"helpen antibiotica tegen verkoudheid",
+"werken antibiotica tegen verkoudheid"
+],
+"qa_bacteria_virus.voc": [
+"verschil tussen bacteriën en virussen",
+"verschil bacteriën en virussen"
+],
+"qa_cold_spread.voc": [
+"is verkoudheid besmettelijk",
+"kun je verkoudheid overdragen"
+],
+"qa_vaccine_how.voc": [
+"hoe werkt een vaccin",
+"hoe werken vaccins",
+"wat doet een vaccin"
+],
+"qa_wash_long.voc": [
+"hoe lang moet je je handen wassen",
+"hoe lang moet ik mijn handen wassen"
+],
+"sick_question.intent": [
+"ben ik ziek",
+"heb ik griep",
+"heb ik koorts",
+"is mijn kind ziek",
+"wat heb ik",
+"heeft mijn kind koorts"
+],
+"subject.voc": [
+"gezondheid",
+"hygiëne",
+"gezondheidsleraar",
+"ziekte en medicijnen"
+],
+"topic_being_sick.voc": [
+"ziek zijn",
+"ziek",
+"ziekte"
+],
+"topic_clean.voc": [
+"nagels",
+"luizen",
+"handdoeken",
+"haar"
+],
+"topic_doctor_vaccine.voc": [
+"de dokter",
+"naar de dokter",
+"prikken"
+],
+"topic_first_aid.voc": [
+"eerste hulp",
+"pleisters",
+"brandwonden",
+"wondjes"
+],
+"topic_germs.voc": [
+"bacteriën",
+"virussen",
+"bacteriën en virussen",
+"bacillen"
+],
+"topic_hands.voc": [
+"handen wassen",
+"handen",
+"handhygiëne"
+],
+"topic_immune.voc": [
+"het afweersysteem",
+"afweer",
+"witte bloedcellen"
+],
+"topic_infections.voc": [
+"besmetting",
+"besmettelijke ziektes",
+"verkoudheid",
+"griep",
+"buikgriep",
+"waterpokken"
+],
+"topic_medicine.voc": [
+"medicijnen",
+"antibiotica",
+"penicilline"
+],
+"topic_medicine_safety.voc": [
+"medicijnen en veiligheid",
+"pillen"
+],
+"topic_sneeze.voc": [
+"hoesten",
+"niezen",
+"hoesten en niezen",
+"nies"
+],
+"topic_vaccines.voc": [
+"vaccins",
+"vaccin",
+"vaccinatie"
+],
+"topic_microbes.voc": [
+"schimmels",
+"schimmel",
+"voetschimmel",
+"resistentie",
+"antibioticaresistentie",
+"resistente bacteriën"
+],
+"topic_medicine_body.voc": [
+"hoe medicijnen werken",
+"bijwerkingen",
+"bijsluiter",
+"medicijnen in het lichaam"
+],
+"topic_health_info.voc": [
+"betrouwbare kennis over gezondheid",
+"gezondheidsfabels",
+"fabels over gezondheid",
+"nepgezondheidsadvies",
+"gezondheidsinformatie"
+],
+"topic_chronic.voc": [
+"chronische ziektes",
+"chronische ziekte",
+"astma",
+"diabetes",
+"diabetes type 1",
+"voedselallergie",
+"allergie"
+]
 },
-"SKILL": {"name": "Gezondheidsleraar", "description": "Hygiëne, bacteriën, ziekte en medicijnen: een handenwasmaatje, hoesten en niezen in je mouw, hoe ziektes zich verspreiden, vaccins en medicijnen alleen van een volwassene. Nooit doseringen of diagnoses, altijd waar je kunt bellen. Gebaseerd op de Deense bronnen sundhed.dk, Sundhedsstyrelsen en Statens Serum Institut. Machinevertaald, en de teksten zijn nog niet nagekeken door zorgverleners.", "examples": ["Nu wassen we onze handen.", "Leer me over gezondheid.", "Vertel me over bacteriën en virussen.", "Hoe werkt een vaccin?", "Hoe lang moet je je handen wassen?", "Wie moet ik bellen als ik ziek ben?"]},
-"PANEL": {"health.title": "Gezondheidsleraar", "health.intro": "Hygiëne, bacteriën, ziekte en medicijnen – en een handenwasmaatje dat 20–30 seconden met je je handen wast. De leraar noemt nooit doseringen of hoeveelheden medicijnen, stelt nooit diagnoses en zegt altijd waar je belt: de huisarts, de huisartsenpost en het alarmnummer, op basis van het land in Emkays locatie.", "health.privacy": "De leraar vraagt nooit naar je eigen ziektes en slaat niets op over gezondheid – alleen welke onderwerpen besproken zijn.", "health.not_reviewed": "Nog niet nagekeken: nog geen zorgverlener (arts, verpleegkundige, jeugdverpleegkundige of apotheker) heeft de teksten gelezen, en deze vertaling is machinevertaald. Het is een alfaversie: probeer hem samen met je kind en lees eerst de handleiding. Emkays winkel markeert hem als niet nagekeken.", "health.handwash_music": "Muziek bij het handen wassen", "health.handwash_music.hint": "De jamband speelt een deuntje terwijl jullie je handen wassen – als die geïnstalleerd is."}
+"SKILL": {
+"name": "Gezondheidsleraar",
+"description": "Hygiëne, bacteriën, ziekte en medicijnen: een handenwasmaatje, hoesten en niezen in je mouw, hoe ziektes zich verspreiden, vaccins en medicijnen alleen van een volwassene. Nooit doseringen of diagnoses, altijd waar je kunt bellen. Gebaseerd op de Deense bronnen sundhed.dk, Sundhedsstyrelsen en Statens Serum Institut. Machinevertaald, en de teksten zijn nog niet nagekeken door zorgverleners.",
+"examples": [
+"Nu wassen we onze handen.",
+"Leer me over gezondheid.",
+"Vertel me over bacteriën en virussen.",
+"Hoe werkt een vaccin?",
+"Hoe lang moet je je handen wassen?",
+"Wie moet ik bellen als ik ziek ben?"
+]
+},
+"PANEL": {
+"health.title": "Gezondheidsleraar",
+"health.intro": "Hygiëne, bacteriën, ziekte en medicijnen – en een handenwasmaatje dat 20–30 seconden met je je handen wast. De leraar noemt nooit doseringen of hoeveelheden medicijnen, stelt nooit diagnoses en zegt altijd waar je belt: de huisarts, de huisartsenpost en het alarmnummer, op basis van het land in Emkays locatie.",
+"health.privacy": "De leraar vraagt nooit naar je eigen ziektes en slaat niets op over gezondheid – alleen welke onderwerpen besproken zijn.",
+"health.not_reviewed": "Nog niet nagekeken: nog geen zorgverlener (arts, verpleegkundige, jeugdverpleegkundige of apotheker) heeft de teksten gelezen, en deze vertaling is machinevertaald. Het is een alfaversie: probeer hem samen met je kind en lees eerst de handleiding. Emkays winkel markeert hem als niet nagekeken.",
+"health.handwash_music": "Muziek bij het handen wassen",
+"health.handwash_music.hint": "De jamband speelt een deuntje terwijl jullie je handen wassen – als die geïnstalleerd is."
+}
 }

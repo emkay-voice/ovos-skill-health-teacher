@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Lembre: remédio só de um adulto, e perguntas sobre remédio para a farmácia ou o médico."
  ],
+ "close_medicine_body_1": [
+  "Quanto remédio tomar está na embalagem ou na receita. A farmácia ou o médico respondem perguntas sobre remédios."
+ ],
  "close_medicine_safety_1": [
   "Quanto remédio tomar está na embalagem ou na receita. A farmácia ou o médico respondem perguntas sobre remédios."
  ],
  "hint_being_sick": [
   "Pense no que o corpo precisa para melhorar."
+ ],
+ "hint_chronic": [
+  "Pense no que ajuda o seu amigo."
  ],
  "hint_clean": [
   "Pense em onde os germes podem se esconder."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Pense em onde a sujeira pode se esconder."
  ],
+ "hint_health_info": [
+  "Pense em quem escreveu isso."
+ ],
  "hint_immune": [
   "O corpo tem seus próprios defensores."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Os antibióticos funcionam contra bactérias."
  ],
+ "hint_medicine_body": [
+  "Quando tiver dúvida sobre remédio, pergunte ao médico ou na farmácia."
+ ],
  "hint_medicine_safety": [
   "Remédio a gente só recebe de um adulto."
+ ],
+ "hint_microbes": [
+  "Antibiótico só funciona em bactérias."
  ],
  "hint_sneeze": [
   "Pense no que a mão toca depois."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "ele já terminou"
  ],
+ "opt_back_pharmacy": [
+  "levar de volta à farmácia"
+ ],
  "opt_bacteria": [
   "bactéria"
  ],
+ "opt_bare_feet": [
+  "onde as pessoas andam descalças"
+ ],
  "opt_be_quiet": [
   "tem que ficar quieto"
+ ],
+ "opt_body_itself": [
+  "o corpo faz sozinho"
  ],
  "opt_broken": [
   "as defesas estão quebradas"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "ele aparece sozinho"
  ],
+ "opt_call_and_pen": [
+  "ligar e usar a caneta de adrenalina"
+ ],
  "opt_call_emergency": [
   "ligar pedindo ajuda"
  ],
  "opt_can_see": [
   "sim"
+ ],
+ "opt_change_self": [
+  "mudar sozinha"
+ ],
+ "opt_check_first": [
+  "conferir primeiro"
+ ],
+ "opt_check_food": [
+  "conferir a comida junto com ele"
  ],
  "opt_clean_plaster": [
   "lavar bem e pôr um curativo"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "defendem o corpo"
  ],
+ "opt_doctors_page": [
+  "uma página escrita por médicos"
+ ],
+ "opt_drowsy": [
+  "que ele pode dar sono"
+ ],
  "opt_eat_now": [
   "comer logo"
  ],
  "opt_expensive": [
   "são caras"
+ ],
+ "opt_extra_strong": [
+  "que é extraforte"
  ],
  "opt_fact": [
   "fato"
@@ -128,11 +173,20 @@
  "opt_false": [
   "falso"
  ],
+ "opt_finish_course": [
+  "terminar o tratamento"
+ ],
  "opt_free": [
   "são de graça"
  ],
+ "opt_from_outside": [
+  "de fora"
+ ],
  "opt_get_grownup": [
   "chamar um adulto"
+ ],
+ "opt_give_anything": [
+  "dar qualquer coisa para ele"
  ],
  "opt_go_anyway": [
   "ir para a escola mesmo assim"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "diz como usar"
  ],
+ "opt_in_bin": [
+  "jogar no lixo"
+ ],
  "opt_in_hand": [
   "na mão"
+ ],
+ "opt_in_leaflet": [
+  "na bula"
  ],
  "opt_in_sleeve": [
   "na manga"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "dizer não, obrigada, e contar para um adulto"
  ],
+ "opt_on_social": [
+  "nas redes sociais"
+ ],
  "opt_palms_enough": [
   "as palmas bastam"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "correr o dia inteiro"
  ],
+ "opt_sales_page": [
+  "uma página que vende uma cura milagrosa"
+ ],
+ "opt_share_now": [
+  "compartilhar na hora"
+ ],
  "opt_share_ok": [
   "tomar o comprimido"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "ficar em casa"
  ],
+ "opt_stop_early": [
+  "parar agora"
+ ],
+ "opt_talk_doctor": [
+  "conversar com o médico"
+ ],
  "opt_tell_grownup": [
   "contar para um adulto"
+ ],
+ "opt_the_bacteria": [
+  "as bactérias"
+ ],
+ "opt_the_person": [
+  "a pessoa"
+ ],
+ "opt_through_air": [
+  "pelo ar"
  ],
  "opt_too_small": [
   "não, ele é pequeno demais"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "água morna e chamar um adulto"
  ],
- "poison_emergency": [
-  "Se alguém está passando mal ou não acorda, ligue {emergency} agora."
- ],
- "poison_heard": [
-  "Que bom que você contou. Chame um adulto agora mesmo."
- ],
- "poison_line": [
-  "O adulto pode ligar para {poison} no {poison_number}. Eles sabem o que fazer."
- ],
- "poison_no_line": [
-  "O adulto pode ligar para o médico e contar o que aconteceu."
- ],
  "progress_none": [
   "A gente ainda não viu nada sobre saúde, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "A Sofie assoou o nariz. E agora – lavar as mãos, ou continuar brincando?"
  ],
+ "q_allergy_shock": [
+  "Sua amiga tem alergia a castanhas e, depois de um pedaço de bolo, ela incha e não consegue respirar direito. O que se faz – ligar {emergency} e usar a caneta de adrenalina dela, ou esperar para ver?"
+ ],
  "q_antibiotics_cold": [
   "Mito ou fato: antibiótico cura resfriado."
+ ],
+ "q_antibiotics_more": [
+  "Verdadeiro ou falso: quanto mais antibiótico uma sociedade usa, mais bactérias resistentes existem."
  ],
  "q_ask_doctor": [
   "Dá para fazer perguntas para o médico, ou tem que ficar quieto?"
  ],
  "q_ask_who": [
   "Quem pode dizer quanto remédio tomar – a farmácia ou o médico, ou um amigo?"
+ ],
+ "q_asthma_sport": [
+  "Mito ou fato: criança com asma deve ficar longe do esporte."
  ],
  "q_before_food": [
   "A Ida brincou no quintal, e agora é hora de comer. Ela deve lavar as mãos primeiro, ou comer logo?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "A Lærke está resfriada. O que ajuda mais o corpo – descansar e beber alguma coisa, ou correr o dia inteiro?"
  ],
+ "q_finish_course": [
+  "O Mads está tomando antibiótico há alguns dias e já se sente bem. Ele deve terminar o tratamento do jeito que o médico falou, ou parar agora?"
+ ],
  "q_forgotten_spots": [
   "O Noah só lava a parte de dentro das mãos. Ele esqueceu os polegares e entre os dedos, ou já terminou?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "A Freja está com dor de cabeça. A amiga dela diz: «Você pode tomar um dos meus comprimidos.» A Freja deve dizer não, obrigada, e contar para um adulto, ou tomar o comprimido?"
  ],
+ "q_fungus_spread": [
+  "Onde o pé de atleta passa mais – onde as pessoas andam descalças, como no vestiário, ou pelo ar?"
+ ],
  "q_germs_see": [
   "Dá para ver um vírus com os olhos? Não, ele é pequeno demais – ou sim?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Verdadeiro ou falso: todas as bactérias são perigosas."
+ ],
+ "q_insulin_from": [
+  "No diabetes tipo 1, de onde vem a insulina – de fora, com injeções ou uma bomba, ou o corpo faz sozinho?"
+ ],
+ "q_leaflet": [
+  "Onde dá para ler sobre os efeitos colaterais de um remédio – na bula ou nas redes sociais?"
  ],
  "q_lice_dirty": [
   "Verdadeiro ou falso: a gente só pega piolho se estiver sujo."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "A Clara tem sujeira embaixo das unhas. Ela deve lavar as pontas dos dedos também, ou as palmas bastam?"
  ],
+ "q_old_medicine": [
+  "O que se faz com remédio velho – leva de volta à farmácia ou joga no lixo?"
+ ],
  "q_own_towel": [
   "Na sala de aula tem uma toalha grande que todo mundo usa. Uma toalha limpa para cada um é melhor, ou a grande está boa?"
+ ],
+ "q_party_food": [
+  "O Jonas tem alergia a leite. Na festa, é melhor conferir a comida junto com ele, ou dar qualquer coisa para ele?"
  ],
  "q_read_package": [
   "Por que o adulto lê a embalagem antes de você tomar um remédio – porque diz como usar, ou porque é bonita?"
  ],
+ "q_resistant_who": [
+  "Quem fica resistente aos antibióticos – as bactérias ou a pessoa?"
+ ],
+ "q_ringworm": [
+  "Mito ou fato: a micose chamada tinha é causada por vermes."
+ ],
+ "q_share_claim": [
+  "A Emma vê um vídeo com uma dica de saúde surpreendente. Ela deve conferir primeiro num lugar confiável, ou compartilhar na hora?"
+ ],
  "q_sick_home": [
   "O Malte está com febre e se sentindo mal. Ele deve ficar em casa, ou ir para a escola mesmo assim?"
+ ],
+ "q_side_effect": [
+  "A Ida acha que o remédio novo está dando um efeito colateral. Qual é o próximo passo esperto – conversar com o médico, ou mudar sozinha o jeito de tomar?"
  ],
  "q_small_cut": [
   "O Sebastian ralou um pouquinho o joelho. Qual é o próximo passo esperto – lavar bem e pôr um curativo, ou deixar a terra lá dentro?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "Quando tem virose de barriga por aí – deve-se lavar as mãos com água e sabão, ou álcool em gel basta?"
  ],
+ "q_t1_sweets": [
+  "Mito ou fato: diabetes tipo 1 vem de comer doce demais."
+ ],
  "q_tell_grownup": [
   "O Oscar está com dor de barriga e se sentindo mal. Ele deve contar para um adulto, ou guardar para si?"
+ ],
+ "q_triangle": [
+  "O que quer dizer um triângulo vermelho na embalagem de um remédio – que ele pode dar sono, ou que é extraforte?"
  ],
  "q_vaccine_free": [
   "Quanto custam as vacinas das crianças na Dinamarca – são de graça, ou são caras?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Quem pode te dar remédio – um adulto, ou você pode tomar sozinho?"
+ ],
+ "q_who_wrote": [
+  "Onde é melhor conferir uma afirmação sobre saúde – numa página escrita por médicos que não vendem nada, ou numa página que vende uma cura milagrosa?"
  ],
  "qa_antibiotics_cold": [
   "Não. Antibiótico não funciona contra resfriado, porque o resfriado é causado por vírus. Ele passa sozinho. É o que diz o site dinamarquês sundhed.dk."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "Depois de assoar o nariz, a gente lava as mãos. Assim o vírus não fica nelas."
  ],
+ "step_why_allergy_shock": [
+  "Ligar {emergency} e usar a caneta de adrenalina. O choque alérgico é perigoso para a vida e tem que ser tratado na hora."
+ ],
  "step_why_antibiotics_cold": [
   "Mito. O resfriado vem de vírus, e antibiótico não funciona contra vírus."
+ ],
+ "step_why_antibiotics_more": [
+  "Verdadeiro. Por isso antibiótico só se usa quando precisa."
  ],
  "step_why_ask_doctor": [
   "Sempre dá para perguntar ao médico o que vai acontecer, e por quê."
  ],
  "step_why_ask_who": [
   "A farmácia ou o médico. Também está na embalagem ou na receita."
+ ],
+ "step_why_asthma_sport": [
+  "Mito. Crianças e jovens com asma devem fazer atividade física igual a todo mundo."
  ],
  "step_why_before_food": [
   "Antes de comer, a gente lava as mãos – principalmente depois de brincar lá fora. Assim a sujeira e os germes não vão para a comida."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Descansar e beber alguma coisa. Assim o corpo pode usar a força para melhorar."
  ],
+ "step_why_finish_course": [
+  "Terminar o tratamento do jeito que o médico falou – mesmo que já se sinta bem."
+ ],
  "step_why_forgotten_spots": [
   "Os polegares, entre os dedos e as pontas dos dedos muitas vezes são esquecidos. O sabão tem que chegar em tudo."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Não, obrigada, e contar para um adulto. Nunca se toma o remédio de outra pessoa."
  ],
+ "step_why_fungus_spread": [
+  "Onde as pessoas andam descalças. O pé de atleta passa por escamas de pele, não pelo ar."
+ ],
  "step_why_germs_see": [
   "Não. Bactérias e vírus são pequenos demais para ver."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Falso. Muitas bactérias são boas e vivem em nós o tempo todo. Só algumas deixam a gente doente."
+ ],
+ "step_why_insulin_from": [
+  "De fora. No diabetes tipo 1, o corpo não consegue fazer insulina sozinho."
+ ],
+ "step_why_leaflet": [
+  "Na bula que vem com o remédio. Também dá para perguntar na farmácia."
  ],
  "step_why_lice_dirty": [
   "Falso. Qualquer um pode pegar piolho, e xampu comum não tira eles. Piolho não tem nada a ver com sujeira."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "As pontas dos dedos e as unhas também. É ali que a sujeira se esconde."
  ],
+ "step_why_old_medicine": [
+  "Leva de volta à farmácia."
+ ],
  "step_why_own_towel": [
   "Uma toalha limpa para cada um é o melhor. Uma toalha que muita gente usa pode espalhar germes."
+ ],
+ "step_why_party_food": [
+  "Conferir a comida junto com ele. Assim ele não recebe nada que não pode comer."
  ],
  "step_why_read_package": [
   "Porque diz como usar o remédio. Isso sempre se faz primeiro."
  ],
+ "step_why_resistant_who": [
+  "As bactérias. Uma bactéria resistente não morre com aquele antibiótico, então ele não serve mais contra ela."
+ ],
+ "step_why_ringworm": [
+  "Mito. A tinha é uma infecção de pele por fungos – não tem nada a ver com vermes."
+ ],
+ "step_why_share_claim": [
+  "Conferir primeiro. Assim ela não espalha uma coisa errada."
+ ],
  "step_why_sick_home": [
   "Quando a gente está doente, fica em casa até melhorar. É bom para a gente – e os outros não pegam."
+ ],
+ "step_why_side_effect": [
+  "Conversar com o médico. Ninguém muda sozinho o jeito de tomar um remédio."
  ],
  "step_why_small_cut": [
   "Lavar bem e pôr um curativo. Assim os germes não entram."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Água e sabão. Na virose de barriga, só álcool em gel não basta."
  ],
+ "step_why_t1_sweets": [
+  "Mito. No diabetes tipo 1, as células do pâncreas que fazem insulina são destruídas."
+ ],
  "step_why_tell_grownup": [
   "Contar para um adulto. O adulto pode cuidar dele e ver se precisa ligar para o médico."
+ ],
+ "step_why_triangle": [
+  "Que ele pode dar sono e deixar as reações mais lentas. Tem que pensar nisso antes de dirigir."
  ],
  "step_why_vaccine_free": [
   "São de graça. O programa de vacinação infantil é oferecido a todas as crianças."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "Um adulto. Remédio a gente só recebe de um adulto."
  ],
+ "step_why_who_wrote": [
+  "Numa página escrita por médicos que não vendem nada – por exemplo o manual do paciente no sundhed.dk."
+ ],
  "subject": [
   "saúde"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Obrigado por conversar comigo, {name}."
+ ],
+ "talk_chronic_1": [
+  "Uma doença crônica é uma doença que a gente tem por muito tempo – muitas vezes a vida toda. A asma é a doença crônica mais comum nas crianças."
+ ],
+ "talk_chronic_2": [
+  "Na asma, as vias respiratórias ficam irritadas e estreitas. Isso dá tosse, principalmente à noite e com esforço, e às vezes falta de ar. O remédio normalmente é inalado."
+ ],
+ "talk_chronic_3": [
+  "Crianças e jovens com asma devem fazer atividade física igual a todo mundo."
+ ],
+ "talk_chronic_4": [
+  "No diabetes tipo 1, o corpo não consegue fazer insulina sozinho. A insulina é dada de fora, com injeções ou uma bomba, e a pessoa mede o açúcar no sangue várias vezes por dia."
+ ],
+ "talk_chronic_5": [
+  "Alergia alimentar quer dizer que o corpo reage a um certo alimento, por exemplo leite, ovo, amendoim ou castanhas. Muitas crianças perdem a alergia quando crescem."
+ ],
+ "talk_chronic_6": [
+  "O choque alérgico é perigoso para a vida e aparece em poucos minutos. Ligue {emergency} na hora e, se a pessoa tiver uma caneta de adrenalina, ela deve ser usada."
+ ],
+ "talk_chronic_7": [
+  "A família e os amigos devem conhecer os sinais. Um bom amigo pergunta como pode ajudar, lembra o que o outro não pode comer, e chama rápido um adulto se algo estiver errado."
  ],
  "talk_clean_1": [
   "Embaixo das unhas a sujeira pode se esconder. Por isso, quando a gente lava as mãos, lava também as pontas dos dedos e as unhas."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "O sabão a gente esfrega por 15 a 20 segundos – o tempo de uma musiquinha. Depois enxágua o sabão e seca as mãos."
  ],
+ "talk_health_info_1": [
+  "Na internet e nas redes sociais tem muita coisa sobre saúde – algumas certas, outras erradas."
+ ],
+ "talk_health_info_2": [
+  "Pergunte a si mesmo: quem escreveu isso, o que sabe sobre o assunto, e quer me vender alguma coisa?"
+ ],
+ "talk_health_info_3": [
+  "O Patienthåndbogen, o manual do paciente no site dinamarquês sundhed.dk, é feito por médicos, é de graça para todos e pago com dinheiro público – ele não vende nada."
+ ],
+ "talk_health_info_4": [
+  "Sobre remédios, a bula e a farmácia são bons lugares para ter respostas."
+ ],
+ "talk_health_info_5": [
+  "Se alguma coisa parece boa demais para ser verdade, confira num lugar confiável, ou pergunte a um médico."
+ ],
  "talk_immune_1": [
   "O corpo tem sua própria defesa contra bactérias e vírus. Ela se chama sistema imunológico."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Remédio a gente só recebe de um adulto, e ele fica onde as crianças pequenas não alcançam."
  ],
+ "talk_medicine_body_1": [
+  "Um remédio precisa de um tempinho no corpo antes de começar a fazer efeito – e quanto tempo muda de remédio para remédio."
+ ],
+ "talk_medicine_body_2": [
+  "Remédios podem ter efeitos colaterais: efeitos que a gente não quer, além daquele para o qual toma o remédio. Dá para ler sobre eles na bula que vem com o remédio."
+ ],
+ "talk_medicine_body_3": [
+  "Se você acha que está com um efeito colateral, converse com o seu médico – e não mude sozinho o jeito de tomar o remédio."
+ ],
+ "talk_medicine_body_4": [
+  "Alguns remédios não podem ser tomados junto com outros – nem com os que se compram sem receita. Pergunte antes ao médico ou na farmácia."
+ ],
+ "talk_medicine_body_5": [
+  "Um triângulo vermelho na embalagem quer dizer que o remédio pode dar sono e deixar as reações mais lentas. Tem que pensar nisso antes de dirigir."
+ ],
+ "talk_medicine_body_6": [
+  "Nunca se toma remédio de outra pessoa nem remédio vencido, e remédio velho a gente leva de volta à farmácia."
+ ],
  "talk_medicine_safety_1": [
   "Remédio pode ajudar quando a gente está doente. Mas o remédio errado pode ser perigoso."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Remédio deve ficar onde as crianças pequenas não alcançam."
+ ],
+ "talk_microbes_1": [
+  "Os microrganismos são de vários tipos: bactérias, vírus e fungos. Antibiótico só funciona contra bactérias – não contra vírus."
+ ],
+ "talk_microbes_2": [
+  "Os fungos podem causar infecções na pele e nas unhas. O pé de atleta, a frieira, é a mais comum – mais ou menos uma em cada dez pessoas tem."
+ ],
+ "talk_microbes_3": [
+  "O pé de atleta passa por pequenas escamas de pele, onde as pessoas andam descalças. Dá para evitar secando bem entre os dedos depois do banho e usando calçado arejado."
+ ],
+ "talk_microbes_4": [
+  "As bactérias podem mudar seus genes para que um antibiótico não funcione mais nelas. Isso se chama resistência – quem fica resistente são as bactérias, não a pessoa."
+ ],
+ "talk_microbes_5": [
+  "Quanto mais antibiótico uma sociedade usa, mais bactérias resistentes existem. Por isso o médico só dá antibiótico quando precisa."
+ ],
+ "talk_microbes_6": [
+  "Se você começou um tratamento com antibiótico, tem que terminar do jeito que o médico falou – mesmo que já se sinta bem."
  ],
  "talk_sneeze_1": [
   "Quando a gente tosse e espirra, saem gotinhas. Nelas pode ter vírus que passam para os outros."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "ficar doente"
  ],
+ "topic_chronic": [
+  "doenças crônicas"
+ ],
  "topic_clean": [
   "unhas, cabelo e toalhas"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "as mãos e lavar as mãos"
  ],
+ "topic_health_info": [
+  "informação confiável sobre saúde"
+ ],
  "topic_immune": [
   "o sistema imunológico"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "remédios e antibióticos"
  ],
+ "topic_medicine_body": [
+  "como os remédios funcionam"
+ ],
  "topic_medicine_safety": [
   "remédios e segurança"
+ ],
+ "topic_microbes": [
+  "bactérias, vírus e fungos"
  ],
  "topic_sneeze": [
   "tosse e espirro"

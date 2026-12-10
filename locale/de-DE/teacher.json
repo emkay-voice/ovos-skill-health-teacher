@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Denk dran: Medizin nur von einem Erwachsenen, und Fragen zu Medizin an die Apotheke oder die Ärztin."
  ],
+ "close_medicine_body_1": [
+  "Wie viel Medizin man nimmt, steht auf der Packung oder dem Rezept. Die Apotheke oder die Ärztin beantwortet Fragen zu Medizin."
+ ],
  "close_medicine_safety_1": [
   "Wie viel Medizin man nimmt, steht auf der Packung oder dem Rezept. Die Apotheke oder die Ärztin beantwortet Fragen zu Medizin."
  ],
  "hint_being_sick": [
   "Denk daran, was der Körper braucht, um gesund zu werden."
+ ],
+ "hint_chronic": [
+  "Denk daran, was deinem Freund hilft."
  ],
  "hint_clean": [
   "Denk daran, wo sich Bakterien verstecken können."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Denk daran, wo sich Schmutz verstecken kann."
  ],
+ "hint_health_info": [
+  "Denk daran, wer es geschrieben hat."
+ ],
  "hint_immune": [
   "Der Körper hat seine eigenen Verteidiger."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotika wirken gegen Bakterien."
  ],
+ "hint_medicine_body": [
+  "Wenn man bei Medizin unsicher ist, fragt man die Ärztin oder die Apotheke."
+ ],
  "hint_medicine_safety": [
   "Medizin bekommt man nur von einem Erwachsenen."
+ ],
+ "hint_microbes": [
+  "Antibiotika wirken nur bei Bakterien."
  ],
  "hint_sneeze": [
   "Denk daran, was die Hand danach anfasst."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "er ist fertig"
  ],
+ "opt_back_pharmacy": [
+  "zur Apotheke bringen"
+ ],
  "opt_bacteria": [
   "Bakterium"
  ],
+ "opt_bare_feet": [
+  "dort, wo man barfuß läuft"
+ ],
  "opt_be_quiet": [
   "man muss still sein"
+ ],
+ "opt_body_itself": [
+  "der Körper macht es selbst"
  ],
  "opt_broken": [
   "das Immunsystem ist kaputt"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "sie kommt einfach von selbst"
  ],
+ "opt_call_and_pen": [
+  "anrufen und den Adrenalin-Pen benutzen"
+ ],
  "opt_call_emergency": [
   "Hilfe rufen"
  ],
  "opt_can_see": [
   "ja"
+ ],
+ "opt_change_self": [
+  "selbst ändern"
+ ],
+ "opt_check_first": [
+  "zuerst prüfen"
+ ],
+ "opt_check_food": [
+  "das Essen gemeinsam mit ihm prüfen"
  ],
  "opt_clean_plaster": [
   "sauber waschen und ein Pflaster drauf"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "sie verteidigen den Körper"
  ],
+ "opt_doctors_page": [
+  "eine Seite von Ärzten"
+ ],
+ "opt_drowsy": [
+  "dass sie schläfrig machen kann"
+ ],
  "opt_eat_now": [
   "gleich essen"
  ],
  "opt_expensive": [
   "sie sind teuer"
+ ],
+ "opt_extra_strong": [
+  "dass sie extra stark ist"
  ],
  "opt_fact": [
   "Fakt"
@@ -128,11 +173,20 @@
  "opt_false": [
   "falsch"
  ],
+ "opt_finish_course": [
+  "zu Ende machen"
+ ],
  "opt_free": [
   "sie sind kostenlos"
  ],
+ "opt_from_outside": [
+  "von außen"
+ ],
  "opt_get_grownup": [
   "einen Erwachsenen holen"
+ ],
+ "opt_give_anything": [
+  "ihm einfach irgendwas geben"
  ],
  "opt_go_anyway": [
   "trotzdem in die Schule"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "dort steht, wie sie benutzt wird"
  ],
+ "opt_in_bin": [
+  "in den Mülleimer werfen"
+ ],
  "opt_in_hand": [
   "in die Hand"
+ ],
+ "opt_in_leaflet": [
+  "im Beipackzettel"
  ],
  "opt_in_sleeve": [
   "in den Ärmel"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "nein danke sagen und es einem Erwachsenen sagen"
  ],
+ "opt_on_social": [
+  "in den sozialen Medien"
+ ],
  "opt_palms_enough": [
   "die Handflächen reichen"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "den ganzen Tag herumrennen"
  ],
+ "opt_sales_page": [
+  "eine Seite, die ein Wundermittel verkauft"
+ ],
+ "opt_share_now": [
+  "gleich teilen"
+ ],
  "opt_share_ok": [
   "die Tablette nehmen"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "zu Hause bleiben"
  ],
+ "opt_stop_early": [
+  "jetzt aufhören"
+ ],
+ "opt_talk_doctor": [
+  "mit der Ärztin reden"
+ ],
  "opt_tell_grownup": [
   "es einem Erwachsenen sagen"
+ ],
+ "opt_the_bacteria": [
+  "die Bakterien"
+ ],
+ "opt_the_person": [
+  "der Mensch"
+ ],
+ "opt_through_air": [
+  "über die Luft"
  ],
  "opt_too_small": [
   "nein, es ist zu klein"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "lauwarmes Wasser und einen Erwachsenen holen"
  ],
- "poison_emergency": [
-  "Geht es jemandem schlecht, oder wacht er nicht auf, ruf jetzt {emergency} an."
- ],
- "poison_heard": [
-  "Gut, dass du es sagst. Hol sofort einen Erwachsenen."
- ],
- "poison_line": [
-  "Der Erwachsene kann {poison} unter {poison_number} anrufen. Dort weiß man, was zu tun ist."
- ],
- "poison_no_line": [
-  "Der Erwachsene kann die Ärztin anrufen und erzählen, was passiert ist."
- ],
  "progress_none": [
   "Wir haben noch nichts über Gesundheit besprochen, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofie hat sich die Nase geputzt. Und jetzt – Hände waschen oder weiterspielen?"
  ],
+ "q_allergy_shock": [
+  "Deine Freundin hat eine Nussallergie, und nach einem Stück Kuchen schwillt sie an und kann nicht richtig atmen. Was tut man – {emergency} anrufen und ihren Adrenalin-Pen benutzen, oder abwarten?"
+ ],
  "q_antibiotics_cold": [
   "Mythos oder Fakt: Antibiotika helfen gegen Erkältung."
+ ],
+ "q_antibiotics_more": [
+  "Wahr oder falsch: Je mehr Antibiotika eine Gesellschaft verbraucht, desto mehr resistente Bakterien gibt es."
  ],
  "q_ask_doctor": [
   "Darf man der Ärztin Fragen stellen, oder muss man still sein?"
  ],
  "q_ask_who": [
   "Wer kann sagen, wie viel Medizin man nimmt – die Apotheke oder die Ärztin, oder ein Freund?"
+ ],
+ "q_asthma_sport": [
+  "Mythos oder Fakt: Kinder mit Asthma sollen keinen Sport machen."
  ],
  "q_before_food": [
   "Ida hat im Garten gespielt, und jetzt gibt es Essen. Soll sie zuerst die Hände waschen oder gleich essen?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke ist erkältet. Was hilft dem Körper am besten – Ruhe und etwas trinken, oder den ganzen Tag herumrennen?"
  ],
+ "q_finish_course": [
+  "Mads nimmt seit ein paar Tagen Antibiotika und fühlt sich wieder gut. Soll er die Behandlung zu Ende machen, wie die Ärztin gesagt hat, oder jetzt aufhören?"
+ ],
  "q_forgotten_spots": [
   "Noah wäscht nur die Innenseite seiner Hände. Hat er die Daumen und die Stellen zwischen den Fingern vergessen, oder ist er fertig?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Freja hat Kopfweh. Ihre Freundin sagt: „Du kannst eine von meinen Tabletten haben.“ Soll Freja nein danke sagen und es einem Erwachsenen sagen, oder die Tablette nehmen?"
  ],
+ "q_fungus_spread": [
+  "Wo steckt Fußpilz am häufigsten an – dort, wo man barfuß läuft, wie in der Umkleide, oder über die Luft?"
+ ],
  "q_germs_see": [
   "Kann man ein Virus mit den Augen sehen? Nein, es ist zu klein – oder ja?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Wahr oder falsch: Alle Bakterien sind gefährlich."
+ ],
+ "q_insulin_from": [
+  "Bei Typ-1-Diabetes – woher kommt das Insulin: von außen mit Spritzen oder einer Pumpe, oder macht der Körper es selbst?"
+ ],
+ "q_leaflet": [
+  "Wo kann man über die Nebenwirkungen einer Medizin lesen – im Beipackzettel oder in den sozialen Medien?"
  ],
  "q_lice_dirty": [
   "Wahr oder falsch: Läuse bekommt man nur, wenn man schmutzig ist."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clara hat Schmutz unter den Nägeln. Soll sie auch die Fingerspitzen waschen, oder reichen die Handflächen?"
  ],
+ "q_old_medicine": [
+  "Was macht man mit alter Medizin – zur Apotheke bringen oder in den Mülleimer werfen?"
+ ],
  "q_own_towel": [
   "Im Klassenzimmer hängt ein großes Handtuch, das alle benutzen. Ist ein sauberes Handtuch für jeden besser, oder ist das große in Ordnung?"
+ ],
+ "q_party_food": [
+  "Jonas hat eine Milchallergie. Auf der Party – soll man das Essen gemeinsam mit ihm prüfen, oder ihm einfach irgendwas geben?"
  ],
  "q_read_package": [
   "Warum liest der Erwachsene die Packung, bevor man Medizin bekommt – weil dort steht, wie sie benutzt wird, oder weil sie schön aussieht?"
  ],
+ "q_resistant_who": [
+  "Wer wird resistent gegen Antibiotika – die Bakterien oder der Mensch?"
+ ],
+ "q_ringworm": [
+  "Mythos oder Fakt: Ringelflechte kommt von Würmern."
+ ],
+ "q_share_claim": [
+  "Emma sieht ein Video mit einem überraschenden Gesundheitstipp. Soll sie ihn zuerst an einer verlässlichen Stelle prüfen, oder gleich teilen?"
+ ],
  "q_sick_home": [
   "Malte hat Fieber und fühlt sich schlecht. Soll er zu Hause bleiben oder trotzdem in die Schule gehen?"
+ ],
+ "q_side_effect": [
+  "Ida glaubt, dass ihre neue Medizin ihr eine Nebenwirkung macht. Was ist der kluge nächste Schritt – mit der Ärztin reden, oder selbst ändern, wie sie sie nimmt?"
  ],
  "q_small_cut": [
   "Sebastian hat eine kleine Schürfwunde am Knie. Was ist der kluge nächste Schritt – sauber waschen und ein Pflaster drauf, oder die Erde drinlassen?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "Wenn Magen-Darm umgeht – soll man die Hände mit Seife und Wasser waschen, oder reicht Desinfektionsmittel?"
  ],
+ "q_t1_sweets": [
+  "Mythos oder Fakt: Typ-1-Diabetes kommt davon, zu viele Süßigkeiten zu essen."
+ ],
  "q_tell_grownup": [
   "Oscar hat Bauchweh und fühlt sich schlecht. Soll er es einem Erwachsenen sagen oder für sich behalten?"
+ ],
+ "q_triangle": [
+  "Was bedeutet ein rotes Warndreieck auf einer Medikamentenpackung – dass die Medizin schläfrig machen kann, oder dass sie extra stark ist?"
  ],
  "q_vaccine_free": [
   "Was kosten die Kinderimpfungen in Dänemark – sie sind kostenlos, oder sie sind teuer?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Wer darf dir Medizin geben – ein Erwachsener, oder darfst du sie selbst nehmen?"
+ ],
+ "q_who_wrote": [
+  "Wo prüft man eine Gesundheitsbehauptung am besten – auf einer Seite von Ärzten, die nichts verkaufen, oder auf einer Seite, die ein Wundermittel verkauft?"
  ],
  "qa_antibiotics_cold": [
   "Nein. Antibiotika wirken nicht gegen Erkältung, denn eine Erkältung kommt von Viren. Sie geht von selbst vorbei. Das schreibt das dänische sundhed.dk."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "Nach dem Naseputzen wäscht man die Hände. Dann bleibt das Virus nicht daran hängen."
  ],
+ "step_why_allergy_shock": [
+  "{emergency} anrufen und den Adrenalin-Pen benutzen. Ein allergischer Schock ist lebensgefährlich und muss sofort behandelt werden."
+ ],
  "step_why_antibiotics_cold": [
   "Mythos. Eine Erkältung kommt von Viren, und Antibiotika wirken nicht gegen Viren."
+ ],
+ "step_why_antibiotics_more": [
+  "Wahr. Deshalb nimmt man Antibiotika nur, wenn es nötig ist."
  ],
  "step_why_ask_doctor": [
   "Man darf die Ärztin immer fragen, was passiert und warum."
  ],
  "step_why_ask_who": [
   "Die Apotheke oder die Ärztin. Es steht auch auf der Packung oder dem Rezept."
+ ],
+ "step_why_asthma_sport": [
+  "Mythos. Kinder und Jugendliche mit Asthma sollen sich genauso viel bewegen wie alle anderen."
  ],
  "step_why_before_food": [
   "Vor dem Essen wäscht man die Hände – besonders nach dem Spielen draußen. Dann kommen Schmutz und Bakterien nicht ins Essen."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Ruhe und etwas trinken. Dann kann der Körper seine Kraft zum Gesundwerden nutzen."
  ],
+ "step_why_finish_course": [
+  "Die Behandlung zu Ende machen, wie die Ärztin gesagt hat – auch wenn man sich gesund fühlt."
+ ],
  "step_why_forgotten_spots": [
   "Die Daumen, die Stellen zwischen den Fingern und die Fingerspitzen werden oft vergessen. Die Seife muss überall hin."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Nein danke, und es einem Erwachsenen sagen. Man nimmt nie die Medizin von anderen."
  ],
+ "step_why_fungus_spread": [
+  "Dort, wo man barfuß läuft. Fußpilz steckt über Hautschuppen an, nicht über die Luft."
+ ],
  "step_why_germs_see": [
   "Nein. Bakterien und Viren sind viel zu klein, um sie zu sehen."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Falsch. Viele Bakterien sind gut und leben immer in uns. Nur wenige machen uns krank."
+ ],
+ "step_why_insulin_from": [
+  "Von außen. Bei Typ-1-Diabetes kann der Körper selbst kein Insulin machen."
+ ],
+ "step_why_leaflet": [
+  "Im Beipackzettel, der bei der Medizin liegt. Man kann auch in der Apotheke fragen."
  ],
  "step_why_lice_dirty": [
   "Falsch. Jeder kann Läuse bekommen, und normales Shampoo wäscht sie nicht weg. Läuse haben nichts mit Schmutz zu tun."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Auch die Fingerspitzen und die Nägel. Dort versteckt sich der Schmutz."
  ],
+ "step_why_old_medicine": [
+  "Zur Apotheke bringen."
+ ],
  "step_why_own_towel": [
   "Ein sauberes Handtuch für jeden ist am besten. Ein Handtuch, das viele benutzen, kann Bakterien verbreiten."
+ ],
+ "step_why_party_food": [
+  "Das Essen gemeinsam mit ihm prüfen. Dann bekommt er nichts, was er nicht verträgt."
  ],
  "step_why_read_package": [
   "Weil dort steht, wie die Medizin benutzt wird. Das macht man immer zuerst."
  ],
+ "step_why_resistant_who": [
+  "Die Bakterien. Ein resistentes Bakterium wird von diesem Antibiotikum nicht abgetötet, also kann man es nicht mehr dagegen einsetzen."
+ ],
+ "step_why_ringworm": [
+  "Mythos. Ringelflechte ist eine Pilzinfektion der Haut – mit Würmern hat sie nichts zu tun."
+ ],
+ "step_why_share_claim": [
+  "Zuerst prüfen. Dann verbreitet sie nichts Falsches."
+ ],
  "step_why_sick_home": [
   "Wenn man krank ist, bleibt man zu Hause, bis man wieder gesund ist. Das ist gut für einen selbst – und die anderen werden nicht angesteckt."
+ ],
+ "step_why_side_effect": [
+  "Mit der Ärztin reden. Man ändert nicht selbst, wie man Medizin nimmt."
  ],
  "step_why_small_cut": [
   "Sauber waschen und ein Pflaster drauf. Dann kommen die Bakterien nicht hinein."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Seife und Wasser. Bei Magen-Darm reicht Desinfektionsmittel allein nicht."
  ],
+ "step_why_t1_sweets": [
+  "Mythos. Bei Typ-1-Diabetes werden die Zellen in der Bauchspeicheldrüse zerstört, die Insulin machen."
+ ],
  "step_why_tell_grownup": [
   "Es einem Erwachsenen sagen. Der Erwachsene kann auf ihn aufpassen und entscheiden, ob man die Ärztin anruft."
+ ],
+ "step_why_triangle": [
+  "Dass sie schläfrig machen und die Reaktionen verlangsamen kann. Daran muss man denken, bevor man Auto fährt."
  ],
  "step_why_vaccine_free": [
   "Sie sind kostenlos. Das Kinderimpfprogramm ist ein Angebot für alle Kinder."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "Ein Erwachsener. Medizin bekommt man nur von einem Erwachsenen."
  ],
+ "step_why_who_wrote": [
+  "Auf einer Seite von Ärzten, die nichts verkaufen – zum Beispiel dem Patientenhandbuch auf sundhed.dk."
+ ],
  "subject": [
   "Gesundheit"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Danke, dass du mit mir geredet hast, {name}."
+ ],
+ "talk_chronic_1": [
+  "Eine chronische Krankheit hat man lange – oft das ganze Leben. Asthma ist die häufigste chronische Krankheit bei Kindern."
+ ],
+ "talk_chronic_2": [
+  "Bei Asthma sind die Atemwege gereizt und werden eng. Das gibt Husten, besonders nachts und bei Anstrengung, und manchmal Atemnot. Die Medizin wird meistens eingeatmet."
+ ],
+ "talk_chronic_3": [
+  "Kinder und Jugendliche mit Asthma sollen sich genauso viel bewegen wie alle anderen."
+ ],
+ "talk_chronic_4": [
+  "Bei Typ-1-Diabetes kann der Körper selbst kein Insulin machen. Das Insulin wird von außen gegeben, mit Spritzen oder einer Pumpe, und man misst den Blutzucker mehrmals am Tag."
+ ],
+ "talk_chronic_5": [
+  "Nahrungsmittelallergie bedeutet, dass der Körper auf ein bestimmtes Essen reagiert, zum Beispiel Milch, Eier, Erdnüsse oder Nüsse. Viele Kinder wachsen heraus."
+ ],
+ "talk_chronic_6": [
+  "Ein allergischer Schock ist lebensgefährlich und kommt innerhalb weniger Minuten. Ruf sofort {emergency} an, und hat die Person einen Adrenalin-Pen, soll er benutzt werden."
+ ],
+ "talk_chronic_7": [
+  "Familie und Freunde sollten die Zeichen kennen. Ein guter Freund fragt, wie er helfen kann, merkt sich, was der andere nicht verträgt, und holt schnell einen Erwachsenen, wenn etwas nicht stimmt."
  ],
  "talk_clean_1": [
   "Unter den Nägeln kann sich Schmutz verstecken. Deshalb wäscht man beim Händewaschen auch die Fingerspitzen und die Nägel."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "Die Seife wird 15 bis 20 Sekunden eingerieben – so lange wie ein kleines Lied. Dann spült man die Seife ab und trocknet die Hände."
  ],
+ "talk_health_info_1": [
+  "Im Internet und in den sozialen Medien steht viel über Gesundheit – manches stimmt, manches ist falsch."
+ ],
+ "talk_health_info_2": [
+  "Frag dich: Wer hat es geschrieben, was wissen sie darüber, und wollen sie mir etwas verkaufen?"
+ ],
+ "talk_health_info_3": [
+  "Das Patienthåndbogen, das Patientenhandbuch auf dem dänischen sundhed.dk, wird von Ärzten gemacht, ist für alle kostenlos und mit öffentlichen Geldern bezahlt – es verkauft nichts."
+ ],
+ "talk_health_info_4": [
+  "Bei Medizin sind der Beipackzettel und die Apotheke gute Stellen für Antworten."
+ ],
+ "talk_health_info_5": [
+  "Klingt etwas zu gut, um wahr zu sein, prüf es an einer Stelle, der du vertrauen kannst, oder frag eine Ärztin."
+ ],
  "talk_immune_1": [
   "Der Körper hat seine eigene Abwehr gegen Bakterien und Viren. Sie heißt Immunsystem."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Medizin bekommt man nur von einem Erwachsenen, und sie steht dort, wo kleine Kinder nicht hinkommen."
  ],
+ "talk_medicine_body_1": [
+  "Medizin braucht ein bisschen Zeit im Körper, bevor sie wirkt – und wie lange, ist von Medizin zu Medizin verschieden."
+ ],
+ "talk_medicine_body_2": [
+  "Medizin kann Nebenwirkungen haben: Wirkungen, die man nicht will, zusätzlich zu der, wofür man sie nimmt. Man kann sie im Beipackzettel nachlesen, der bei der Medizin liegt."
+ ],
+ "talk_medicine_body_3": [
+  "Glaubt man, eine Nebenwirkung zu haben, spricht man mit seiner Ärztin – und ändert nicht selbst, wie man die Medizin nimmt."
+ ],
+ "talk_medicine_body_4": [
+  "Manche Medizin darf nicht zusammen mit anderer Medizin genommen werden – auch nicht mit Medizin, die man ohne Rezept kaufen kann. Frag zuerst die Ärztin oder die Apotheke."
+ ],
+ "talk_medicine_body_5": [
+  "Ein rotes Warndreieck auf der Packung bedeutet, dass die Medizin schläfrig machen und die Reaktionen verlangsamen kann. Daran muss man denken, bevor man Auto fährt."
+ ],
+ "talk_medicine_body_6": [
+  "Man nimmt nie die Medizin von anderen oder Medizin nach dem Verfallsdatum, und alte Medizin bringt man zur Apotheke."
+ ],
  "talk_medicine_safety_1": [
   "Medizin kann helfen, wenn man krank ist. Aber die falsche Medizin kann gefährlich sein."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Medizin gehört dorthin, wo kleine Kinder nicht hinkommen."
+ ],
+ "talk_microbes_1": [
+  "Mikroorganismen gibt es in mehreren Arten: Bakterien, Viren und Pilze. Antibiotika wirken nur gegen Bakterien – nicht gegen Viren."
+ ],
+ "talk_microbes_2": [
+  "Pilze können Infektionen in der Haut und an den Nägeln machen. Fußpilz ist am häufigsten – ungefähr jeder Zehnte hat ihn."
+ ],
+ "talk_microbes_3": [
+  "Fußpilz steckt über kleine Hautschuppen an, dort wo man barfuß läuft. Man beugt vor, indem man nach dem Duschen gut zwischen den Zehen abtrocknet und luftige Schuhe trägt."
+ ],
+ "talk_microbes_4": [
+  "Bakterien können ihre Gene verändern, sodass ein Antibiotikum nicht mehr bei ihnen wirkt. Das heißt Resistenz – resistent werden die Bakterien, nicht der Mensch."
+ ],
+ "talk_microbes_5": [
+  "Je mehr Antibiotika eine Gesellschaft verbraucht, desto mehr resistente Bakterien gibt es. Deshalb gibt die Ärztin Antibiotika nur, wenn es nötig ist."
+ ],
+ "talk_microbes_6": [
+  "Hat man eine Antibiotikabehandlung angefangen, macht man sie ganz zu Ende, wie die Ärztin es gesagt hat – auch wenn man sich gesund fühlt."
  ],
  "talk_sneeze_1": [
   "Wenn man hustet und niest, kommen kleine Tröpfchen heraus. Darin können Viren sein, die anstecken."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "krank sein"
  ],
+ "topic_chronic": [
+  "chronische Krankheiten"
+ ],
  "topic_clean": [
   "Nägel, Haare und Handtücher"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "Hände und Händewaschen"
  ],
+ "topic_health_info": [
+  "verlässliches Gesundheitswissen"
+ ],
  "topic_immune": [
   "das Immunsystem"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "Medizin und Antibiotika"
  ],
+ "topic_medicine_body": [
+  "wie Medizin wirkt"
+ ],
  "topic_medicine_safety": [
   "Medizin und Sicherheit"
+ ],
+ "topic_microbes": [
+  "Bakterien, Viren und Pilze"
  ],
  "topic_sneeze": [
   "Husten und Niesen"

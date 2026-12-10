@@ -19,7 +19,9 @@ Two parts, as in the plan (claude/health-teacher-plan.md):
 * **B – illness and medicine**: germs, being ill, medicine is only from a
   grown-up, the doctor and vaccines (level 1); the immune system, how
   illnesses spread, vaccines, medicine and antibiotics, small first aid
-  (level 2, about 9–12 years).
+  (level 2, about 9–12 years); bacteria, viruses and fungi and resistance, how
+  medicine works and side effects, reliable health information, and chronic
+  illnesses and being a good friend (level 3, about 13 and up).
 
 Nothing a learner chooses is kept anywhere – only that a topic was gone
 through (teacher-core's TopicsProgress).
@@ -90,34 +92,60 @@ QUESTIONS = {
         "burn_water": ("water_grownup", "wait_see"),
         "big_burn": ("call_emergency", "just_plaster"),
     },
+    # ---- part B, illness and medicine – level 3 ----
+    "microbes": {
+        "fungus_spread": ("bare_feet", "through_air"),
+        "resistant_who": ("the_bacteria", "the_person"),
+        "antibiotics_more": ("true", "false"),
+        "finish_course": ("finish_course", "stop_early"),
+    },
+    "medicine_body": {
+        "leaflet": ("in_leaflet", "on_social"),
+        "side_effect": ("talk_doctor", "change_self"),
+        "triangle": ("drowsy", "extra_strong"),
+        "old_medicine": ("back_pharmacy", "in_bin"),
+    },
+    "health_info": {
+        "ringworm": ("myth", "fact"),
+        "t1_sweets": ("myth", "fact"),
+        "who_wrote": ("doctors_page", "sales_page"),
+        "share_claim": ("check_first", "share_now"),
+    },
+    "chronic": {
+        "asthma_sport": ("myth", "fact"),
+        "allergy_shock": ("call_and_pen", "wait_see"),
+        "insulin_from": ("from_outside", "body_itself"),
+        "party_food": ("check_food", "give_anything"),
+    },
 }
 
 #: the parts, in the order they are taught
 HYGIENE = ["hands", "sneeze", "clean"]
 ILLNESS_1 = ["germs", "being_sick", "medicine_safety", "doctor_vaccine"]
 ILLNESS_2 = ["immune", "infections", "vaccines", "medicine", "first_aid"]
-ILLNESS = ILLNESS_1 + ILLNESS_2
+ILLNESS_3 = ["microbes", "medicine_body", "health_info", "chronic"]
+ILLNESS = ILLNESS_1 + ILLNESS_2 + ILLNESS_3
 TOPICS = HYGIENE + ILLNESS
 
-#: topic -> level (1: about 4–8 years, 2: about 9–12)
-LEVEL = {**{t: 1 for t in HYGIENE + ILLNESS_1}, **{t: 2 for t in ILLNESS_2}}
+#: topic -> level (1: about 4–8 years, 2: about 9–12, 3: about 13 and up, grown-ups too)
+LEVEL = {**{t: 1 for t in HYGIENE + ILLNESS_1}, **{t: 2 for t in ILLNESS_2}, **{t: 3 for t in ILLNESS_3}}
 
 #: level -> (grade_from, grade_to) on teacher-core's grade ladder
-GRADES = {1: ("p4", "g2"), 2: ("g3", "g6")}
-
-#: the emergency number in a text ("for big burns you call {emergency}") – the talk
-#: puts the country's own in its place (talk.py)
-EMERGENCY = "112"
+GRADES = {1: ("p4", "g2"), 2: ("g3", "g6"), 3: ("g7", "a")}
 
 #: two choices that are always said in this order: true before false, myth before fact
 FIXED = (("true", "false"), ("myth", "fact"))
 
 
 def level_for(grade: str) -> int:
-    """The level a learner's grade belongs to: 2 from grade 3 (grown-ups too), else 1."""
+    """The level a learner's grade belongs to: 3 from grade 7 (grown-ups too), 2 from
+    grade 3, else 1."""
     from ovos_teacher_core.grades import GRADE_IDS
     i = GRADE_IDS.index(grade) if grade in GRADE_IDS else 0
-    return 2 if i >= GRADE_IDS.index(GRADES[2][0]) else 1
+    for level in (3, 2):
+        if i >= GRADE_IDS.index(GRADES[level][0]):
+            return level
+    return 1
 
 
 class Questions(Engine):
@@ -144,9 +172,9 @@ class Questions(Engine):
             choices.reverse()       # the answer is not always the first one
         return Problem(question=question, answer=right, kind=CHOICE, choices=choices,
                        data={"question": question, "first": choices[0], "second": choices[1],
-                             "answer": right, "emergency": EMERGENCY},
+                             "answer": right},
                        display="",
-                       steps=[Step("why_" + question, {"emergency": EMERGENCY})],
+                       steps=[Step("why_" + question)],
                        hints=[Step("hint_" + self.id)])
 
 

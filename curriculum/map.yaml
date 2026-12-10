@@ -1,5 +1,6 @@
 # The health teacher on the shared grade ladder: hygiene and illness level 1
-# (about 4–8 years) at p4, illness and medicine level 2 (about 9–12) at g3.
+# (about 4–8 years) at p4, illness and medicine level 2 (about 9–12) at g3,
+# and level 3 (about 13 and up, grown-ups too) at g7.
 # Our own order, built on Danish official sources (sources.json) – not a
 # school curriculum. The goals are gone through, never tested: only
 # "topic gone through" is kept.
@@ -29,3 +30,12 @@ g3:
     practise: [medicine/level_2]
   - goal: first_aid
     practise: [first_aid/level_2]
+g7:
+  - goal: microbes
+    practise: [microbes/level_3]
+  - goal: medicine_body
+    practise: [medicine_body/level_3]
+  - goal: health_info
+    practise: [health_info/level_3]
+  - goal: chronic
+    practise: [chronic/level_3]

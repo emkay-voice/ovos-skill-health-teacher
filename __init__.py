@@ -21,7 +21,7 @@ The ground rules, which no text and no code path may break:
   kept where small children can't reach it.
 * **Where to call, always**: your own doctor, the out-of-hours line and the
   emergency number – the country's, from the location in mycroft.conf, each
-  with the page it was checked against and the date (care.json).
+  with the page it was checked against and the date (teacher-core's care.json).
 * **Never asks about the learner's own illnesses, and keeps nothing about
   health.** Only "topic gone through" is kept (TopicsProgress).
 * **Every text names its official source** – sundhed.dk, Sundhedsstyrelsen,
@@ -29,11 +29,11 @@ The ground rules, which no text and no code path may break:
   reviewed by a health professional yet (review.json). Only alphas go out
   until they are.
 
-teacher-core's safety layer is used as always; on top of it this teacher
-hears poisoning ("my brother has eaten pills") and answers with a grown-up,
-the emergency number and the poison line at once (safety.py).
+teacher-core's safety layer is used as always, poisoning too ("my brother
+has eaten pills": a grown-up, the emergency number and the poison line at
+once); on top of it this teacher never answers a dose or "am I ill?" in a
+talk (safety.py). The numbers to call are teacher-core's care.py.
 """
-import random
 import re
 import threading
 import time
@@ -49,7 +49,6 @@ from ovos_utils.process_utils import RuntimeRequirements
 
 from . import board, care
 from .engines import ILLNESS, LEVEL, TOPICS, all_engines, level_for
-from .engines import QUESTIONS as QUESTIONS_BY_TOPIC
 from .safety import HealthSafety
 from .sources import Sources
 from .talk import HealthTalk, care_lines
@@ -113,7 +112,7 @@ class HealthTeacherSkill(TeacherSkill):
         return care.lines(*self._where())
 
     def safety(self, lang=None) -> HealthSafety:
-        """teacher-core's safety layer, which also hears poisoning (safety.py)."""
+        """teacher-core's safety layer (poisoning too), and the dose and "am I ill?" referrals (safety.py)."""
         country, region = self._where()
         return HealthSafety(lang or self.lang, country, region, join(self.res_dir, "locale"))
 
@@ -199,9 +198,7 @@ class HealthTeacherSkill(TeacherSkill):
 
     def start_talk(self, learner: dict, eid: str):
         lang = self.lang
-        engine = self.engines[eid]
-        questions = [engine.problem(q, random.Random()) for q in QUESTIONS_BY_TOPIC[eid]]
-        self.run(HealthTalk(self._teacher(), learner, eid, covered=self.covered, questions=questions,
+        self.run(HealthTalk(self._teacher(), learner, eid, covered=self.covered,
                             sources=self.sources.for_talk(lang), care=self.care(),
                             with_care=eid in ILLNESS))
 

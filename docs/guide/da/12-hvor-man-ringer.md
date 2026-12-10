@@ -2,7 +2,7 @@
 
 Læreren siger altid, hvor man ringer: egen læge, lægevagten og alarmnummeret – ud fra landet (og i Danmark regionen) i Emkays placering i mycroft.conf. Hvert nummer har en kilde og en dato for, hvornår det sidst er tjekket. Kender læreren ikke landet – eller står placeringen stadig på OVOS' standard (Lawrence, Kansas) – siger den kun 112.
 
-<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/, care.json og sources.json.</small>
+<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/ og sources.json, og numrene i teacher-cores care.json.</small>
 
 | Land | Alarmnummer | Når lægen har lukket | Giftlinje |
 |---|---|---|---|

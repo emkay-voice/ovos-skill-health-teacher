@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Onthoud: medicijnen alleen van een volwassene, en vragen over medicijnen aan de apotheek of de dokter."
  ],
+ "close_medicine_body_1": [
+  "Hoeveel medicijn je neemt, staat op de verpakking of het recept. De apotheek of de dokter beantwoordt vragen over medicijnen."
+ ],
  "close_medicine_safety_1": [
   "Hoeveel medicijn je neemt, staat op de verpakking of het recept. De apotheek of de dokter beantwoordt vragen over medicijnen."
  ],
  "hint_being_sick": [
   "Denk aan wat het lichaam nodig heeft om beter te worden."
+ ],
+ "hint_chronic": [
+  "Denk aan wat je vriend helpt."
  ],
  "hint_clean": [
   "Denk aan waar bacteriën zich kunnen verstoppen."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Denk aan waar vuil zich kan verstoppen."
  ],
+ "hint_health_info": [
+  "Denk aan wie het geschreven heeft."
+ ],
  "hint_immune": [
   "Het lichaam heeft zijn eigen verdedigers."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotica werken tegen bacteriën."
  ],
+ "hint_medicine_body": [
+  "Twijfel je over een medicijn, vraag het dan aan de dokter of de apotheek."
+ ],
  "hint_medicine_safety": [
   "Medicijnen krijg je alleen van een volwassene."
+ ],
+ "hint_microbes": [
+  "Antibiotica werken alleen op bacteriën."
  ],
  "hint_sneeze": [
   "Denk aan wat je hand daarna aanraakt."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "hij is klaar"
  ],
+ "opt_back_pharmacy": [
+  "terugbrengen naar de apotheek"
+ ],
  "opt_bacteria": [
   "bacterie"
  ],
+ "opt_bare_feet": [
+  "waar mensen op blote voeten lopen"
+ ],
  "opt_be_quiet": [
   "je moet stil zijn"
+ ],
+ "opt_body_itself": [
+  "het lichaam maakt het zelf"
  ],
  "opt_broken": [
   "de afweer is kapot"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "hij komt gewoon vanzelf"
  ],
+ "opt_call_and_pen": [
+  "bellen en de adrenalinepen gebruiken"
+ ],
  "opt_call_emergency": [
   "om hulp bellen"
  ],
  "opt_can_see": [
   "ja"
+ ],
+ "opt_change_self": [
+  "zelf veranderen"
+ ],
+ "opt_check_first": [
+  "eerst checken"
+ ],
+ "opt_check_food": [
+  "het eten samen met hem checken"
  ],
  "opt_clean_plaster": [
   "schoonwassen en een pleister erop"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "het lichaam verdedigen"
  ],
+ "opt_doctors_page": [
+  "een pagina van artsen"
+ ],
+ "opt_drowsy": [
+  "dat het je slaperig kan maken"
+ ],
  "opt_eat_now": [
   "meteen eten"
  ],
  "opt_expensive": [
   "ze zijn duur"
+ ],
+ "opt_extra_strong": [
+  "dat het extra sterk is"
  ],
  "opt_fact": [
   "feit"
@@ -128,11 +173,20 @@
  "opt_false": [
   "niet waar"
  ],
+ "opt_finish_course": [
+  "de kuur afmaken"
+ ],
  "opt_free": [
   "ze zijn gratis"
  ],
+ "opt_from_outside": [
+  "van buitenaf"
+ ],
  "opt_get_grownup": [
   "een volwassene halen"
+ ],
+ "opt_give_anything": [
+  "hem gewoon van alles geven"
  ],
  "opt_go_anyway": [
   "toch naar school"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "erop staat hoe je het gebruikt"
  ],
+ "opt_in_bin": [
+  "in de vuilnisbak gooien"
+ ],
  "opt_in_hand": [
   "in zijn hand"
+ ],
+ "opt_in_leaflet": [
+  "in de bijsluiter"
  ],
  "opt_in_sleeve": [
   "in zijn mouw"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "nee dank je zeggen en het tegen een volwassene zeggen"
  ],
+ "opt_on_social": [
+  "op sociale media"
+ ],
  "opt_palms_enough": [
   "handpalmen zijn genoeg"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "de hele dag rondrennen"
  ],
+ "opt_sales_page": [
+  "een pagina die een wondermiddel verkoopt"
+ ],
+ "opt_share_now": [
+  "meteen delen"
+ ],
  "opt_share_ok": [
   "de pil nemen"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "thuisblijven"
  ],
+ "opt_stop_early": [
+  "nu stoppen"
+ ],
+ "opt_talk_doctor": [
+  "met de dokter praten"
+ ],
  "opt_tell_grownup": [
   "het tegen een volwassene zeggen"
+ ],
+ "opt_the_bacteria": [
+  "de bacteriën"
+ ],
+ "opt_the_person": [
+  "de mens"
+ ],
+ "opt_through_air": [
+  "via de lucht"
  ],
  "opt_too_small": [
   "nee, het is te klein"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "lauw water en een volwassene halen"
  ],
- "poison_emergency": [
-  "Voelt iemand zich slecht, of wordt hij niet wakker, bel nu {emergency}."
- ],
- "poison_heard": [
-  "Goed dat je het zegt. Haal meteen een volwassene."
- ],
- "poison_line": [
-  "De volwassene kan {poison} bellen op {poison_number}. Zij weten wat je moet doen."
- ],
- "poison_no_line": [
-  "De volwassene kan de dokter bellen en vertellen wat er is gebeurd."
- ],
  "progress_none": [
   "We hebben nog niets over gezondheid besproken, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofie heeft haar neus gesnoten. En nu – handen wassen, of verder spelen?"
  ],
+ "q_allergy_shock": [
+  "Je vriendin heeft een notenallergie, en na een stuk taart zwelt ze op en kan ze niet goed ademen. Wat doe je – {emergency} bellen en haar adrenalinepen gebruiken, of afwachten?"
+ ],
  "q_antibiotics_cold": [
   "Fabel of feit: antibiotica helpen tegen verkoudheid."
+ ],
+ "q_antibiotics_more": [
+  "Waar of niet waar: hoe meer antibiotica een samenleving gebruikt, hoe meer resistente bacteriën er zijn."
  ],
  "q_ask_doctor": [
   "Mag je de dokter vragen stellen, of moet je stil zijn?"
  ],
  "q_ask_who": [
   "Wie kan zeggen hoeveel medicijn je neemt – de apotheek of de dokter, of een vriend?"
+ ],
+ "q_asthma_sport": [
+  "Fabel of feit: kinderen met astma moeten niet sporten."
  ],
  "q_before_food": [
   "Ida heeft in de tuin gespeeld, en nu is het etenstijd. Moet ze eerst haar handen wassen, of meteen eten?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke is verkouden. Wat helpt het lichaam het best – rust en iets drinken, of de hele dag rondrennen?"
  ],
+ "q_finish_course": [
+  "Mads neemt al een paar dagen antibiotica en voelt zich weer goed. Moet hij de kuur afmaken zoals de dokter zei, of nu stoppen?"
+ ],
  "q_forgotten_spots": [
   "Noah wast alleen de binnenkant van zijn handen. Is hij zijn duimen en tussen zijn vingers vergeten, of is hij klaar?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Freja heeft hoofdpijn. Haar vriendin zegt: „Je mag een van mijn pillen.” Moet Freja nee dank je zeggen en het aan een volwassene vertellen, of de pil nemen?"
  ],
+ "q_fungus_spread": [
+  "Waar gaat voetschimmel het meest over – waar mensen op blote voeten lopen, zoals in de kleedkamer, of via de lucht?"
+ ],
  "q_germs_see": [
   "Kun je een virus met je ogen zien? Nee, het is te klein – of ja?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Waar of niet waar: alle bacteriën zijn gevaarlijk."
+ ],
+ "q_insulin_from": [
+  "Bij diabetes type 1 – waar komt de insuline vandaan: van buitenaf met spuiten of een pomp, of maakt het lichaam het zelf?"
+ ],
+ "q_leaflet": [
+  "Waar kun je lezen over de bijwerkingen van een medicijn – in de bijsluiter of op sociale media?"
  ],
  "q_lice_dirty": [
   "Waar of niet waar: je krijgt alleen luizen als je vies bent."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clara heeft vuil onder haar nagels. Moet ze haar vingertoppen ook wassen, of zijn haar handpalmen genoeg?"
  ],
+ "q_old_medicine": [
+  "Wat doe je met oude medicijnen – terugbrengen naar de apotheek of in de vuilnisbak gooien?"
+ ],
  "q_own_towel": [
   "In de klas hangt één grote handdoek die iedereen gebruikt. Is een schone handdoek voor iedereen beter, of is die grote prima?"
+ ],
+ "q_party_food": [
+  "Jonas heeft een melkallergie. Op het feest – moet je het eten samen met hem checken, of hem gewoon van alles geven?"
  ],
  "q_read_package": [
   "Waarom leest de volwassene de verpakking voordat je een medicijn krijgt – omdat erop staat hoe je het gebruikt, of omdat hij er mooi uitziet?"
  ],
+ "q_resistant_who": [
+  "Wie wordt resistent tegen antibiotica – de bacteriën of de mens?"
+ ],
+ "q_ringworm": [
+  "Fabel of feit: ringworm komt door wormen."
+ ],
+ "q_share_claim": [
+  "Emma ziet een video met een verrassende gezondheidstip. Moet ze die eerst op een betrouwbare plek checken, of meteen delen?"
+ ],
  "q_sick_home": [
   "Malte heeft koorts en voelt zich niet goed. Moet hij thuisblijven, of toch naar school gaan?"
+ ],
+ "q_side_effect": [
+  "Ida denkt dat haar nieuwe medicijn haar een bijwerking geeft. Wat is de slimme volgende stap – met de dokter praten, of zelf veranderen hoe ze het neemt?"
  ],
  "q_small_cut": [
   "Sebastian heeft een kleine schaafwond op zijn knie. Wat is de slimme volgende stap – schoonwassen en een pleister erop, of de aarde erin laten?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "Als de buikgriep rondgaat – moet je je handen wassen met zeep en water, of is handgel genoeg?"
  ],
+ "q_t1_sweets": [
+  "Fabel of feit: diabetes type 1 komt van te veel snoep eten."
+ ],
  "q_tell_grownup": [
   "Oscar heeft buikpijn en voelt zich niet goed. Moet hij het tegen een volwassene zeggen, of voor zichzelf houden?"
+ ],
+ "q_triangle": [
+  "Wat betekent een rode waarschuwingsdriehoek op een medicijnverpakking – dat het je slaperig kan maken, of dat het extra sterk is?"
  ],
  "q_vaccine_free": [
   "Wat kosten de kindervaccinaties in Denemarken – ze zijn gratis, of ze zijn duur?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Wie mag je medicijnen geven – een volwassene, of mag je ze zelf nemen?"
+ ],
+ "q_who_wrote": [
+  "Waar kun je een bewering over gezondheid het best checken – op een pagina van artsen die niets verkopen, of op een pagina die een wondermiddel verkoopt?"
  ],
  "qa_antibiotics_cold": [
   "Nee. Antibiotica werken niet tegen verkoudheid, want verkoudheid komt van virussen. Het gaat vanzelf over. Dat schrijft het Deense sundhed.dk."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "Na het snuiten was je je handen. Dan blijft het virus er niet aan zitten."
  ],
+ "step_why_allergy_shock": [
+  "{emergency} bellen en de adrenalinepen gebruiken. Een allergische shock is levensgevaarlijk en moet meteen behandeld worden."
+ ],
  "step_why_antibiotics_cold": [
   "Fabel. Verkoudheid komt van virussen, en antibiotica werken niet tegen virussen."
+ ],
+ "step_why_antibiotics_more": [
+  "Waar. Daarom gebruik je antibiotica alleen als het nodig is."
  ],
  "step_why_ask_doctor": [
   "Je mag de dokter altijd vragen wat er gaat gebeuren, en waarom."
  ],
  "step_why_ask_who": [
   "De apotheek of de dokter. Het staat ook op de verpakking of het recept."
+ ],
+ "step_why_asthma_sport": [
+  "Fabel. Kinderen en jongeren met astma moeten net zo veel bewegen als iedereen."
  ],
  "step_why_before_food": [
   "Voor het eten was je je handen – vooral als je buiten hebt gespeeld. Dan komen vuil en bacteriën niet in je eten."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Rust en iets drinken. Dan kan het lichaam zijn kracht gebruiken om beter te worden."
  ],
+ "step_why_finish_course": [
+  "De kuur afmaken zoals de dokter zei – ook als je je beter voelt."
+ ],
  "step_why_forgotten_spots": [
   "De duimen, tussen de vingers en de vingertoppen worden vaak vergeten. De zeep moet overal komen."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Nee dank je, en het tegen een volwassene zeggen. Je neemt nooit de medicijnen van iemand anders."
  ],
+ "step_why_fungus_spread": [
+  "Waar mensen op blote voeten lopen. Voetschimmel gaat over via huidschilfers, niet via de lucht."
+ ],
  "step_why_germs_see": [
   "Nee. Bacteriën en virussen zijn veel te klein om te zien."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Niet waar. Veel bacteriën zijn goed en wonen altijd in ons. Maar een paar maken ons ziek."
+ ],
+ "step_why_insulin_from": [
+  "Van buitenaf. Bij diabetes type 1 kan het lichaam zelf geen insuline maken."
+ ],
+ "step_why_leaflet": [
+  "In de bijsluiter die bij het medicijn zit. Je kunt het ook vragen bij de apotheek."
  ],
  "step_why_lice_dirty": [
   "Niet waar. Iedereen kan luizen krijgen, en gewone shampoo wast ze niet weg. Luizen hebben niets met vuil te maken."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Ook de vingertoppen en de nagels. Daar verstopt het vuil zich."
  ],
+ "step_why_old_medicine": [
+  "Terugbrengen naar de apotheek."
+ ],
  "step_why_own_towel": [
   "Een schone handdoek voor iedereen is het best. Een handdoek die veel mensen gebruiken, kan bacteriën verspreiden."
+ ],
+ "step_why_party_food": [
+  "Het eten samen met hem checken. Dan krijgt hij niets wat hij niet verdraagt."
  ],
  "step_why_read_package": [
   "Omdat erop staat hoe je het medicijn gebruikt. Dat doe je altijd eerst."
  ],
+ "step_why_resistant_who": [
+  "De bacteriën. Een resistente bacterie wordt niet gedood door dat antibioticum, dus het werkt er niet meer tegen."
+ ],
+ "step_why_ringworm": [
+  "Fabel. Ringworm is een schimmelinfectie van de huid – het heeft niets met wormen te maken."
+ ],
+ "step_why_share_claim": [
+  "Eerst checken. Dan verspreidt ze niets wat niet klopt."
+ ],
  "step_why_sick_home": [
   "Als je ziek bent, blijf je thuis tot je weer beter bent. Dat is goed voor jezelf – en de anderen worden niet besmet."
+ ],
+ "step_why_side_effect": [
+  "Met de dokter praten. Je verandert niet zelf hoe je een medicijn neemt."
  ],
  "step_why_small_cut": [
   "Schoonwassen en een pleister erop. Dan komen de bacteriën er niet in."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Zeep en water. Bij buikgriep is handgel alleen niet genoeg."
  ],
+ "step_why_t1_sweets": [
+  "Fabel. Bij diabetes type 1 worden de cellen in de alvleesklier die insuline maken kapotgemaakt."
+ ],
  "step_why_tell_grownup": [
   "Het tegen een volwassene zeggen. Die kan op hem letten en bepalen of ze de dokter moeten bellen."
+ ],
+ "step_why_triangle": [
+  "Dat het je slaperig kan maken en je reacties trager. Denk daaraan voordat je gaat rijden."
  ],
  "step_why_vaccine_free": [
   "Ze zijn gratis. Het kindervaccinatieprogramma is er voor alle kinderen."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "Een volwassene. Medicijnen krijg je alleen van een volwassene."
  ],
+ "step_why_who_wrote": [
+  "Op een pagina van artsen die niets verkopen – bijvoorbeeld het patiëntenhandboek op sundhed.dk."
+ ],
  "subject": [
   "gezondheid"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Bedankt dat je met me hebt gepraat, {name}."
+ ],
+ "talk_chronic_1": [
+  "Een chronische ziekte heb je lang – vaak je hele leven. Astma is de meest voorkomende chronische ziekte bij kinderen."
+ ],
+ "talk_chronic_2": [
+  "Bij astma zijn de luchtwegen geïrriteerd en worden ze nauw. Dat geeft hoesten, vooral 's nachts en bij inspanning, en soms benauwdheid. Het medicijn adem je meestal in."
+ ],
+ "talk_chronic_3": [
+  "Kinderen en jongeren met astma moeten net zo veel bewegen als iedereen."
+ ],
+ "talk_chronic_4": [
+  "Bij diabetes type 1 kan het lichaam zelf geen insuline maken. De insuline wordt van buitenaf gegeven, met spuiten of een pomp, en je meet je bloedsuiker een paar keer per dag."
+ ],
+ "talk_chronic_5": [
+  "Voedselallergie betekent dat het lichaam reageert op een bepaald soort eten, bijvoorbeeld melk, eieren, pinda's of noten. Veel kinderen groeien eroverheen."
+ ],
+ "talk_chronic_6": [
+  "Een allergische shock is levensgevaarlijk en komt binnen een paar minuten. Bel meteen {emergency}, en heeft de persoon een adrenalinepen, dan moet die gebruikt worden."
+ ],
+ "talk_chronic_7": [
+  "Familie en vrienden moeten de tekens kennen. Een goede vriend vraagt hoe hij kan helpen, onthoudt wat de ander niet verdraagt, en haalt snel een volwassene als er iets mis is."
  ],
  "talk_clean_1": [
   "Onder je nagels kan vuil zich verstoppen. Daarom was je ook je vingertoppen en nagels als je je handen wast."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "De zeep wrijf je 15 tot 20 seconden in – zo lang als een liedje. Dan spoel je de zeep af en droog je je handen."
  ],
+ "talk_health_info_1": [
+  "Op internet en sociale media staat veel over gezondheid – sommige dingen kloppen, andere niet."
+ ],
+ "talk_health_info_2": [
+  "Vraag jezelf af: wie heeft het geschreven, wat weten ze ervan, en willen ze me iets verkopen?"
+ ],
+ "talk_health_info_3": [
+  "Het Patienthåndbogen, het patiëntenhandboek op het Deense sundhed.dk, is gemaakt door artsen, gratis voor iedereen en betaald met publiek geld – het verkoopt niets."
+ ],
+ "talk_health_info_4": [
+  "Over medicijnen zijn de bijsluiter en de apotheek goede plekken voor antwoorden."
+ ],
+ "talk_health_info_5": [
+  "Klinkt iets te mooi om waar te zijn, check het dan op een plek die je kunt vertrouwen, of vraag het een dokter."
+ ],
  "talk_immune_1": [
   "Het lichaam heeft zijn eigen verdediging tegen bacteriën en virussen. Dat heet het afweersysteem."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Medicijnen krijg je alleen van een volwassene, en ze staan waar kleine kinderen er niet bij kunnen."
  ],
+ "talk_medicine_body_1": [
+  "Een medicijn heeft wat tijd nodig in het lichaam voordat het gaat werken – en hoe lang verschilt per medicijn."
+ ],
+ "talk_medicine_body_2": [
+  "Medicijnen kunnen bijwerkingen hebben: effecten die je niet wilt, naast het effect waarvoor je het neemt. Je kunt erover lezen in de bijsluiter die bij het medicijn zit."
+ ],
+ "talk_medicine_body_3": [
+  "Denk je dat je een bijwerking hebt, praat dan met je dokter – en verander niet zelf hoe je het medicijn neemt."
+ ],
+ "talk_medicine_body_4": [
+  "Sommige medicijnen mag je niet samen met andere nemen – ook niet met medicijnen die je zonder recept kunt kopen. Vraag het eerst aan de dokter of de apotheek."
+ ],
+ "talk_medicine_body_5": [
+  "Een rode waarschuwingsdriehoek op de verpakking betekent dat het medicijn je slaperig kan maken en je reacties trager. Denk daaraan voordat je gaat rijden."
+ ],
+ "talk_medicine_body_6": [
+  "Je neemt nooit het medicijn van iemand anders of een medicijn na de houdbaarheidsdatum, en oude medicijnen breng je terug naar de apotheek."
+ ],
  "talk_medicine_safety_1": [
   "Medicijnen kunnen helpen als je ziek bent. Maar het verkeerde medicijn kan gevaarlijk zijn."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Medicijnen horen te staan waar kleine kinderen er niet bij kunnen."
+ ],
+ "talk_microbes_1": [
+  "Micro-organismen zijn er in verschillende soorten: bacteriën, virussen en schimmels. Antibiotica werken alleen tegen bacteriën – niet tegen virussen."
+ ],
+ "talk_microbes_2": [
+  "Schimmels kunnen infecties in de huid en nagels geven. Voetschimmel komt het meest voor – ongeveer een op de tien mensen heeft het."
+ ],
+ "talk_microbes_3": [
+  "Voetschimmel gaat over via kleine huidschilfers, waar mensen op blote voeten lopen. Je voorkomt het door na het douchen goed tussen je tenen af te drogen en luchtige schoenen te dragen."
+ ],
+ "talk_microbes_4": [
+  "Bacteriën kunnen hun genen veranderen, zodat een antibioticum niet meer op ze werkt. Dat heet resistentie – de bacteriën worden resistent, niet de mens."
+ ],
+ "talk_microbes_5": [
+  "Hoe meer antibiotica een samenleving gebruikt, hoe meer resistente bacteriën er komen. Daarom geeft de dokter alleen antibiotica als het nodig is."
+ ],
+ "talk_microbes_6": [
+  "Ben je begonnen met een antibioticakuur, maak hem dan helemaal af zoals de dokter zei – ook als je je beter voelt."
  ],
  "talk_sneeze_1": [
   "Als je hoest en niest, komen er kleine druppeltjes uit. Daarin kunnen virussen zitten die besmettelijk zijn."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "ziek zijn"
  ],
+ "topic_chronic": [
+  "chronische ziektes"
+ ],
  "topic_clean": [
   "nagels, haar en handdoeken"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "handen en handen wassen"
  ],
+ "topic_health_info": [
+  "betrouwbare kennis over gezondheid"
+ ],
  "topic_immune": [
   "het afweersysteem"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "medicijnen en antibiotica"
  ],
+ "topic_medicine_body": [
+  "hoe medicijnen werken"
+ ],
  "topic_medicine_safety": [
   "medicijnen en veiligheid"
+ ],
+ "topic_microbes": [
+  "bacteriën, virussen en schimmels"
  ],
  "topic_sneeze": [
   "hoesten en niezen"

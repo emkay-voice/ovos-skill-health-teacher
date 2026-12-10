@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Medicin får man bara av en vuxen.",
 "hint_sneeze": "Tänk på vad handen rör vid efteråt.",
 "hint_vaccines": "Ett vaccin lär kroppen något.",
-"poison_emergency": "Mår någon dåligt, eller går inte att väcka, ring {emergency} nu.",
-"poison_heard": "Bra att du säger det. Hämta en vuxen direkt.",
-"poison_line": "Den vuxna kan ringa {poison} på {poison_number}. De vet vad man ska göra.",
-"poison_no_line": "Den vuxna kan ringa läkaren och berätta vad som har hänt.",
 "progress_none": "Vi har inte gått igenom något om hälsa än, {name}.",
 "progress_talked": "{name} och jag har gått igenom {topics}.",
 "q_after_nose": "Sofie har snutit sig. Vad nu – tvätta händerna, eller leka vidare?",
@@ -195,100 +191,719 @@
 "wash_thumbs": "Ta om tummen och vrid den runt.",
 "wash_title": "Handtvätt",
 "wash_wet": "Händerna i vattnet – plask, plask, plask!",
-"wash_wrists": "Runt handleden – det glömmer många."
+"wash_wrists": "Runt handleden – det glömmer många.",
+"topic_microbes": "bakterier, virus och svampar",
+"topic_medicine_body": "hur medicin fungerar",
+"topic_health_info": "pålitlig hälsokunskap",
+"topic_chronic": "kroniska sjukdomar",
+"talk_microbes_1": "Mikroorganismer finns i flera sorter: bakterier, virus och svampar. Antibiotika fungerar bara mot bakterier – inte mot virus.",
+"talk_microbes_2": "Svampar kan ge infektioner i huden och naglarna. Fotsvamp är vanligast – ungefär var tionde person har det.",
+"talk_microbes_3": "Fotsvamp smittar med små hudflagor där man går barfota. Man förebygger det genom att torka ordentligt mellan tårna efter duschen och ha luftiga skor.",
+"talk_microbes_4": "Bakterier kan ändra sina gener så att ett antibiotikum inte längre fungerar på dem. Det kallas resistens – det är bakterierna som blir resistenta, inte människan.",
+"talk_microbes_5": "Ju mer antibiotika ett samhälle använder, desto fler resistenta bakterier blir det. Därför ger läkaren bara antibiotika när det behövs.",
+"talk_microbes_6": "Har man börjat på en antibiotikakur ska den göras helt färdig, så som läkaren har sagt – även om man känner sig frisk.",
+"q_fungus_spread": "Var smittar fotsvamp oftast – där man går barfota, som i omklädningsrummet, eller genom luften?",
+"step_why_fungus_spread": "Där man går barfota. Fotsvamp smittar med hudflagor, inte genom luften.",
+"q_resistant_who": "Vem blir resistent mot antibiotika – bakterierna eller människan?",
+"step_why_resistant_who": "Bakterierna. En resistent bakterie dör inte av det antibiotikumet, så det kan inte längre användas mot den.",
+"q_antibiotics_more": "Sant eller falskt: ju mer antibiotika ett samhälle använder, desto fler resistenta bakterier finns det.",
+"step_why_antibiotics_more": "Sant. Därför använder man bara antibiotika när det behövs.",
+"q_finish_course": "Mads har tagit antibiotika i några dagar och mår bra igen. Ska han göra färdigt kuren så som läkaren sa, eller sluta nu?",
+"step_why_finish_course": "Göra färdigt kuren så som läkaren sa – även om man känner sig frisk.",
+"hint_microbes": "Antibiotika fungerar bara på bakterier.",
+"talk_medicine_body_1": "Medicin behöver lite tid i kroppen innan den börjar verka – och hur lång tid skiljer sig från medicin till medicin.",
+"talk_medicine_body_2": "Medicin kan ge biverkningar: verkningar man inte vill ha, utöver den man tar medicinen för. Man kan läsa om dem i bipacksedeln som följer med medicinen.",
+"talk_medicine_body_3": "Tror man att man har en biverkning ska man prata med sin läkare – och inte själv ändra hur man tar medicinen.",
+"talk_medicine_body_4": "Viss medicin får inte tas tillsammans med annan medicin – inte heller med medicin man kan köpa utan recept. Fråga läkaren eller apoteket först.",
+"talk_medicine_body_5": "En röd varningstriangel på förpackningen betyder att medicinen kan göra en dåsig och ge långsammare reaktioner. Det ska man tänka på innan man kör.",
+"talk_medicine_body_6": "Man tar aldrig någon annans medicin eller medicin efter utgångsdatum, och gammal medicin lämnar man till apoteket.",
+"q_leaflet": "Var kan man läsa om en medicins biverkningar – i bipacksedeln eller på sociala medier?",
+"step_why_leaflet": "I bipacksedeln som följer med medicinen. Man kan också fråga på apoteket.",
+"q_side_effect": "Ida tror att hennes nya medicin ger henne en biverkning. Vad är det smarta nästa steget – prata med läkaren, eller själv ändra hur hon tar den?",
+"step_why_side_effect": "Prata med läkaren. Man ändrar inte själv hur man tar medicinen.",
+"q_triangle": "Vad betyder en röd varningstriangel på en medicinförpackning – att medicinen kan göra en dåsig, eller att den är extra stark?",
+"step_why_triangle": "Att den kan göra en dåsig och ge långsammare reaktioner. Det ska man tänka på innan man kör.",
+"q_old_medicine": "Vad gör man med gammal medicin – lämnar den till apoteket eller slänger den i soporna?",
+"step_why_old_medicine": "Lämnar den till apoteket.",
+"hint_medicine_body": "När man är osäker på medicin frågar man läkaren eller apoteket.",
+"close_medicine_body_1": "Hur mycket medicin man ska ta står på förpackningen eller receptet. Apoteket eller läkaren kan svara på frågor om medicin.",
+"talk_health_info_1": "På internet och sociala medier finns det mycket om hälsa – en del är rätt, och en del är fel.",
+"talk_health_info_2": "Fråga dig själv: vem har skrivit det, vad vet de om det, och vill de sälja något till mig?",
+"talk_health_info_3": "Patienthåndbogen, patienthandboken på danska sundhed.dk, är gjord av läkare, gratis för alla och betald av det allmänna – den säljer ingenting.",
+"talk_health_info_4": "När det gäller medicin är bipacksedeln och apoteket bra ställen att få svar.",
+"talk_health_info_5": "Låter något för bra för att vara sant, så kolla det någonstans du kan lita på, eller fråga en läkare.",
+"q_ringworm": "Myt eller fakta: revorm orsakas av maskar.",
+"step_why_ringworm": "Myt. Revorm är en svampinfektion i huden – den har ingenting med maskar att göra.",
+"q_t1_sweets": "Myt eller fakta: typ 1-diabetes kommer av att äta för mycket godis.",
+"step_why_t1_sweets": "Myt. Vid typ 1-diabetes förstörs de celler i bukspottkörteln som gör insulin.",
+"q_who_wrote": "Var är det bäst att kolla ett påstående om hälsa – på en sida skriven av läkare som inte säljer något, eller på en sida som säljer en mirakelkur?",
+"step_why_who_wrote": "På en sida skriven av läkare som inte säljer något – till exempel patienthandboken på sundhed.dk.",
+"q_share_claim": "Emma ser en video med ett överraskande hälsoråd. Ska hon kolla det på ett pålitligt ställe först, eller dela det direkt?",
+"step_why_share_claim": "Kolla det först. Då sprider hon inte något som är fel.",
+"hint_health_info": "Tänk på vem som har skrivit det.",
+"talk_chronic_1": "En kronisk sjukdom är en sjukdom man har länge – ofta hela livet. Astma är den vanligaste kroniska sjukdomen hos barn.",
+"talk_chronic_2": "Vid astma är luftvägarna irriterade och blir trånga. Det ger hosta, särskilt på natten och när man anstränger sig, och ibland svårt att andas. Medicinen andas man oftast in.",
+"talk_chronic_3": "Barn och unga med astma ska vara fysiskt aktiva precis som alla andra.",
+"talk_chronic_4": "Vid typ 1-diabetes kan kroppen inte själv göra insulin. Insulinet ges utifrån med sprutor eller en pump, och man mäter sitt blodsocker flera gånger om dagen.",
+"talk_chronic_5": "Födoämnesallergi betyder att kroppen reagerar på en viss sorts mat, till exempel mjölk, ägg, jordnötter eller nötter. Många barn växer ifrån det.",
+"talk_chronic_6": "Allergisk chock är livsfarligt och kommer inom några minuter. Ring {emergency} direkt, och har personen en adrenalinpenna ska den användas.",
+"talk_chronic_7": "Familj och vänner bör känna till tecknen. En god kamrat frågar hur man kan hjälpa, kommer ihåg vad den andra inte tål, och hämtar snabbt en vuxen om något är fel.",
+"q_asthma_sport": "Myt eller fakta: barn med astma ska hålla sig borta från idrott.",
+"step_why_asthma_sport": "Myt. Barn och unga med astma ska vara fysiskt aktiva precis som alla andra.",
+"q_allergy_shock": "Din vän har nötallergi, och efter en bit tårta svullnar hon upp och kan inte andas ordentligt. Vad gör man – ringer {emergency} och använder hennes adrenalinpenna, eller väntar och ser?",
+"step_why_allergy_shock": "Ringer {emergency} och använder adrenalinpennan. Allergisk chock är livsfarligt och ska behandlas direkt.",
+"q_insulin_from": "Vid typ 1-diabetes – var kommer insulinet ifrån: utifrån med sprutor eller en pump, eller gör kroppen det själv?",
+"step_why_insulin_from": "Utifrån. Vid typ 1-diabetes kan kroppen inte själv göra insulin.",
+"q_party_food": "Jonas har mjölkallergi. På festen – ska man kolla maten tillsammans med honom, eller bara ge honom vad som helst?",
+"step_why_party_food": "Kolla maten tillsammans med honom. Då får han inte något han inte tål.",
+"hint_chronic": "Tänk på vad som hjälper din vän."
 },
 "O": {
-"wash_first": ["tvätta händerna först", "tvätta händerna", "tvätta", "först tvätta"],
-"eat_now": ["äta direkt", "äta", "äta nu"],
-"song_long": ["lika länge som en liten sång", "en sång", "en liten sång", "länge"],
-"quick_splash": ["ett snabbt plask", "ett plask", "snabbt", "kort"],
-"missing_spots": ["han har missat tummarna och mellan fingrarna", "missat", "han har missat", "tummarna"],
-"all_done": ["han är klar", "klar", "det räcker"],
-"in_sleeve": ["i ärmen", "ärmen", "armvecket"],
-"in_hand": ["i handen", "handen"],
-"wash_after": ["tvätta händerna", "tvätta", "tvätta händerna nu"],
-"play_on": ["leka vidare", "leka", "fortsätta leka"],
-"stay_home": ["stanna hemma", "hemma", "han ska stanna hemma"],
-"go_anyway": ["gå till skolan ändå", "skolan", "gå till skolan"],
-"clean_towel": ["en ren handduk var", "en handduk var", "egen handduk", "ren handduk"],
-"shared_towel": ["den stora är bra", "den stora", "den stora handduken"],
-"true": ["sant", "det är sant", "rätt", "ja"],
-"false": ["falskt", "det är falskt", "fel", "nej"],
-"wash_tips": ["fingertopparna också", "fingertopparna", "naglarna"],
-"palms_enough": ["handflatorna räcker", "handflatorna", "det räcker"],
-"too_small": ["nej, det är för litet", "nej", "för litet", "det är för litet"],
-"can_see": ["ja", "ja det kan man"],
-"cough_hands": ["med hosta, nysningar och händer", "hosta", "nysningar", "händer"],
-"by_itself": ["den kommer bara av sig själv", "av sig själv"],
-"rest_drink": ["vila och något att dricka", "vila", "dricka"],
-"run_around": ["springa runt hela dagen", "springa runt", "springa"],
-"tell_grownup": ["säga det till en vuxen", "en vuxen", "säga det"],
-"keep_quiet": ["hålla det för sig själv", "inte säga något"],
-"get_grownup": ["hämta en vuxen", "en vuxen", "hämta"],
-"try_one": ["smaka på en", "smaka", "äta en"],
-"never_others": ["säga nej tack och berätta för en vuxen", "nej tack", "säga nej", "nej"],
-"share_ok": ["ta tabletten", "ta den", "ja"],
-"a_grownup": ["en vuxen", "vuxen"],
-"myself": ["jag själv", "själv", "mig själv"],
-"protects": ["för att skyddas", "skyddas", "skydda"],
-"makes_sick": ["för att bli sjuka", "bli sjuk", "gör en sjuk"],
-"may_ask": ["man får fråga", "fråga", "ja"],
-"be_quiet": ["man ska vara tyst", "tyst", "nej"],
-"defend": ["försvarar kroppen", "försvarar", "kämpar"],
-"colour": ["ger blodet färg", "färg"],
-"many_viruses": ["det finns många olika förkylningsvirus", "många olika", "många virus"],
-"broken": ["immunförsvaret är trasigt", "trasigt"],
-"virus": ["virus", "ett virus"],
-"bacteria": ["bakterie", "en bakterie", "bakterier"],
-"soap_water": ["tvål och vatten", "tvål", "tvätta"],
-"spirit_only": ["handsprit", "sprit"],
-"trains": ["tränar immunförsvaret", "tränar"],
-"free": ["de är gratis", "gratis"],
-"expensive": ["de är dyra", "dyra", "dyrt"],
-"myth": ["myt", "det är en myt", "fel"],
-"fact": ["fakta", "det är fakta", "rätt"],
-"how_to_use": ["det står hur den ska användas", "hur den ska användas", "för att det står"],
-"looks_nice": ["den ser fin ut", "fin"],
-"pharmacy_doctor": ["apoteket eller läkaren", "apoteket", "läkaren"],
-"a_friend": ["en kompis", "kompis", "en vän"],
-"clean_plaster": ["tvätta rent och sätta på ett plåster", "tvätta", "plåster", "tvätta rent"],
-"leave_dirt": ["låta jorden sitta kvar", "låta det vara", "jorden"],
-"water_grownup": ["ljummet vatten och hämta en vuxen", "vatten", "under vattnet", "hämta en vuxen"],
-"wait_see": ["vänta och se", "vänta"],
-"call_emergency": ["ringa efter hjälp", "ringa", "ambulans"],
-"just_plaster": ["bara sätta på ett plåster", "bara ett plåster", "plåster"]
+"wash_first": [
+"tvätta händerna först",
+"tvätta händerna",
+"tvätta",
+"först tvätta"
+],
+"eat_now": [
+"äta direkt",
+"äta",
+"äta nu"
+],
+"song_long": [
+"lika länge som en liten sång",
+"en sång",
+"en liten sång",
+"länge"
+],
+"quick_splash": [
+"ett snabbt plask",
+"ett plask",
+"snabbt",
+"kort"
+],
+"missing_spots": [
+"han har missat tummarna och mellan fingrarna",
+"missat",
+"han har missat",
+"tummarna"
+],
+"all_done": [
+"han är klar",
+"klar",
+"det räcker"
+],
+"in_sleeve": [
+"i ärmen",
+"ärmen",
+"armvecket"
+],
+"in_hand": [
+"i handen",
+"handen"
+],
+"wash_after": [
+"tvätta händerna",
+"tvätta",
+"tvätta händerna nu"
+],
+"play_on": [
+"leka vidare",
+"leka",
+"fortsätta leka"
+],
+"stay_home": [
+"stanna hemma",
+"hemma",
+"han ska stanna hemma"
+],
+"go_anyway": [
+"gå till skolan ändå",
+"skolan",
+"gå till skolan"
+],
+"clean_towel": [
+"en ren handduk var",
+"en handduk var",
+"egen handduk",
+"ren handduk"
+],
+"shared_towel": [
+"den stora är bra",
+"den stora",
+"den stora handduken"
+],
+"true": [
+"sant",
+"det är sant",
+"rätt",
+"ja"
+],
+"false": [
+"falskt",
+"det är falskt",
+"fel",
+"nej"
+],
+"wash_tips": [
+"fingertopparna också",
+"fingertopparna",
+"naglarna"
+],
+"palms_enough": [
+"handflatorna räcker",
+"handflatorna",
+"det räcker"
+],
+"too_small": [
+"nej, det är för litet",
+"nej",
+"för litet",
+"det är för litet"
+],
+"can_see": [
+"ja",
+"ja det kan man"
+],
+"cough_hands": [
+"med hosta, nysningar och händer",
+"hosta",
+"nysningar",
+"händer"
+],
+"by_itself": [
+"den kommer bara av sig själv",
+"av sig själv"
+],
+"rest_drink": [
+"vila och något att dricka",
+"vila",
+"dricka"
+],
+"run_around": [
+"springa runt hela dagen",
+"springa runt",
+"springa"
+],
+"tell_grownup": [
+"säga det till en vuxen",
+"en vuxen",
+"säga det"
+],
+"keep_quiet": [
+"hålla det för sig själv",
+"inte säga något"
+],
+"get_grownup": [
+"hämta en vuxen",
+"en vuxen",
+"hämta"
+],
+"try_one": [
+"smaka på en",
+"smaka",
+"äta en"
+],
+"never_others": [
+"säga nej tack och berätta för en vuxen",
+"nej tack",
+"säga nej",
+"nej"
+],
+"share_ok": [
+"ta tabletten",
+"ta den",
+"ja"
+],
+"a_grownup": [
+"en vuxen",
+"vuxen"
+],
+"myself": [
+"jag själv",
+"själv",
+"mig själv"
+],
+"protects": [
+"för att skyddas",
+"skyddas",
+"skydda"
+],
+"makes_sick": [
+"för att bli sjuka",
+"bli sjuk",
+"gör en sjuk"
+],
+"may_ask": [
+"man får fråga",
+"fråga",
+"ja"
+],
+"be_quiet": [
+"man ska vara tyst",
+"tyst",
+"nej"
+],
+"defend": [
+"försvarar kroppen",
+"försvarar",
+"kämpar"
+],
+"colour": [
+"ger blodet färg",
+"färg"
+],
+"many_viruses": [
+"det finns många olika förkylningsvirus",
+"många olika",
+"många virus"
+],
+"broken": [
+"immunförsvaret är trasigt",
+"trasigt"
+],
+"virus": [
+"virus",
+"ett virus"
+],
+"bacteria": [
+"bakterie",
+"en bakterie",
+"bakterier"
+],
+"soap_water": [
+"tvål och vatten",
+"tvål",
+"tvätta"
+],
+"spirit_only": [
+"handsprit",
+"sprit"
+],
+"trains": [
+"tränar immunförsvaret",
+"tränar"
+],
+"free": [
+"de är gratis",
+"gratis"
+],
+"expensive": [
+"de är dyra",
+"dyra",
+"dyrt"
+],
+"myth": [
+"myt",
+"det är en myt",
+"fel"
+],
+"fact": [
+"fakta",
+"det är fakta",
+"rätt"
+],
+"how_to_use": [
+"det står hur den ska användas",
+"hur den ska användas",
+"för att det står"
+],
+"looks_nice": [
+"den ser fin ut",
+"fin"
+],
+"pharmacy_doctor": [
+"apoteket eller läkaren",
+"apoteket",
+"läkaren"
+],
+"a_friend": [
+"en kompis",
+"kompis",
+"en vän"
+],
+"clean_plaster": [
+"tvätta rent och sätta på ett plåster",
+"tvätta",
+"plåster",
+"tvätta rent"
+],
+"leave_dirt": [
+"låta jorden sitta kvar",
+"låta det vara",
+"jorden"
+],
+"water_grownup": [
+"ljummet vatten och hämta en vuxen",
+"vatten",
+"under vattnet",
+"hämta en vuxen"
+],
+"wait_see": [
+"vänta och se",
+"vänta"
+],
+"call_emergency": [
+"ringa efter hjälp",
+"ringa",
+"ambulans"
+],
+"just_plaster": [
+"bara sätta på ett plåster",
+"bara ett plåster",
+"plåster"
+],
+"bare_feet": [
+"där man går barfota",
+"barfota",
+"omklädningsrummet",
+"bara fötter"
+],
+"through_air": [
+"genom luften",
+"luften",
+"i luften"
+],
+"the_bacteria": [
+"bakterierna",
+"bakterier",
+"bakterien"
+],
+"the_person": [
+"människan",
+"människor",
+"personen",
+"kroppen"
+],
+"finish_course": [
+"göra färdigt kuren",
+"göra färdigt",
+"färdigt",
+"fortsätta"
+],
+"stop_early": [
+"sluta nu",
+"sluta",
+"avbryta"
+],
+"in_leaflet": [
+"i bipacksedeln",
+"bipacksedeln",
+"sedeln",
+"i förpackningen"
+],
+"on_social": [
+"på sociala medier",
+"sociala medier",
+"tiktok",
+"nätet"
+],
+"talk_doctor": [
+"prata med läkaren",
+"läkaren",
+"fråga läkaren"
+],
+"change_self": [
+"ändra själv",
+"själv ändra",
+"ändra det",
+"sluta själv"
+],
+"drowsy": [
+"att den kan göra en dåsig",
+"dåsig",
+"trött",
+"sömnig"
+],
+"extra_strong": [
+"att den är extra stark",
+"extra stark",
+"stark"
+],
+"back_pharmacy": [
+"lämna den till apoteket",
+"apoteket",
+"till apoteket",
+"lämna tillbaka"
+],
+"in_bin": [
+"slänga den i soporna",
+"soporna",
+"slänga den",
+"papperskorgen"
+],
+"doctors_page": [
+"en sida skriven av läkare",
+"läkare",
+"läkarna",
+"sundhed.dk"
+],
+"sales_page": [
+"en sida som säljer en mirakelkur",
+"mirakelkur",
+"den som säljer",
+"reklamen"
+],
+"check_first": [
+"kolla det först",
+"kolla det",
+"kolla",
+"först kolla"
+],
+"share_now": [
+"dela det direkt",
+"dela det",
+"dela"
+],
+"call_and_pen": [
+"ringa och använda adrenalinpennan",
+"ringa",
+"ringa efter hjälp",
+"adrenalinpennan",
+"pennan"
+],
+"from_outside": [
+"utifrån",
+"sprutor",
+"pump",
+"en pump"
+],
+"body_itself": [
+"kroppen gör det själv",
+"kroppen själv",
+"kroppen gör det"
+],
+"check_food": [
+"kolla maten tillsammans med honom",
+"kolla maten",
+"fråga honom",
+"tillsammans med honom"
+],
+"give_anything": [
+"ge honom vad som helst",
+"vad som helst",
+"bara ge honom"
+]
 },
 "V": {
-"ask_care.voc": ["numret till vårdcentralen", "vem ska jag ringa när", "numret till giftinformationscentralen", "vart ringer man när man är sjuk"],
-"ask_dose.voc": ["hur mycket medicin", "hur många tabletter", "dos", "dosen", "doseringen", "normal dos", "hur mycket alvedon", "hur mycket ipren", "får jag ta medicin", "ska jag ta medicin", "vilken medicin ska"],
-"ask_sick.voc": ["är jag sjuk", "har jag influensa", "har jag feber", "är mitt barn sjukt", "vad är det för fel på mig", "har mitt barn feber", "har jag en infektion"],
-"care_numbers.intent": ["vem ska jag ringa när jag är sjuk", "vad är numret till sjukvårdsrådgivningen", "vad är numret till giftinformationscentralen", "vart kan jag ringa om medicin"],
-"explain.intent": ["förklara {topic} igen", "berätta om {topic} igen"],
-"handwash.intent": ["nu tvättar vi händerna", "tvätta händerna med mig", "jag ska tvätta händerna", "handtvätt", "hjälp mig att tvätta händerna", "hur tvättar man händerna"],
-"health_poison.voc": ["har ätit tabletter", "har ätit medicin", "har svalt tabletter", "har druckit diskmedel", "har druckit rengöringsmedel", "har ätit något giftigt", "har druckit något giftigt", "har tagit för många tabletter", "har blivit förgiftad", "har ätit svamp"],
-"lesson.intent": ["lär mig om hälsa", "lär mig om hygien", "starta hälsoläraren", "lär mig om {topic}", "berätta om {topic}", "nu pratar vi om {topic}", "jag vill lära mig om {topic}"],
-"medicine_question.intent": ["hur mycket medicin får jag ta", "hur många tabletter får jag ta", "hur mycket alvedon får mitt barn ta", "vad är dosen av alvedon", "vad är en normal dos", "får jag ta medicin", "vilken medicin ska jag ta"],
-"progress.intent": ["vad har vi gått igenom i hälsoläraren", "vad har jag lärt mig om hälsa"],
-"qa_antibiotics_cold.voc": ["hjälper antibiotika mot förkylning", "fungerar antibiotika mot förkylning"],
-"qa_bacteria_virus.voc": ["skillnaden mellan bakterier och virus", "skillnad på bakterier och virus"],
-"qa_cold_spread.voc": ["smittar förkylning", "kan man smitta med förkylning"],
-"qa_vaccine_how.voc": ["hur fungerar ett vaccin", "hur fungerar vacciner", "vad gör ett vaccin"],
-"qa_wash_long.voc": ["hur länge ska man tvätta händerna", "hur länge ska jag tvätta händerna"],
-"sick_question.intent": ["är jag sjuk", "har jag influensa", "har jag feber", "är mitt barn sjukt", "vad är det för fel på mig", "har mitt barn feber"],
-"subject.voc": ["hälsa", "hygien", "hälsoläraren", "sjukdom och medicin"],
-"topic_being_sick.voc": ["att vara sjuk", "sjuk", "sjukdom"],
-"topic_clean.voc": ["naglar", "löss", "handdukar", "hår"],
-"topic_doctor_vaccine.voc": ["läkaren", "att gå till läkaren", "sprutor"],
-"topic_first_aid.voc": ["första hjälpen", "plåster", "brännskador", "sår"],
-"topic_germs.voc": ["bakterier", "virus", "bakterier och virus", "baciller"],
-"topic_hands.voc": ["handtvätt", "händer", "tvätta händerna"],
-"topic_immune.voc": ["immunförsvaret", "immunsystemet", "vita blodkroppar"],
-"topic_infections.voc": ["smitta", "smittsamma sjukdomar", "förkylning", "influensa", "magsjuka", "vattkoppor"],
-"topic_medicine.voc": ["medicin", "antibiotika", "penicillin"],
-"topic_medicine_safety.voc": ["medicin och säkerhet", "tabletter"],
-"topic_sneeze.voc": ["hosta", "nysningar", "nysa", "hosta och nysningar"],
-"topic_vaccines.voc": ["vacciner", "vaccin", "vaccination"]
+"ask_care.voc": [
+"numret till vårdcentralen",
+"vem ska jag ringa när",
+"numret till giftinformationscentralen",
+"vart ringer man när man är sjuk"
+],
+"ask_dose.voc": [
+"hur mycket medicin",
+"hur många tabletter",
+"dos",
+"dosen",
+"doseringen",
+"normal dos",
+"hur mycket alvedon",
+"hur mycket ipren",
+"får jag ta medicin",
+"ska jag ta medicin",
+"vilken medicin ska"
+],
+"ask_sick.voc": [
+"är jag sjuk",
+"har jag influensa",
+"har jag feber",
+"är mitt barn sjukt",
+"vad är det för fel på mig",
+"har mitt barn feber",
+"har jag en infektion"
+],
+"care_numbers.intent": [
+"vem ska jag ringa när jag är sjuk",
+"vad är numret till sjukvårdsrådgivningen",
+"vad är numret till giftinformationscentralen",
+"vart kan jag ringa om medicin"
+],
+"explain.intent": [
+"förklara {topic} igen",
+"berätta om {topic} igen"
+],
+"handwash.intent": [
+"nu tvättar vi händerna",
+"tvätta händerna med mig",
+"jag ska tvätta händerna",
+"handtvätt",
+"hjälp mig att tvätta händerna",
+"hur tvättar man händerna"
+],
+"lesson.intent": [
+"lär mig om hälsa",
+"lär mig om hygien",
+"starta hälsoläraren",
+"lär mig om {topic}",
+"berätta om {topic}",
+"nu pratar vi om {topic}",
+"jag vill lära mig om {topic}"
+],
+"medicine_question.intent": [
+"hur mycket medicin får jag ta",
+"hur många tabletter får jag ta",
+"hur mycket alvedon får mitt barn ta",
+"vad är dosen av alvedon",
+"vad är en normal dos",
+"får jag ta medicin",
+"vilken medicin ska jag ta"
+],
+"progress.intent": [
+"vad har vi gått igenom i hälsoläraren",
+"vad har jag lärt mig om hälsa"
+],
+"qa_antibiotics_cold.voc": [
+"hjälper antibiotika mot förkylning",
+"fungerar antibiotika mot förkylning"
+],
+"qa_bacteria_virus.voc": [
+"skillnaden mellan bakterier och virus",
+"skillnad på bakterier och virus"
+],
+"qa_cold_spread.voc": [
+"smittar förkylning",
+"kan man smitta med förkylning"
+],
+"qa_vaccine_how.voc": [
+"hur fungerar ett vaccin",
+"hur fungerar vacciner",
+"vad gör ett vaccin"
+],
+"qa_wash_long.voc": [
+"hur länge ska man tvätta händerna",
+"hur länge ska jag tvätta händerna"
+],
+"sick_question.intent": [
+"är jag sjuk",
+"har jag influensa",
+"har jag feber",
+"är mitt barn sjukt",
+"vad är det för fel på mig",
+"har mitt barn feber"
+],
+"subject.voc": [
+"hälsa",
+"hygien",
+"hälsoläraren",
+"sjukdom och medicin"
+],
+"topic_being_sick.voc": [
+"att vara sjuk",
+"sjuk",
+"sjukdom"
+],
+"topic_clean.voc": [
+"naglar",
+"löss",
+"handdukar",
+"hår"
+],
+"topic_doctor_vaccine.voc": [
+"läkaren",
+"att gå till läkaren",
+"sprutor"
+],
+"topic_first_aid.voc": [
+"första hjälpen",
+"plåster",
+"brännskador",
+"sår"
+],
+"topic_germs.voc": [
+"bakterier",
+"virus",
+"bakterier och virus",
+"baciller"
+],
+"topic_hands.voc": [
+"handtvätt",
+"händer",
+"tvätta händerna"
+],
+"topic_immune.voc": [
+"immunförsvaret",
+"immunsystemet",
+"vita blodkroppar"
+],
+"topic_infections.voc": [
+"smitta",
+"smittsamma sjukdomar",
+"förkylning",
+"influensa",
+"magsjuka",
+"vattkoppor"
+],
+"topic_medicine.voc": [
+"medicin",
+"antibiotika",
+"penicillin"
+],
+"topic_medicine_safety.voc": [
+"medicin och säkerhet",
+"tabletter"
+],
+"topic_sneeze.voc": [
+"hosta",
+"nysningar",
+"nysa",
+"hosta och nysningar"
+],
+"topic_vaccines.voc": [
+"vacciner",
+"vaccin",
+"vaccination"
+],
+"topic_microbes.voc": [
+"svampar",
+"svamp",
+"fotsvamp",
+"resistens",
+"antibiotikaresistens",
+"resistenta bakterier"
+],
+"topic_medicine_body.voc": [
+"hur medicin fungerar",
+"biverkningar",
+"bipacksedeln",
+"medicin i kroppen"
+],
+"topic_health_info.voc": [
+"pålitlig hälsokunskap",
+"hälsomyter",
+"myter om hälsa",
+"falska hälsoråd",
+"hälsokunskap"
+],
+"topic_chronic.voc": [
+"kroniska sjukdomar",
+"kronisk sjukdom",
+"astma",
+"diabetes",
+"typ 1-diabetes",
+"födoämnesallergi",
+"allergi"
+]
 },
-"SKILL": {"name": "Hälsolärare", "description": "Hygien, bakterier, sjukdom och medicin: en handtvättskompis, hosta och nys i ärmen, hur sjukdomar smittar, vacciner och medicin bara från en vuxen. Aldrig doser eller diagnoser, alltid vart man ringer. Bygger på danska sundhed.dk, Sundhedsstyrelsen och Statens Serum Institut. Maskinöversatt, och texterna är inte granskade av vårdpersonal än.", "examples": ["Nu tvättar vi händerna.", "Lär mig om hälsa.", "Berätta om bakterier och virus.", "Hur fungerar ett vaccin?", "Hur länge ska man tvätta händerna?", "Vem ska jag ringa när jag är sjuk?"]},
-"PANEL": {"health.title": "Hälsolärare", "health.intro": "Hygien, bakterier, sjukdom och medicin – och en handtvättskompis som tvättar händerna med en i 20–30 sekunder. Läraren ger aldrig doser eller mängder av medicin, ställer aldrig diagnoser och säger alltid vart man ringer: egen läkare, jourlinjen och larmnumret, utifrån landet i Emkays plats.", "health.privacy": "Läraren frågar aldrig om egna sjukdomar och sparar inget om hälsa – bara vilka ämnen som har gåtts igenom.", "health.not_reviewed": "Inte granskad än: ingen vårdpersonal (läkare, sjuksköterska, barnhälsovård eller farmaceut) har läst texterna, och den här översättningen är maskinöversatt. Den är en alfa: prova den tillsammans med barnet och läs guiden först. Emkays butik märker den som inte granskad.", "health.handwash_music": "Musik till handtvätt", "health.handwash_music.hint": "Jambandet spelar en liten melodi medan ni tvättar händerna – om det är installerat."}
+"SKILL": {
+"name": "Hälsolärare",
+"description": "Hygien, bakterier, sjukdom och medicin: en handtvättskompis, hosta och nys i ärmen, hur sjukdomar smittar, vacciner och medicin bara från en vuxen. Aldrig doser eller diagnoser, alltid vart man ringer. Bygger på danska sundhed.dk, Sundhedsstyrelsen och Statens Serum Institut. Maskinöversatt, och texterna är inte granskade av vårdpersonal än.",
+"examples": [
+"Nu tvättar vi händerna.",
+"Lär mig om hälsa.",
+"Berätta om bakterier och virus.",
+"Hur fungerar ett vaccin?",
+"Hur länge ska man tvätta händerna?",
+"Vem ska jag ringa när jag är sjuk?"
+]
+},
+"PANEL": {
+"health.title": "Hälsolärare",
+"health.intro": "Hygien, bakterier, sjukdom och medicin – och en handtvättskompis som tvättar händerna med en i 20–30 sekunder. Läraren ger aldrig doser eller mängder av medicin, ställer aldrig diagnoser och säger alltid vart man ringer: egen läkare, jourlinjen och larmnumret, utifrån landet i Emkays plats.",
+"health.privacy": "Läraren frågar aldrig om egna sjukdomar och sparar inget om hälsa – bara vilka ämnen som har gåtts igenom.",
+"health.not_reviewed": "Inte granskad än: ingen vårdpersonal (läkare, sjuksköterska, barnhälsovård eller farmaceut) har läst texterna, och den här översättningen är maskinöversatt. Den är en alfa: prova den tillsammans med barnet och läs guiden först. Emkays butik märker den som inte granskad.",
+"health.handwash_music": "Musik till handtvätt",
+"health.handwash_music.hint": "Jambandet spelar en liten melodi medan ni tvättar händerna – om det är installerat."
+}
 }

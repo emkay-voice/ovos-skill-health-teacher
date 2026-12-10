@@ -1,0 +1,4 @@
+# microbes, level 3 (about 13 and up, grown-ups too): every question of the topic
+- id: level_3
+  grade: g7
+  params: {questions: [fungus_spread, resistant_who, antibiotics_more, finish_course]}

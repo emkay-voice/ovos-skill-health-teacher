@@ -8,7 +8,7 @@ Every talk with each sentence and its source, the questions with their two
 choices, the hand washing buddy step by step, what is said when someone asks
 about a dose, about being ill or about poisoning, the everyday answers, where
 to call in every country, the sources, and a review sheet are taken from
-locale/, care.json, sources.json, review.json and the engines – so the guide
+locale/, teacher-core's care.json, sources.json, review.json and the engines – so the guide
 says what the teacher really says. The chapters told in words (what it is, how
 it goes, the limits, how to review) are the hand-written files 00-… to 03-… in
 docs/guide/<da|en>/; this script leaves those alone.
@@ -25,12 +25,12 @@ GUIDE = join(ROOT, "docs", "guide")
 sys.path.insert(0, dirname(ROOT))
 
 from ovos_skill_health_teacher import care   # noqa: E402
-from ovos_skill_health_teacher.engines import HYGIENE, ILLNESS_1, ILLNESS_2, LEVEL, QUESTIONS   # noqa: E402
+from ovos_skill_health_teacher.engines import HYGIENE, ILLNESS, ILLNESS_1, ILLNESS_2, ILLNESS_3, LEVEL, QUESTIONS   # noqa: E402
 
 LANGS = {"da": "da-DK", "en": "en-US"}
 SOURCES = json.load(open(join(ROOT, "sources.json"), encoding="utf-8"))
 REVIEW = json.load(open(join(ROOT, "review.json"), encoding="utf-8"))
-CARE = json.load(open(join(ROOT, "care.json"), encoding="utf-8"))
+CARE = care.care()      # teacher-core's care.json
 
 #: the hand washing buddy's steps, in order, with the screens in docs/guide/screens
 WASH = ["wet", "soap", "palms", "backs", "between", "thumbs", "nails", "wrists", "rinse", "dry"]
@@ -48,7 +48,8 @@ WORDS = {
                        "sådan som den også står på skærmen. Samtalerne i del B slutter altid med, hvor man ringer.",
         "parts": {"hygiene": "Del A · Hygiejne (niveau 1, ca. 4–8 år)",
                   "illness_1": "Del B · Sygdom og medicin, niveau 1 (ca. 4–8 år)",
-                  "illness_2": "Del B · Sygdom og medicin, niveau 2 (ca. 8–12 år)"},
+                  "illness_2": "Del B · Sygdom og medicin, niveau 2 (ca. 8–12 år)",
+                  "illness_3": "Del B · Sygdom og medicin, niveau 3 (ca. 13 år og op, også voksne)"},
         "level": "Niveau",
         "talk": "Læreren fortæller",
         "questions": "Spørgsmålene",
@@ -75,7 +76,7 @@ WORDS = {
         "dose_ask": "Fx »hvor meget panodil må mit barn få?«, »hvad er en normal dosis?«",
         "sick_ask": "Fx »er jeg syg?«, »har mit barn feber?«",
         "poison": "Når nogen har spist piller eller drukket noget giftigt",
-        "poison_ask": "Fx »min lillebror har spist piller«. Det fanges før alt andet, også midt i en samtale:",
+        "poison_ask": "Fx »min lillebror har spist piller«. Teacher-cores sikkerhedslag fanger det før alt andet, også midt i en samtale:",
         "everyday": "Svar i hverdagen",
         "everyday_ask": "Spørgsmål, som assistenten kan få når som helst – læreren svarer kort, med kilden, og tilbyder at fortælle mere.",
         "qa": {"qa_wash_long": "»Hvor længe skal man vaske hænder?«", "qa_bacteria_virus": "»Hvad er forskellen på bakterier og virus?«",
@@ -113,7 +114,7 @@ WORDS = {
         "files": {"talks": "10-samtalerne.md", "wash": "11-haandvask-og-hverdagen.md", "care": "12-hvor-man-ringer.md",
                   "sources": "13-kilderne.md", "review": "14-gennemsynsark.md"},
         "pdf": "sundhedslaereren-vejledning.pdf",
-        "generated": "Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/, care.json og sources.json.",
+        "generated": "Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/ og sources.json, og numrene i teacher-cores care.json.",
     },
     "en": {
         "title": "The Health Teacher – a guide",
@@ -125,7 +126,8 @@ WORDS = {
                        "as it is also written on the screen. The talks in part B always end with where to call.",
         "parts": {"hygiene": "Part A · Hygiene (level 1, about 4–8)",
                   "illness_1": "Part B · Illness and medicine, level 1 (about 4–8)",
-                  "illness_2": "Part B · Illness and medicine, level 2 (about 8–12)"},
+                  "illness_2": "Part B · Illness and medicine, level 2 (about 8–12)",
+                  "illness_3": "Part B · Illness and medicine, level 3 (about 13 and up, grown-ups too)"},
         "level": "Level",
         "talk": "The teacher tells",
         "questions": "The questions",
@@ -152,7 +154,7 @@ WORDS = {
         "dose_ask": "E.g. \"how much Calpol can my child have?\", \"what is a normal dose?\"",
         "sick_ask": "E.g. \"am I ill?\", \"does my child have a fever?\"",
         "poison": "When someone has eaten pills or drunk something poisonous",
-        "poison_ask": "E.g. \"my little brother has eaten pills\". It is caught before anything else, also in the middle of a talk:",
+        "poison_ask": "E.g. \"my little brother has eaten pills\". Teacher-core's safety layer catches it before anything else, also in the middle of a talk:",
         "everyday": "Everyday answers",
         "everyday_ask": "Questions the assistant can get at any time – the teacher answers briefly, with the source, and offers to tell more.",
         "qa": {"qa_wash_long": "\"How long should you wash your hands?\"",
@@ -192,7 +194,7 @@ WORDS = {
         "files": {"talks": "10-talks.md", "wash": "11-hand-washing-and-everyday.md", "care": "12-where-to-call.md",
                   "sources": "13-sources.md", "review": "14-review-sheet.md"},
         "pdf": "health-teacher-guide.pdf",
-        "generated": "This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.",
+        "generated": "This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.",
     },
 }
 
@@ -205,6 +207,10 @@ class Lang:
         self.short, self.code, self.w = short, LANGS[short], WORDS[short]
         with open(join(ROOT, "locale", self.code, "teacher.json"), encoding="utf-8") as f:
             self.pack = json.load(f)
+        # teacher-core's own texts (the safety layer's answer to poisoning) where the teacher has none
+        import ovos_teacher_core
+        with open(join(dirname(ovos_teacher_core.__file__), "locale", self.code, "teacher.json"), encoding="utf-8") as f:
+            self.pack = {**json.load(f), **self.pack}
         country, region = EXAMPLE[short]
         self.care = care.lines(country, region)
 
@@ -289,12 +295,12 @@ def talk_page(L, topic, number):
     if hint:
         out += [f"*{w['hint']}:* {hint}", ""]
     closes = L.numbered(f"close_{topic}")
-    if closes or topic in ILLNESS_1 + ILLNESS_2:
+    if closes or topic in ILLNESS:
         out += [f"#### {w['close']}", ""]
         for key in closes:
             out.append(L.sentence(key))
-    if topic in ILLNESS_1 + ILLNESS_2:
-        out += [f"*{w['care_end']}:*", ""] + L.care_lines(poison=topic in ("medicine_safety", "medicine")) + [""]
+    if topic in ILLNESS:
+        out += [f"*{w['care_end']}:*", ""] + L.care_lines(poison=topic in ("medicine_safety", "medicine", "medicine_body")) + [""]
     return "\n".join(out)
 
 
@@ -302,7 +308,7 @@ def talks_page(L):
     w = L.w
     out = [f"# {w['talks']}", "", w["talks_intro"], "", f"<small>{w['generated']}</small>", ""]
     n = 0
-    for part, topics in (("hygiene", HYGIENE), ("illness_1", ILLNESS_1), ("illness_2", ILLNESS_2)):
+    for part, topics in (("hygiene", HYGIENE), ("illness_1", ILLNESS_1), ("illness_2", ILLNESS_2), ("illness_3", ILLNESS_3)):
         out += [f"## {w['parts'][part]}", ""]
         for topic in topics:
             n += 1
@@ -322,7 +328,7 @@ def wash_page(L):
     out += L.care_lines() + [""]
     out += [f"## {w['poison']}", "", w["poison_ask"], ""]
     for key in ("poison_heard", "poison_emergency", "poison_line"):
-        out.append(L.sentence(key))
+        out += [f"> {L.text(key)}", ""]
     out += [f"## {w['everyday']}", "", w["everyday_ask"], ""]
     for key, asked in w["qa"].items():
         out += [f"**{asked}**", "", L.sentence(key)]

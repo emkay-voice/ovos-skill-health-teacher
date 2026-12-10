@@ -61,6 +61,35 @@ SOURCES = {
                            "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/saar-og-bloedninger/saarskader/"),
     "sundhed_burns": (SUNDHED, "Forbrændinger, førstehjælp (Patienthåndbogen)",
                       "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/"),
+    # level 3
+    "sundhed_fungus": (SUNDHED, "Svampeinfektioner (Patienthåndbogen)",
+                       "https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/"),
+    "sundhed_athletes_foot": (SUNDHED, "Fodsvamp (Patienthåndbogen)",
+                              "https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/"),
+    "sundhed_medicine_advice": (SUNDHED, "Medicin, generelle råd om brug (Patienthåndbogen)",
+                                "https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/"),
+    "sundhed_about": (SUNDHED, "About Patienthåndbogen",
+                      "https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/"),
+    "sundhed_asthma_kids": (SUNDHED, "Astma hos børn (Patienthåndbogen)",
+                            "https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/"),
+    "sundhed_asthma_treatment": (SUNDHED, "Astmabehandling af børn (Patienthåndbogen)",
+                                 "https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-behandling-af-boern/"),
+    "sst_asthma_nkr": (SST, "National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)",
+                       "https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx"),
+    "sundhed_t1": (SUNDHED, "Type 1-diabetes (Patienthåndbogen)",
+                   "https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/"),
+    "sundhed_t1_kids": (SUNDHED, "Diabetes hos børn (Patienthåndbogen)",
+                        "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/hormonsygdomme/diabetes-hos-boern/"),
+    "sundhed_insulin": (SUNDHED, "Insulinbehandling ved type 1-diabetes (Patienthåndbogen)",
+                        "https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/"),
+    "sundhed_t1_control": (SUNDHED, "Kontrol ved type 1-diabetes (Patienthåndbogen)",
+                           "https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvem-behandler-hvad/kontrol-ved-type-1-diabetes/"),
+    "sundhed_food_allergy_kids": (SUNDHED, "Kost og allergi, børn og gravide (Patienthåndbogen)",
+                                  "https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-kostraad/kost-og-allergi-boern-og-gravide/"),
+    "sundhed_food_allergy_checklist": (SUNDHED, "Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)",
+                                       "https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/"),
+    "sundhed_anaphylaxis": (SUNDHED, "Allergisk shock (anafylaksi) (Patienthåndbogen)",
+                            "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/"),
 }
 
 TEXTS = {
@@ -166,18 +195,61 @@ TEXTS = {
     "qa_wash_long": ["sst_handwash_poster"],
     "qa_cold_spread": ["sundhed_cold"],
     "qa_antibiotics_cold": ["sundhed_cold"],
+    # level 3: bacteria, viruses and fungi
+    "talk_microbes_1": ["sundhed_antibiotics", "sundhed_fungus"],
+    "talk_microbes_2": ["sundhed_fungus"],
+    "talk_microbes_3": ["sundhed_athletes_foot"],
+    "talk_microbes_4": ["sundhed_antibiotics"],
+    "talk_microbes_5": ["sundhed_antibiotics"],
+    "talk_microbes_6": ["sundhed_antibiotics"],
+    "step_why_fungus_spread": ["sundhed_athletes_foot"],
+    "step_why_resistant_who": ["sundhed_antibiotics"],
+    "step_why_antibiotics_more": ["sundhed_antibiotics"],
+    "step_why_finish_course": ["sundhed_antibiotics"],
+    # level 3: how medicine works
+    "talk_medicine_body_1": ["sundhed_medicine_advice"],
+    "talk_medicine_body_2": ["sundhed_medicine_advice"],
+    "talk_medicine_body_3": ["sundhed_medicine_advice"],
+    "talk_medicine_body_4": ["sundhed_medicine_advice"],
+    "talk_medicine_body_5": ["sundhed_medicine_advice"],
+    "talk_medicine_body_6": ["sundhed_medicine_advice"],
+    "step_why_leaflet": ["sundhed_medicine_advice"],
+    "step_why_side_effect": ["sundhed_medicine_advice"],
+    "step_why_triangle": ["sundhed_medicine_advice"],
+    "step_why_old_medicine": ["sundhed_medicine_advice"],
+    "close_medicine_body_1": ["sundhed_kids_medicine", "sundhed_medicine_advice"],
+    # level 3: reliable health information
+    "talk_health_info_3": ["sundhed_about"],
+    "talk_health_info_4": ["sundhed_medicine_advice"],
+    "step_why_ringworm": ["sundhed_fungus"],
+    "step_why_t1_sweets": ["sundhed_t1"],
+    "step_why_who_wrote": ["sundhed_about"],
+    # level 3: chronic illnesses
+    "talk_chronic_1": ["sundhed_asthma_kids"],
+    "talk_chronic_2": ["sundhed_asthma_kids", "sundhed_asthma_treatment"],
+    "talk_chronic_3": ["sst_asthma_nkr"],
+    "talk_chronic_4": ["sundhed_t1_kids", "sundhed_insulin", "sundhed_t1_control"],
+    "talk_chronic_5": ["sundhed_food_allergy_kids"],
+    "talk_chronic_6": ["sundhed_anaphylaxis"],
+    "talk_chronic_7": ["sundhed_anaphylaxis", "sundhed_food_allergy_checklist"],
+    "step_why_asthma_sport": ["sst_asthma_nkr"],
+    "step_why_allergy_shock": ["sundhed_anaphylaxis"],
+    "step_why_insulin_from": ["sundhed_t1", "sundhed_insulin"],
+    "step_why_party_food": ["sundhed_food_allergy_checklist"],
     # the hand washing buddy
     "wash_start": ["sst_handwash_poster", "sst_ren_rutine"],
 }
 
 #: texts that say nothing about health, so they have no source
 FRAMES = ["close_hands_1", "talk_being_sick_4", "step_why_tell_grownup", "talk_doctor_vaccine_1",
-          "talk_doctor_vaccine_4", "step_why_ask_doctor"]
+          "talk_doctor_vaccine_4", "step_why_ask_doctor",
+          # level 3: how to judge what you read – no health claim of its own
+          "talk_health_info_1", "talk_health_info_2", "talk_health_info_5", "step_why_share_claim"]
 
 
 def main():
     data = {
-        "_about": "Where every text the health teacher says about health comes from. 'texts' maps a dialog key (the same in every language) to its sources; 'checked' is the day the source was last read through. 'frames' are texts that say nothing about health (\"would you like to practise?\") and so have no source. Only sundhed.dk, Sundhedsstyrelsen and Statens Serum Institut. The numbers to call are in care.json, each with its own source.",
+        "_about": "Where every text the health teacher says about health comes from. 'texts' maps a dialog key (the same in every language) to its sources; 'checked' is the day the source was last read through. 'frames' are texts that say nothing about health (\"would you like to practise?\") and so have no source. Only sundhed.dk, Sundhedsstyrelsen and Statens Serum Institut. The numbers to call are in teacher-core's care.json, each with its own source.",
         "sources": {sid: {"name": name, "title": title, "url": url, "checked": CHECKED}
                     for sid, (name, title, url) in SOURCES.items()},
         "texts": TEXTS,

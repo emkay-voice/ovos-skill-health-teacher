@@ -1,0 +1,4 @@
+# chronic, level 3 (about 13 and up, grown-ups too): every question of the topic
+- id: level_3
+  grade: g7
+  params: {questions: [asthma_sport, allergy_shock, insulin_from, party_food]}

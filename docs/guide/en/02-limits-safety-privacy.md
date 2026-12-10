@@ -26,7 +26,7 @@ The teacher always says where to call: your own doctor, the out-of-hours service
 
 ## Poisoning
 
-"My little brother has eaten pills" or "she drank washing-up liquid" is caught before anything else, even in the middle of a talk: the child is told to get a grown-up right away, the emergency number if someone is unwell or won't wake up, and the poison line where the country has one.
+"My little brother has eaten pills" or "she drank washing-up liquid" is caught by teacher-core's safety layer before anything else, even in the middle of a talk: the child is told to get a grown-up right away, the emergency number if someone is unwell or won't wake up, and the poison line where the country has one.
 
 ## When a child tells something serious
 

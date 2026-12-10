@@ -2,7 +2,7 @@
 
 Every text about health rests on these official Danish sources. "Checked" is the day the source was last read through.
 
-<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.</small>
+<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.</small>
 
 ## Sådan vasker du hænder (Ren Rutine, plakat)
 
@@ -56,7 +56,7 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/om-i
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/> – checked 2026-12-10
 
-<small>Used in: `talk_germs_2`, `step_why_good_bacteria`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_bacteria_virus`</small>
+<small>Used in: `talk_germs_2`, `step_why_good_bacteria`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_bacteria_virus`, `talk_microbes_1`, `talk_microbes_4`, `talk_microbes_5`, `talk_microbes_6`, `step_why_resistant_who`, `step_why_antibiotics_more`, `step_why_finish_course`</small>
 
 ## Antibiotika til børn, hvornår er det nødvendigt? (Patienthåndbogen)
 
@@ -92,7 +92,7 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygd
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/boern-og-medicin/> – checked 2026-12-10
 
-<small>Used in: `talk_medicine_safety_1`, `talk_medicine_safety_2`, `talk_medicine_safety_3`, `talk_medicine_safety_4`, `close_medicine_safety_1`, `step_why_found_pills`, `step_why_friends_medicine`, `step_why_who_gives`, `talk_medicine_1`, `talk_medicine_2`, `talk_medicine_3`, `talk_medicine_6`, `close_medicine_1`, `step_why_read_package`, `step_why_ask_who`</small>
+<small>Used in: `talk_medicine_safety_1`, `talk_medicine_safety_2`, `talk_medicine_safety_3`, `talk_medicine_safety_4`, `close_medicine_safety_1`, `step_why_found_pills`, `step_why_friends_medicine`, `step_why_who_gives`, `talk_medicine_1`, `talk_medicine_2`, `talk_medicine_3`, `talk_medicine_6`, `close_medicine_1`, `step_why_read_package`, `step_why_ask_who`, `close_medicine_body_1`</small>
 
 ## Hvis dit barn har spist giftige planter (Patienthåndbogen)
 
@@ -130,6 +130,90 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/
 
 <small>Used in: `talk_first_aid_3`, `talk_first_aid_4`, `step_why_burn_water`, `step_why_big_burn`</small>
 
+## Svampeinfektioner (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/> – checked 2026-12-10
+
+<small>Used in: `talk_microbes_1`, `talk_microbes_2`, `step_why_ringworm`</small>
+
+## Fodsvamp (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/> – checked 2026-12-10
+
+<small>Used in: `talk_microbes_3`, `step_why_fungus_spread`</small>
+
+## Medicin, generelle råd om brug (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/> – checked 2026-12-10
+
+<small>Used in: `talk_medicine_body_1`, `talk_medicine_body_2`, `talk_medicine_body_3`, `talk_medicine_body_4`, `talk_medicine_body_5`, `talk_medicine_body_6`, `step_why_leaflet`, `step_why_side_effect`, `step_why_triangle`, `step_why_old_medicine`, `close_medicine_body_1`, `talk_health_info_4`</small>
+
+## About Patienthåndbogen
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/> – checked 2026-12-10
+
+<small>Used in: `talk_health_info_3`, `step_why_who_wrote`</small>
+
+## Astma hos børn (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_1`, `talk_chronic_2`</small>
+
+## Astmabehandling af børn (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-behandling-af-boern/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_2`</small>
+
+## National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)
+
+the Danish Health Authority – <https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_3`, `step_why_asthma_sport`</small>
+
+## Type 1-diabetes (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/> – checked 2026-12-10
+
+<small>Used in: `step_why_t1_sweets`, `step_why_insulin_from`</small>
+
+## Diabetes hos børn (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/hormonsygdomme/diabetes-hos-boern/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_4`</small>
+
+## Insulinbehandling ved type 1-diabetes (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_4`, `step_why_insulin_from`</small>
+
+## Kontrol ved type 1-diabetes (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvem-behandler-hvad/kontrol-ved-type-1-diabetes/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_4`</small>
+
+## Kost og allergi, børn og gravide (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-kostraad/kost-og-allergi-boern-og-gravide/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_5`</small>
+
+## Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_7`, `step_why_party_food`</small>
+
+## Allergisk shock (anafylaksi) (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/> – checked 2026-12-10
+
+<small>Used in: `talk_chronic_6`, `talk_chronic_7`, `step_why_allergy_shock`</small>
+
 ## Texts with no health content (the talk's own words), which therefore have no source
 
-`close_hands_1`, `talk_being_sick_4`, `step_why_tell_grownup`, `talk_doctor_vaccine_1`, `talk_doctor_vaccine_4`, `step_why_ask_doctor`
+`close_hands_1`, `talk_being_sick_4`, `step_why_tell_grownup`, `talk_doctor_vaccine_1`, `talk_doctor_vaccine_4`, `step_why_ask_doctor`, `talk_health_info_1`, `talk_health_info_2`, `talk_health_info_5`, `step_why_share_claim`

@@ -52,7 +52,7 @@ def test_every_question_is_in_a_level(engines):
 
 
 def test_texts(engines):
-    assert check_dialogs(engines, LOCALE, LANGS) == []
+    assert check_dialogs(engines, LOCALE, LANGS, fields=["emergency"]) == []
     assert check_locale(LOCALE, LANGS) == []
     assert check_curriculum(CURRICULUM, engines) == []
 
@@ -402,4 +402,19 @@ def test_only_topics_are_ever_kept(skill, monkeypatch, tmp_path):
 
 def test_all_part_b_topics_are_illness():
     assert set(ILLNESS) == {"germs", "being_sick", "medicine_safety", "doctor_vaccine", "immune", "infections",
-                            "vaccines", "medicine", "first_aid"}
+                            "vaccines", "medicine", "first_aid", "microbes", "medicine_body", "health_info",
+                            "chronic"}
+
+
+@pytest.mark.parametrize("grade,level", [("p4", 1), ("g2", 1), ("g3", 2), ("g6", 2), ("g7", 3), ("g10", 3), ("a", 3)])
+def test_the_grade_gives_the_level(grade, level):
+    from ovos_skill_health_teacher.engines import level_for
+    assert level_for(grade) == level
+
+
+def test_level_3_ends_with_where_to_call(skill, monkeypatch):
+    lang(monkeypatch, "en-US", "GB", "ENG")
+    skill.answers = ["my name is Ruby", "I'm in year eight"] + ["the first one"] * 4
+    skill.handle_lesson(Message("x", {"utterance": "tell me about asthma", "topic": "asthma"}))
+    text = " ".join(t for t in skill.said if t)
+    assert "asthma" in text.lower() and "call 9 9 9" in text

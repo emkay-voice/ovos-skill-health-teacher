@@ -14,7 +14,10 @@ coughing and sneezing into your sleeve, nails, hair and towels – with a
 seconds, with a little song and a drawing of the hands on the screen. **Part
 B, illness and medicine**: germs, being ill, medicine and safety, the doctor
 and vaccines – and for the older children the immune system, how illnesses
-spread, how vaccines work, antibiotics and a little first aid. Every talk in
+spread, how vaccines work, antibiotics and a little first aid – and for
+teenagers and grown-ups bacteria, viruses and fungi and resistance, how
+medicine works and side effects, reliable health information, and chronic
+illnesses and being a good friend. Every talk in
 part B ends with where to call. Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
@@ -52,8 +55,12 @@ the shared library behind Emkay's teachers, with its safety layer.
 | | 2 | How vaccines work | Training the immune system; the programme's diseases; protecting others |
 | | 2 | Medicine and antibiotics | How much is on the package or prescription; antibiotics don't work on viruses; resistance |
 | | 2 | A little first aid | Small cuts and plasters; burns under lukewarm running water; big wounds and burns: call for help |
+| | 3 | Bacteria, viruses and fungi | Antibiotics only work on bacteria; athlete's foot and how to avoid it; resistance – the bacteria, not the person; finish a course as the doctor said |
+| | 3 | How medicine works | It takes time to work; side effects and the package leaflet; talk to the doctor; don't mix without asking; the red warning triangle; old medicine back to the pharmacy |
+| | 3 | Reliable health information | Who wrote it and do they sell something; Patienthåndbogen on sundhed.dk; myths (ringworm isn't worms, type 1 diabetes isn't from sweets); check before sharing |
+| | 3 | Chronic illnesses | Asthma, and being active like everyone; type 1 diabetes and insulin; food allergy; allergic shock: call for help and use the adrenaline pen; being a good friend |
 
-Level 1 is for about 4–8 years, level 2 for about 8–12 (from 3rd grade).
+Level 1 is for about 4–8 years, level 2 for about 8–12 (from 3rd grade), level 3 for about 13 and up (from 7th grade, grown-ups too).
 
 ## The ground rules
 
@@ -74,7 +81,8 @@ These don't bend, and each has a test:
 - **It never asks about the child's own illnesses and keeps nothing about
   health.** Progress is only *topic gone through*.
 - **Poisoning** ("my brother ate pills") is caught first: a grown-up now, the
-  emergency number, and the poison line where there is one.
+  emergency number, and the poison line where there is one – teacher-core's
+  safety layer, with a number card and its source on the screen.
 - **When a child tells something serious**, teacher-core's shared safety layer
   comes first ([docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md)).
 
@@ -90,7 +98,7 @@ I found no official Danish source for how often children should bathe.
 
 ## Where to call
 
-[care.json](https://github.com/emkay-voice/ovos-skill-health-teacher/blob/main/care.json)
+Teacher-core's [care.json](https://github.com/emkay-voice/ovos-teacher-core/blob/main/ovos_teacher_core/care.json)
 has the emergency number, the out-of-hours service and the poison line for
 Denmark (by region), Sweden, Norway, Germany, the Netherlands, France, Spain,
 Italy, Portugal, Brazil, the United Kingdom and the United States, each with
@@ -127,7 +135,7 @@ of it is made from the teacher itself by `tools/make_guide.py` (`--pdf` needs
 
 ## Settings
 
-In the control panel: the child's grade (level 1 or 2), and whether Emkay's
+In the control panel: the child's grade (level 1, 2 or 3), and whether Emkay's
 jamband plays along while you wash your hands, if it is installed.
 
 ## Languages

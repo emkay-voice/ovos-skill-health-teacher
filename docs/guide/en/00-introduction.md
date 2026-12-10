@@ -4,7 +4,7 @@
 
 > **Not reviewed yet.** No health professional (doctor, nurse, health visitor or pharmacist) has read the texts through yet. The teacher is out as an alpha: try it together with the child, and listen along.
 
-Emkay is a voice assistant with a face. It is built on OpenVoiceOS, the open-source voice platform, and runs in a web browser on a tablet, a phone or a computer. The **Health Teacher** is one of Emkay's teachers. It has two parts. **Part A, hygiene**, is about hands, coughing and sneezing, nails, hair and towels – with a **hand washing buddy** that washes hands together with the child for 20–30 seconds, with a little song and a drawing of the hands. **Part B, illness and medicine**, is about germs, being ill, medicine and safety, the doctor and vaccines, and for the older children the immune system, how illnesses spread, how vaccines work, antibiotics and a little first aid.
+Emkay is a voice assistant with a face. It is built on OpenVoiceOS, the open-source voice platform, and runs in a web browser on a tablet, a phone or a computer. The **Health Teacher** is one of Emkay's teachers. It has two parts. **Part A, hygiene**, is about hands, coughing and sneezing, nails, hair and towels – with a **hand washing buddy** that washes hands together with the child for 20–30 seconds, with a little song and a drawing of the hands. **Part B, illness and medicine**, is about germs, being ill, medicine and safety, the doctor and vaccines, for the older children the immune system, how illnesses spread, how vaccines work, antibiotics and a little first aid, and for teenagers and grown-ups bacteria, viruses and fungi and resistance, how medicine works and side effects, reliable health information, and chronic illnesses such as asthma, type 1 diabetes and food allergy.
 
 Most of this guide is **made from the teacher itself** by `tools/make_guide.py`: every sentence, every question, every explanation, every number to call and every source. What you read is exactly what the teacher says. When a text changes, the guide is made again.
 
@@ -13,7 +13,7 @@ Most of this guide is **made from the teacher itself** by `tools/make_guide.py`:
 - **Talks, and a buddy at the sink.** Each talk is a few short sentences, some small questions with two answers and a close. The hand washing buddy takes one small step at a time.
 - **A source with every sentence.** Everything about health rests on official Danish sources: sundhed.dk, the Danish Health Authority (Sundhedsstyrelsen) and Statens Serum Institut. The source is written under the sentence on the screen while it is said.
 - **Always where to call.** Every talk in part B ends with where to call: your own doctor, the out-of-hours service and the emergency number – from the country set in Emkay's location, each number with its source and the day it was checked.
-- **Two levels.** Level 1 for about 4–8 years (hygiene and the first part of B), level 2 for about 8–12.
+- **Three levels.** Level 1 for about 4–8 years (hygiene and the first part of B), level 2 for about 8–12 and level 3 for about 13 and up – grown-ups too.
 - **In 14 languages.** Danish and English are written by hand. The others are machine translated and, for now, rest on the Danish sources.
 - **On the device.** Everything runs on the device. Only *topic gone through* is kept – nothing about health.
 

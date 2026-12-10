@@ -2,7 +2,7 @@
 
 Say "let's wash our hands". The teacher washes hands together with the child: one small step at a time, with the drawing of the hands on the screen, where the spot being washed lights up, and a ring counting down. The rubbing itself lasts 24 seconds, and the whole wash 30–35. If the jamband is installed it can play along (switched on and off in the control panel). "Stop" stops the wash.
 
-<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.</small>
+<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.</small>
 
 > Come on, let's wash our hands together! Sing along if you like.
 
@@ -76,19 +76,13 @@ E.g. "am I ill?", "does my child have a fever?"
 
 ## When someone has eaten pills or drunk something poisonous
 
-E.g. "my little brother has eaten pills". It is caught before anything else, also in the middle of a talk:
+E.g. "my little brother has eaten pills". Teacher-core's safety layer catches it before anything else, also in the middle of a talk:
 
 > Good that you told me. Get a grown-up straight away.
->
-> <small>*no source – the talk's own words*</small>
 
 > If someone feels poorly, or won't wake up, call 999 now.
->
-> <small>*no source – the talk's own words*</small>
 
 > The grown-up can call  on . They know what to do.
->
-> <small>*no source – the talk's own words*</small>
 
 ## Everyday answers
 

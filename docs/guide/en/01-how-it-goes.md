@@ -33,5 +33,6 @@ During a talk the child can say "hint", "say it again", "I don't know", "I need 
 |---|---|---|
 | 1 | about 4–8 | Hands and hand washing · coughing and sneezing · nails, hair and towels · germs · being ill · medicine and safety · the doctor and vaccines |
 | 2 | about 8–12 | The immune system · how illnesses spread · how vaccines work · medicine and antibiotics · a little first aid |
+| 3 | about 13 and up, grown-ups too | Bacteria, viruses and fungi · how medicine works · reliable health information · chronic illnesses |
 
-A parent sets the child's grade in the control panel, as for Emkay's other teachers; from 3rd grade the child gets level 2.
+A parent sets the child's grade in the control panel, as for Emkay's other teachers; from 3rd grade the child gets level 2, and from 7th grade level 3, like grown-ups.

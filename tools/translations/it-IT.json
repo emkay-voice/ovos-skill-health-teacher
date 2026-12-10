@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Le medicine si prendono solo da un adulto.",
 "hint_sneeze": "Pensa a cosa tocca la mano dopo.",
 "hint_vaccines": "Un vaccino insegna qualcosa al corpo.",
-"poison_emergency": "Se qualcuno sta male o non si sveglia, chiama il {emergency} adesso.",
-"poison_heard": "Hai fatto bene a dirlo. Chiama subito un adulto.",
-"poison_line": "L'adulto può chiamare {poison} al {poison_number}. Sanno cosa fare.",
-"poison_no_line": "L'adulto può chiamare il medico e raccontare cosa è successo.",
 "progress_none": "Non abbiamo ancora visto niente sulla salute, {name}.",
 "progress_talked": "{name} e io abbiamo visto {topics}.",
 "q_after_nose": "Sofie si è soffiata il naso. E adesso – lavarsi le mani, o continuare a giocare?",
@@ -195,100 +191,721 @@
 "wash_thumbs": "Prendi il pollice e giralo.",
 "wash_title": "Lavaggio delle mani",
 "wash_wet": "Le mani nell'acqua – splash, splash, splash!",
-"wash_wrists": "Intorno al polso – in tanti lo dimenticano."
+"wash_wrists": "Intorno al polso – in tanti lo dimenticano.",
+"topic_microbes": "batteri, virus e funghi",
+"topic_medicine_body": "come funzionano le medicine",
+"topic_health_info": "informazioni affidabili sulla salute",
+"topic_chronic": "malattie croniche",
+"talk_microbes_1": "I microrganismi sono di vari tipi: batteri, virus e funghi. Gli antibiotici funzionano solo contro i batteri, non contro i virus.",
+"talk_microbes_2": "I funghi possono dare infezioni della pelle e delle unghie. Il piede d'atleta è la più comune: circa una persona su dieci ce l'ha.",
+"talk_microbes_3": "Il piede d'atleta si prende da piccole squame di pelle, dove si cammina scalzi. Si previene asciugando bene tra le dita dei piedi dopo la doccia e usando scarpe che lasciano respirare il piede.",
+"talk_microbes_4": "I batteri possono cambiare i loro geni, così un antibiotico non funziona più su di loro. Si chiama resistenza: a diventare resistenti sono i batteri, non la persona.",
+"talk_microbes_5": "Più antibiotici usa una società, più batteri resistenti ci sono. Per questo il medico dà gli antibiotici solo quando servono.",
+"talk_microbes_6": "Se si è iniziata una cura antibiotica, va finita del tutto come ha detto il medico, anche se ci si sente bene.",
+"q_fungus_spread": "Dove si prende più spesso il piede d'atleta: dove si cammina scalzi, come nello spogliatoio, o attraverso l'aria?",
+"step_why_fungus_spread": "Dove si cammina scalzi. Il piede d'atleta si prende dalle squame di pelle, non attraverso l'aria.",
+"q_resistant_who": "Chi diventa resistente agli antibiotici: i batteri o la persona?",
+"step_why_resistant_who": "I batteri. Un batterio resistente non viene ucciso da quell'antibiotico, quindi non si può più usare contro di lui.",
+"q_antibiotics_more": "Vero o falso: più antibiotici usa una società, più batteri resistenti ci sono.",
+"step_why_antibiotics_more": "Vero. Per questo gli antibiotici si usano solo quando servono.",
+"q_finish_course": "Mads prende antibiotici da qualche giorno e sta di nuovo bene. Deve finire la cura come ha detto il medico, o smettere adesso?",
+"step_why_finish_course": "Finire la cura come ha detto il medico, anche se ci si sente bene.",
+"hint_microbes": "Gli antibiotici funzionano solo sui batteri.",
+"talk_medicine_body_1": "Una medicina ha bisogno di un po' di tempo nel corpo prima di funzionare, e quanto tempo cambia da medicina a medicina.",
+"talk_medicine_body_2": "Le medicine possono avere effetti collaterali: effetti che non si vogliono, oltre a quello per cui si prende la medicina. Si possono leggere nel foglietto illustrativo che c'è nella confezione.",
+"talk_medicine_body_3": "Se pensi di avere un effetto collaterale, parlane con il tuo medico e non cambiare da solo il modo in cui prendi la medicina.",
+"talk_medicine_body_4": "Alcune medicine non si possono prendere insieme ad altre, neanche con quelle che si comprano senza ricetta. Chiedi prima al medico o in farmacia.",
+"talk_medicine_body_5": "Un triangolo rosso sulla confezione vuol dire che la medicina può dare sonnolenza e rallentare i riflessi. Bisogna pensarci prima di guidare.",
+"talk_medicine_body_6": "Non si prendono mai le medicine di un altro né medicine scadute, e le medicine vecchie si riportano in farmacia.",
+"q_leaflet": "Dove si possono leggere gli effetti collaterali di una medicina: nel foglietto illustrativo o sui social?",
+"step_why_leaflet": "Nel foglietto illustrativo che c'è nella confezione. Si può anche chiedere in farmacia.",
+"q_side_effect": "Ida pensa che la sua nuova medicina le dia un effetto collaterale. Qual è il passo giusto: parlarne con il medico, o cambiare da sola come la prende?",
+"step_why_side_effect": "Parlarne con il medico. Non si cambia da soli il modo di prendere una medicina.",
+"q_triangle": "Cosa vuol dire un triangolo rosso sulla confezione di una medicina: che può dare sonnolenza, o che è extra forte?",
+"step_why_triangle": "Che può dare sonnolenza e rallentare i riflessi. Bisogna pensarci prima di guidare.",
+"q_old_medicine": "Cosa si fa con le medicine vecchie: si riportano in farmacia o si buttano nella spazzatura?",
+"step_why_old_medicine": "Si riportano in farmacia.",
+"hint_medicine_body": "Se hai dubbi su una medicina, chiedi al medico o in farmacia.",
+"close_medicine_body_1": "Quanta medicina prendere è scritto sulla confezione o sulla ricetta. La farmacia o il medico rispondono alle domande sulle medicine.",
+"talk_health_info_1": "Su internet e sui social c'è molto sulla salute: alcune cose sono giuste, altre sbagliate.",
+"talk_health_info_2": "Chiediti: chi l'ha scritto, cosa ne sa, e vuole vendermi qualcosa?",
+"talk_health_info_3": "Il Patienthåndbogen, il manuale dei pazienti sul sito danese sundhed.dk, è fatto da medici, è gratis per tutti e pagato con soldi pubblici: non vende niente.",
+"talk_health_info_4": "Per le medicine, il foglietto illustrativo e la farmacia sono buoni posti per avere risposte.",
+"talk_health_info_5": "Se qualcosa sembra troppo bello per essere vero, controllalo in un posto affidabile, o chiedi a un medico.",
+"q_ringworm": "Mito o realtà: la tigna è causata da vermi.",
+"step_why_ringworm": "Mito. La tigna è un'infezione della pelle da funghi: non c'entra niente con i vermi.",
+"q_t1_sweets": "Mito o realtà: il diabete di tipo 1 viene dal mangiare troppi dolci.",
+"step_why_t1_sweets": "Mito. Nel diabete di tipo 1 vengono distrutte le cellule del pancreas che producono l'insulina.",
+"q_who_wrote": "Dov'è meglio controllare un'affermazione sulla salute: su una pagina scritta da medici che non vendono niente, o su una pagina che vende una cura miracolosa?",
+"step_why_who_wrote": "Su una pagina scritta da medici che non vendono niente, per esempio il manuale dei pazienti su sundhed.dk.",
+"q_share_claim": "Emma vede un video con un consiglio di salute sorprendente. Deve prima controllarlo in un posto affidabile, o condividerlo subito?",
+"step_why_share_claim": "Controllarlo prima. Così non diffonde qualcosa di sbagliato.",
+"hint_health_info": "Pensa a chi l'ha scritto.",
+"talk_chronic_1": "Una malattia cronica è una malattia che si ha a lungo, spesso per tutta la vita. L'asma è la malattia cronica più frequente nei bambini.",
+"talk_chronic_2": "Nell'asma le vie respiratorie sono irritate e si restringono. Questo dà tosse, soprattutto di notte e durante lo sforzo, e a volte fatica a respirare. La medicina di solito si inala.",
+"talk_chronic_3": "I bambini e i ragazzi con l'asma devono fare attività fisica proprio come tutti gli altri.",
+"talk_chronic_4": "Nel diabete di tipo 1 il corpo non riesce a produrre insulina da solo. L'insulina si dà dall'esterno, con iniezioni o una pompa, e si misura la glicemia più volte al giorno.",
+"talk_chronic_5": "Allergia alimentare vuol dire che il corpo reagisce a un certo cibo, per esempio latte, uova, arachidi o frutta a guscio. Molti bambini la superano crescendo.",
+"talk_chronic_6": "Lo shock allergico è pericoloso per la vita e arriva in pochi minuti. Chiama subito il {emergency} e, se la persona ha una penna di adrenalina, va usata.",
+"talk_chronic_7": "Familiari e amici devono conoscere i segnali. Un buon amico chiede come può aiutare, si ricorda cosa l'altro non tollera, e chiama subito un adulto se qualcosa non va.",
+"q_asthma_sport": "Mito o realtà: i bambini con l'asma devono stare lontani dallo sport.",
+"step_why_asthma_sport": "Mito. I bambini e i ragazzi con l'asma devono fare attività fisica proprio come tutti gli altri.",
+"q_allergy_shock": "La tua amica ha un'allergia alla frutta a guscio e, dopo una fetta di torta, si gonfia e non riesce a respirare bene. Cosa si fa: chiamare il {emergency} e usare la sua penna di adrenalina, o aspettare e vedere?",
+"step_why_allergy_shock": "Chiamare il {emergency} e usare la penna di adrenalina. Lo shock allergico è pericoloso per la vita e va trattato subito.",
+"q_insulin_from": "Nel diabete di tipo 1, da dove viene l'insulina: dall'esterno con iniezioni o una pompa, o la produce il corpo da solo?",
+"step_why_insulin_from": "Dall'esterno. Nel diabete di tipo 1 il corpo non riesce a produrre insulina da solo.",
+"q_party_food": "Jonas è allergico al latte. Alla festa, bisogna controllare il cibo insieme a lui, o dargli qualsiasi cosa?",
+"step_why_party_food": "Controllare il cibo insieme a lui. Così non riceve niente che non tollera.",
+"hint_chronic": "Pensa a cosa aiuta il tuo amico."
 },
 "O": {
-"wash_first": ["lavarsi prima le mani", "lavarsi le mani", "lavarsi", "prima lavarsi"],
-"eat_now": ["mangiare subito", "mangiare", "mangiare adesso"],
-"song_long": ["quanto una canzoncina", "una canzone", "una canzoncina", "a lungo"],
-"quick_splash": ["uno spruzzo veloce", "uno spruzzo", "veloce", "poco"],
-"missing_spots": ["ha dimenticato i pollici e tra le dita", "ha dimenticato", "dimenticato", "i pollici"],
-"all_done": ["ha finito", "finito", "basta così"],
-"in_sleeve": ["nella manica", "manica", "il gomito"],
-"in_hand": ["nella mano", "mano"],
-"wash_after": ["lavarsi le mani", "lavarsi"],
-"play_on": ["continuare a giocare", "giocare", "continuare"],
-"stay_home": ["restare a casa", "a casa", "resta a casa"],
-"go_anyway": ["andare a scuola lo stesso", "scuola", "andare a scuola"],
-"clean_towel": ["un asciugamano pulito per ciascuno", "un asciugamano per ciascuno", "il proprio asciugamano", "asciugamano pulito"],
-"shared_towel": ["va bene quello grande", "quello grande", "l'asciugamano grande"],
-"true": ["vero", "è vero", "giusto", "sì"],
-"false": ["falso", "è falso", "sbagliato", "no"],
-"wash_tips": ["anche i polpastrelli", "i polpastrelli", "le unghie"],
-"palms_enough": ["bastano i palmi", "i palmi", "basta così"],
-"too_small": ["no, è troppo piccolo", "no", "troppo piccolo", "è troppo piccolo"],
-"can_see": ["sì", "sì si può"],
-"cough_hands": ["con la tosse, gli starnuti e le mani", "tosse", "starnuti", "mani"],
-"by_itself": ["arriva da solo", "da solo"],
-"rest_drink": ["riposo e qualcosa da bere", "riposo", "bere"],
-"run_around": ["correre in giro tutto il giorno", "correre in giro", "correre"],
-"tell_grownup": ["dirlo a un adulto", "un adulto", "dirlo"],
-"keep_quiet": ["tenerlo per sé", "non dire niente"],
-"get_grownup": ["chiamare un adulto", "un adulto", "chiamare"],
-"try_one": ["assaggiarne una", "assaggiare", "mangiarne una"],
-"never_others": ["dire no grazie e dirlo a un adulto", "no grazie", "dire di no", "no"],
-"share_ok": ["prendere la pastiglia", "prenderla", "sì"],
-"a_grownup": ["un adulto", "adulto"],
-"myself": ["da solo", "io", "io stesso"],
-"protects": ["per essere protetti", "protetti", "proteggere"],
-"makes_sick": ["per ammalarsi", "ammalarsi", "fa ammalare"],
-"may_ask": ["si possono fare domande", "chiedere", "sì"],
-"be_quiet": ["bisogna stare zitti", "zitti", "no"],
-"defend": ["difendono il corpo", "difendono", "combattono"],
-"colour": ["danno colore al sangue", "colore"],
-"many_viruses": ["ci sono tanti virus del raffreddore diversi", "tanti diversi", "tanti virus"],
-"broken": ["le difese sono rotte", "rotte"],
-"virus": ["virus", "un virus"],
-"bacteria": ["batterio", "un batterio", "batteri"],
-"soap_water": ["acqua e sapone", "sapone", "lavarsi"],
-"spirit_only": ["gel igienizzante", "gel", "alcol"],
-"trains": ["allena le difese", "allena", "allenare"],
-"free": ["sono gratis", "gratis", "gratuiti"],
-"expensive": ["sono cari", "cari", "caro"],
-"myth": ["mito", "è un mito", "sbagliato"],
-"fact": ["realtà", "è la realtà", "giusto"],
-"how_to_use": ["dice come si usa", "come si usa", "perché c'è scritto"],
-"looks_nice": ["è bella", "bella"],
-"pharmacy_doctor": ["la farmacia o il medico", "farmacia", "medico"],
-"a_friend": ["un amico", "amico", "un'amica"],
-"clean_plaster": ["lavarlo bene e mettere un cerotto", "lavarlo", "cerotto", "pulirlo"],
-"leave_dirt": ["lasciarci la terra", "lasciarlo", "la terra"],
-"water_grownup": ["acqua tiepida e chiamare un adulto", "acqua", "sotto l'acqua", "chiamare un adulto"],
-"wait_see": ["aspettare e vedere", "aspettare"],
-"call_emergency": ["chiamare aiuto", "chiamare", "ambulanza"],
-"just_plaster": ["mettere solo un cerotto", "solo un cerotto", "cerotto"]
+"wash_first": [
+"lavarsi prima le mani",
+"lavarsi le mani",
+"lavarsi",
+"prima lavarsi"
+],
+"eat_now": [
+"mangiare subito",
+"mangiare",
+"mangiare adesso"
+],
+"song_long": [
+"quanto una canzoncina",
+"una canzone",
+"una canzoncina",
+"a lungo"
+],
+"quick_splash": [
+"uno spruzzo veloce",
+"uno spruzzo",
+"veloce",
+"poco"
+],
+"missing_spots": [
+"ha dimenticato i pollici e tra le dita",
+"ha dimenticato",
+"dimenticato",
+"i pollici"
+],
+"all_done": [
+"ha finito",
+"finito",
+"basta così"
+],
+"in_sleeve": [
+"nella manica",
+"manica",
+"il gomito"
+],
+"in_hand": [
+"nella mano",
+"mano"
+],
+"wash_after": [
+"lavarsi le mani",
+"lavarsi"
+],
+"play_on": [
+"continuare a giocare",
+"giocare",
+"continuare"
+],
+"stay_home": [
+"restare a casa",
+"a casa",
+"resta a casa"
+],
+"go_anyway": [
+"andare a scuola lo stesso",
+"scuola",
+"andare a scuola"
+],
+"clean_towel": [
+"un asciugamano pulito per ciascuno",
+"un asciugamano per ciascuno",
+"il proprio asciugamano",
+"asciugamano pulito"
+],
+"shared_towel": [
+"va bene quello grande",
+"quello grande",
+"l'asciugamano grande"
+],
+"true": [
+"vero",
+"è vero",
+"giusto",
+"sì"
+],
+"false": [
+"falso",
+"è falso",
+"sbagliato",
+"no"
+],
+"wash_tips": [
+"anche i polpastrelli",
+"i polpastrelli",
+"le unghie"
+],
+"palms_enough": [
+"bastano i palmi",
+"i palmi",
+"basta così"
+],
+"too_small": [
+"no, è troppo piccolo",
+"no",
+"troppo piccolo",
+"è troppo piccolo"
+],
+"can_see": [
+"sì",
+"sì si può"
+],
+"cough_hands": [
+"con la tosse, gli starnuti e le mani",
+"tosse",
+"starnuti",
+"mani"
+],
+"by_itself": [
+"arriva da solo",
+"da solo"
+],
+"rest_drink": [
+"riposo e qualcosa da bere",
+"riposo",
+"bere"
+],
+"run_around": [
+"correre in giro tutto il giorno",
+"correre in giro",
+"correre"
+],
+"tell_grownup": [
+"dirlo a un adulto",
+"un adulto",
+"dirlo"
+],
+"keep_quiet": [
+"tenerlo per sé",
+"non dire niente"
+],
+"get_grownup": [
+"chiamare un adulto",
+"un adulto",
+"chiamare"
+],
+"try_one": [
+"assaggiarne una",
+"assaggiare",
+"mangiarne una"
+],
+"never_others": [
+"dire no grazie e dirlo a un adulto",
+"no grazie",
+"dire di no",
+"no"
+],
+"share_ok": [
+"prendere la pastiglia",
+"prenderla",
+"sì"
+],
+"a_grownup": [
+"un adulto",
+"adulto"
+],
+"myself": [
+"da solo",
+"io",
+"io stesso"
+],
+"protects": [
+"per essere protetti",
+"protetti",
+"proteggere"
+],
+"makes_sick": [
+"per ammalarsi",
+"ammalarsi",
+"fa ammalare"
+],
+"may_ask": [
+"si possono fare domande",
+"chiedere",
+"sì"
+],
+"be_quiet": [
+"bisogna stare zitti",
+"zitti",
+"no"
+],
+"defend": [
+"difendono il corpo",
+"difendono",
+"combattono"
+],
+"colour": [
+"danno colore al sangue",
+"colore"
+],
+"many_viruses": [
+"ci sono tanti virus del raffreddore diversi",
+"tanti diversi",
+"tanti virus"
+],
+"broken": [
+"le difese sono rotte",
+"rotte"
+],
+"virus": [
+"virus",
+"un virus"
+],
+"bacteria": [
+"batterio",
+"un batterio",
+"batteri"
+],
+"soap_water": [
+"acqua e sapone",
+"sapone",
+"lavarsi"
+],
+"spirit_only": [
+"gel igienizzante",
+"gel",
+"alcol"
+],
+"trains": [
+"allena le difese",
+"allena",
+"allenare"
+],
+"free": [
+"sono gratis",
+"gratis",
+"gratuiti"
+],
+"expensive": [
+"sono cari",
+"cari",
+"caro"
+],
+"myth": [
+"mito",
+"è un mito",
+"sbagliato"
+],
+"fact": [
+"realtà",
+"è la realtà",
+"giusto"
+],
+"how_to_use": [
+"dice come si usa",
+"come si usa",
+"perché c'è scritto"
+],
+"looks_nice": [
+"è bella",
+"bella"
+],
+"pharmacy_doctor": [
+"la farmacia o il medico",
+"farmacia",
+"medico"
+],
+"a_friend": [
+"un amico",
+"amico",
+"un'amica"
+],
+"clean_plaster": [
+"lavarlo bene e mettere un cerotto",
+"lavarlo",
+"cerotto",
+"pulirlo"
+],
+"leave_dirt": [
+"lasciarci la terra",
+"lasciarlo",
+"la terra"
+],
+"water_grownup": [
+"acqua tiepida e chiamare un adulto",
+"acqua",
+"sotto l'acqua",
+"chiamare un adulto"
+],
+"wait_see": [
+"aspettare e vedere",
+"aspettare"
+],
+"call_emergency": [
+"chiamare aiuto",
+"chiamare",
+"ambulanza"
+],
+"just_plaster": [
+"mettere solo un cerotto",
+"solo un cerotto",
+"cerotto"
+],
+"bare_feet": [
+"dove si cammina scalzi",
+"scalzi",
+"lo spogliatoio",
+"spogliatoio"
+],
+"through_air": [
+"attraverso l'aria",
+"l'aria",
+"aria"
+],
+"the_bacteria": [
+"i batteri",
+"batteri",
+"il batterio"
+],
+"the_person": [
+"la persona",
+"persona",
+"il corpo",
+"le persone"
+],
+"finish_course": [
+"finire la cura",
+"finirla",
+"finire",
+"continuare"
+],
+"stop_early": [
+"smettere adesso",
+"smettere",
+"fermarsi"
+],
+"in_leaflet": [
+"nel foglietto illustrativo",
+"foglietto illustrativo",
+"il foglietto",
+"nella confezione"
+],
+"on_social": [
+"sui social",
+"social",
+"tiktok",
+"internet"
+],
+"talk_doctor": [
+"parlarne con il medico",
+"il medico",
+"medico",
+"chiedere al medico"
+],
+"change_self": [
+"cambiare da sola",
+"da sola",
+"cambiare",
+"smettere da sola"
+],
+"drowsy": [
+"che può dare sonnolenza",
+"sonnolenza",
+"sonno",
+"stanco"
+],
+"extra_strong": [
+"che è extra forte",
+"extra forte",
+"forte"
+],
+"back_pharmacy": [
+"riportarle in farmacia",
+"farmacia",
+"in farmacia",
+"riportarle"
+],
+"in_bin": [
+"buttarle nella spazzatura",
+"spazzatura",
+"buttarle",
+"nel cestino"
+],
+"doctors_page": [
+"una pagina scritta da medici",
+"medici",
+"i medici",
+"sundhed.dk"
+],
+"sales_page": [
+"una pagina che vende una cura miracolosa",
+"cura miracolosa",
+"quella che vende",
+"la pubblicità"
+],
+"check_first": [
+"controllarlo prima",
+"controllarlo",
+"controllare",
+"prima controllare"
+],
+"share_now": [
+"condividerlo subito",
+"condividerlo",
+"condividere"
+],
+"call_and_pen": [
+"chiamare e usare la penna di adrenalina",
+"chiamare",
+"chiamare aiuto",
+"la penna",
+"penna di adrenalina"
+],
+"from_outside": [
+"dall'esterno",
+"iniezioni",
+"pompa",
+"una pompa"
+],
+"body_itself": [
+"la produce il corpo da solo",
+"il corpo",
+"il corpo da solo"
+],
+"check_food": [
+"controllare il cibo insieme a lui",
+"controllare il cibo",
+"chiedergli",
+"insieme a lui"
+],
+"give_anything": [
+"dargli qualsiasi cosa",
+"qualsiasi cosa",
+"dargli qualcosa"
+]
 },
 "V": {
-"ask_care.voc": ["numero della guardia medica", "chi devo chiamare quando", "numero del centro antiveleni", "dove si chiama quando si è malati"],
-"ask_dose.voc": ["quanta medicina", "quante pastiglie", "dose", "la dose", "dose normale", "quanto paracetamolo", "quanto ibuprofene", "posso prendere una medicina", "devo prendere una medicina", "quale medicina devo"],
-"ask_sick.voc": ["sono malato", "ho l'influenza", "ho la febbre", "mio figlio è malato", "cosa ho", "mio figlio ha la febbre", "ho un'infezione"],
-"care_numbers.intent": ["chi devo chiamare quando sono malato", "qual è il numero della guardia medica", "qual è il numero del centro antiveleni", "dove posso chiamare per una medicina"],
-"explain.intent": ["spiega di nuovo {topic}", "raccontami ancora di {topic}"],
-"handwash.intent": ["adesso ci laviamo le mani", "lavati le mani con me", "devo lavarmi le mani", "lavaggio delle mani", "aiutami a lavarmi le mani", "come ci si lava le mani"],
-"health_poison.voc": ["ha mangiato delle pastiglie", "ha mangiato delle medicine", "ha ingoiato delle pastiglie", "ha bevuto il detersivo per piatti", "ha bevuto il detersivo", "ha mangiato qualcosa di velenoso", "ha bevuto qualcosa di velenoso", "ha preso troppe pastiglie", "si è avvelenato", "ha mangiato dei funghi"],
-"lesson.intent": ["insegnami la salute", "insegnami l'igiene", "avvia l'insegnante di salute", "insegnami {topic}", "parlami di {topic}", "parliamo di {topic}", "voglio imparare {topic}"],
-"medicine_question.intent": ["quanta medicina posso prendere", "quante pastiglie posso prendere", "quanto paracetamolo può prendere mio figlio", "qual è la dose di paracetamolo", "qual è la dose normale", "posso prendere una medicina", "quale medicina devo prendere"],
-"progress.intent": ["cosa abbiamo visto con l'insegnante di salute", "cosa ho imparato sulla salute"],
-"qa_antibiotics_cold.voc": ["gli antibiotici curano il raffreddore", "gli antibiotici funzionano contro il raffreddore"],
-"qa_bacteria_virus.voc": ["differenza tra batteri e virus", "differenza batteri virus"],
-"qa_cold_spread.voc": ["il raffreddore è contagioso", "il raffreddore si trasmette"],
-"qa_vaccine_how.voc": ["come funziona un vaccino", "come funzionano i vaccini", "cosa fa un vaccino"],
-"qa_wash_long.voc": ["per quanto tempo bisogna lavarsi le mani", "quanto devo lavarmi le mani"],
-"sick_question.intent": ["sono malato", "ho l'influenza", "ho la febbre", "mio figlio è malato", "cosa ho", "mio figlio ha la febbre"],
-"subject.voc": ["salute", "igiene", "insegnante di salute", "malattia e medicine"],
-"topic_being_sick.voc": ["essere malati", "malato", "malattia"],
-"topic_clean.voc": ["unghie", "pidocchi", "asciugamani", "capelli"],
-"topic_doctor_vaccine.voc": ["il medico", "andare dal medico", "punture"],
-"topic_first_aid.voc": ["primo soccorso", "cerotti", "bruciature", "ferite"],
-"topic_germs.voc": ["batteri", "virus", "batteri e virus", "germi"],
-"topic_hands.voc": ["lavaggio delle mani", "mani", "lavarsi le mani"],
-"topic_immune.voc": ["il sistema immunitario", "sistema immunitario", "globuli bianchi", "difese"],
-"topic_infections.voc": ["contagio", "malattie contagiose", "raffreddore", "influenza", "influenza intestinale", "varicella"],
-"topic_medicine.voc": ["medicine", "antibiotici", "penicillina"],
-"topic_medicine_safety.voc": ["medicine e sicurezza", "pastiglie"],
-"topic_sneeze.voc": ["tosse", "starnuti", "starnutire", "tosse e starnuti"],
-"topic_vaccines.voc": ["vaccini", "vaccino", "vaccinazione"]
+"ask_care.voc": [
+"numero della guardia medica",
+"chi devo chiamare quando",
+"numero del centro antiveleni",
+"dove si chiama quando si è malati"
+],
+"ask_dose.voc": [
+"quanta medicina",
+"quante pastiglie",
+"dose",
+"la dose",
+"dose normale",
+"quanto paracetamolo",
+"quanto ibuprofene",
+"posso prendere una medicina",
+"devo prendere una medicina",
+"quale medicina devo"
+],
+"ask_sick.voc": [
+"sono malato",
+"ho l'influenza",
+"ho la febbre",
+"mio figlio è malato",
+"cosa ho",
+"mio figlio ha la febbre",
+"ho un'infezione"
+],
+"care_numbers.intent": [
+"chi devo chiamare quando sono malato",
+"qual è il numero della guardia medica",
+"qual è il numero del centro antiveleni",
+"dove posso chiamare per una medicina"
+],
+"explain.intent": [
+"spiega di nuovo {topic}",
+"raccontami ancora di {topic}"
+],
+"handwash.intent": [
+"adesso ci laviamo le mani",
+"lavati le mani con me",
+"devo lavarmi le mani",
+"lavaggio delle mani",
+"aiutami a lavarmi le mani",
+"come ci si lava le mani"
+],
+"lesson.intent": [
+"insegnami la salute",
+"insegnami l'igiene",
+"avvia l'insegnante di salute",
+"insegnami {topic}",
+"parlami di {topic}",
+"parliamo di {topic}",
+"voglio imparare {topic}"
+],
+"medicine_question.intent": [
+"quanta medicina posso prendere",
+"quante pastiglie posso prendere",
+"quanto paracetamolo può prendere mio figlio",
+"qual è la dose di paracetamolo",
+"qual è la dose normale",
+"posso prendere una medicina",
+"quale medicina devo prendere"
+],
+"progress.intent": [
+"cosa abbiamo visto con l'insegnante di salute",
+"cosa ho imparato sulla salute"
+],
+"qa_antibiotics_cold.voc": [
+"gli antibiotici curano il raffreddore",
+"gli antibiotici funzionano contro il raffreddore"
+],
+"qa_bacteria_virus.voc": [
+"differenza tra batteri e virus",
+"differenza batteri virus"
+],
+"qa_cold_spread.voc": [
+"il raffreddore è contagioso",
+"il raffreddore si trasmette"
+],
+"qa_vaccine_how.voc": [
+"come funziona un vaccino",
+"come funzionano i vaccini",
+"cosa fa un vaccino"
+],
+"qa_wash_long.voc": [
+"per quanto tempo bisogna lavarsi le mani",
+"quanto devo lavarmi le mani"
+],
+"sick_question.intent": [
+"sono malato",
+"ho l'influenza",
+"ho la febbre",
+"mio figlio è malato",
+"cosa ho",
+"mio figlio ha la febbre"
+],
+"subject.voc": [
+"salute",
+"igiene",
+"insegnante di salute",
+"malattia e medicine"
+],
+"topic_being_sick.voc": [
+"essere malati",
+"malato",
+"malattia"
+],
+"topic_clean.voc": [
+"unghie",
+"pidocchi",
+"asciugamani",
+"capelli"
+],
+"topic_doctor_vaccine.voc": [
+"il medico",
+"andare dal medico",
+"punture"
+],
+"topic_first_aid.voc": [
+"primo soccorso",
+"cerotti",
+"bruciature",
+"ferite"
+],
+"topic_germs.voc": [
+"batteri",
+"virus",
+"batteri e virus",
+"germi"
+],
+"topic_hands.voc": [
+"lavaggio delle mani",
+"mani",
+"lavarsi le mani"
+],
+"topic_immune.voc": [
+"il sistema immunitario",
+"sistema immunitario",
+"globuli bianchi",
+"difese"
+],
+"topic_infections.voc": [
+"contagio",
+"malattie contagiose",
+"raffreddore",
+"influenza",
+"influenza intestinale",
+"varicella"
+],
+"topic_medicine.voc": [
+"medicine",
+"antibiotici",
+"penicillina"
+],
+"topic_medicine_safety.voc": [
+"medicine e sicurezza",
+"pastiglie"
+],
+"topic_sneeze.voc": [
+"tosse",
+"starnuti",
+"starnutire",
+"tosse e starnuti"
+],
+"topic_vaccines.voc": [
+"vaccini",
+"vaccino",
+"vaccinazione"
+],
+"topic_microbes.voc": [
+"funghi",
+"fungo",
+"piede d'atleta",
+"resistenza",
+"resistenza agli antibiotici",
+"batteri resistenti"
+],
+"topic_medicine_body.voc": [
+"come funzionano le medicine",
+"effetti collaterali",
+"il foglietto illustrativo",
+"medicine nel corpo"
+],
+"topic_health_info.voc": [
+"informazioni affidabili sulla salute",
+"miti sulla salute",
+"bufale sulla salute",
+"informazioni sulla salute"
+],
+"topic_chronic.voc": [
+"malattie croniche",
+"malattia cronica",
+"asma",
+"diabete",
+"diabete di tipo 1",
+"allergia alimentare",
+"allergia"
+]
 },
-"SKILL": {"name": "Insegnante di salute", "description": "Igiene, germi, malattia e medicine: un amico per lavarsi le mani, tossire e starnutire nella manica, come si trasmettono le malattie, i vaccini e le medicine solo da un adulto. Mai dosi né diagnosi, sempre dove chiamare. Si basa sulle fonti danesi sundhed.dk, Sundhedsstyrelsen e Statens Serum Institut. Tradotto automaticamente, e i testi non sono ancora stati rivisti da professionisti sanitari.", "examples": ["Adesso ci laviamo le mani.", "Insegnami la salute.", "Parlami di batteri e virus.", "Come funziona un vaccino?", "Per quanto tempo bisogna lavarsi le mani?", "Chi devo chiamare quando sono malato?"]},
-"PANEL": {"health.title": "Insegnante di salute", "health.intro": "Igiene, germi, malattia e medicine – e un amico che si lava le mani con il bambino per 20–30 secondi. L'insegnante non dà mai dosi o quantità di medicine, non fa mai diagnosi e dice sempre dove chiamare: il medico di famiglia, la guardia medica e il numero di emergenza, in base al paese della posizione di Emkay.", "health.privacy": "L'insegnante non chiede mai delle proprie malattie e non salva niente sulla salute – solo quali argomenti sono stati visti.", "health.not_reviewed": "Non ancora rivisto: nessun professionista sanitario (medico, infermiere, assistente sanitaria o farmacista) ha ancora letto i testi, e questa traduzione è automatica. È una versione alfa: provatela insieme al bambino e leggete prima la guida. Il negozio di Emkay la segnala come non rivista.", "health.handwash_music": "Musica mentre ci si lava le mani", "health.handwash_music.hint": "La jamband suona una melodia mentre vi lavate le mani – se è installata."}
+"SKILL": {
+"name": "Insegnante di salute",
+"description": "Igiene, germi, malattia e medicine: un amico per lavarsi le mani, tossire e starnutire nella manica, come si trasmettono le malattie, i vaccini e le medicine solo da un adulto. Mai dosi né diagnosi, sempre dove chiamare. Si basa sulle fonti danesi sundhed.dk, Sundhedsstyrelsen e Statens Serum Institut. Tradotto automaticamente, e i testi non sono ancora stati rivisti da professionisti sanitari.",
+"examples": [
+"Adesso ci laviamo le mani.",
+"Insegnami la salute.",
+"Parlami di batteri e virus.",
+"Come funziona un vaccino?",
+"Per quanto tempo bisogna lavarsi le mani?",
+"Chi devo chiamare quando sono malato?"
+]
+},
+"PANEL": {
+"health.title": "Insegnante di salute",
+"health.intro": "Igiene, germi, malattia e medicine – e un amico che si lava le mani con il bambino per 20–30 secondi. L'insegnante non dà mai dosi o quantità di medicine, non fa mai diagnosi e dice sempre dove chiamare: il medico di famiglia, la guardia medica e il numero di emergenza, in base al paese della posizione di Emkay.",
+"health.privacy": "L'insegnante non chiede mai delle proprie malattie e non salva niente sulla salute – solo quali argomenti sono stati visti.",
+"health.not_reviewed": "Non ancora rivisto: nessun professionista sanitario (medico, infermiere, assistente sanitaria o farmacista) ha ancora letto i testi, e questa traduzione è automatica. È una versione alfa: provatela insieme al bambino e leggete prima la guida. Il negozio di Emkay la segnala come non rivista.",
+"health.handwash_music": "Musica mentre ci si lava le mani",
+"health.handwash_music.hint": "La jamband suona una melodia mentre vi lavate le mani – se è installata."
+}
 }

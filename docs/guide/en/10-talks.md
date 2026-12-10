@@ -2,7 +2,7 @@
 
 Each talk is one topic: a few calm sentences, some small questions with two answers and a close. Below is everything the teacher says, in the order it is said, with the source under each sentence – as it is also written on the screen. The talks in part B always end with where to call.
 
-<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.</small>
+<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.</small>
 
 ## Part A · Hygiene (level 1, about 4–8)
 
@@ -832,6 +832,368 @@ The teacher explains:
 > <small>*Source: sundhed.dk: [Forbrændinger, førstehjælp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/)*</small>
 
 *If the child asks for a hint:* The first thing is always to get a grown-up.
+
+#### To finish
+
+*At the end of part B: where to call (here for a device in the United Kingdom):*
+
+> If you get ill or hurt, tell a grown-up.
+>
+> The grown-up can call your own doctor.
+>
+> When the doctor is closed, you can call NHS 111 on 111.
+>
+> If someone is in danger right now, call 999.
+
+
+## Part B · Illness and medicine, level 3 (about 13 and up, grown-ups too)
+
+### 13. Bacteria, viruses and fungi
+
+*Level 3*
+
+#### The teacher tells
+
+> Microbes come in several kinds: bacteria, viruses and fungi. Antibiotics only work on bacteria – not on viruses.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/); sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+> Fungi can cause infections in the skin and nails. Athlete's foot is the most common – about one in ten people has it.
+>
+> <small>*Source: sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+> Athlete's foot spreads through tiny flakes of skin where people walk barefoot. You prevent it by drying well between your toes after a shower and wearing airy shoes.
+>
+> <small>*Source: sundhed.dk: [Fodsvamp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/)*</small>
+
+> Bacteria can change their genes so that an antibiotic no longer works on them. That's called resistance – it's the bacteria that become resistant, not the person.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> The more antibiotics a society uses, the more resistant bacteria there are. That's why doctors only give antibiotics when they're needed.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> If you've started a course of antibiotics, finish it the way the doctor said – even if you feel well.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Where does athlete's foot spread most – where people walk barefoot, like the changing room, or through the air?**
+
+- Choices: *where people walk barefoot* (the right one) · *through the air*
+
+The teacher explains:
+
+> Where people walk barefoot. Athlete's foot spreads through flakes of skin, not through the air.
+>
+> <small>*Source: sundhed.dk: [Fodsvamp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/)*</small>
+
+**2. Who becomes resistant to antibiotics – the bacteria or the person?**
+
+- Choices: *the bacteria* (the right one) · *the person*
+
+The teacher explains:
+
+> The bacteria. A resistant bacterium isn't killed by that antibiotic, so it can no longer be used against it.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+**3. True or false: the more antibiotics a society uses, the more resistant bacteria there are.**
+
+- Choices: *true* (the right one) · *false*
+
+The teacher explains:
+
+> True. That's why antibiotics are only used when they're needed.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+**4. Mads has taken antibiotics for a few days and feels well again. Should he finish the course the way the doctor said, or stop now?**
+
+- Choices: *finish the course* (the right one) · *stop now*
+
+The teacher explains:
+
+> Finish the course the way the doctor said – even if you feel well.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+*If the child asks for a hint:* Antibiotics only work on bacteria.
+
+#### To finish
+
+*At the end of part B: where to call (here for a device in the United Kingdom):*
+
+> If you get ill or hurt, tell a grown-up.
+>
+> The grown-up can call your own doctor.
+>
+> When the doctor is closed, you can call NHS 111 on 111.
+>
+> If someone is in danger right now, call 999.
+
+
+### 14. How medicine works
+
+*Level 3*
+
+#### The teacher tells
+
+> Medicine needs a little time in the body before it starts to work – and how long differs from medicine to medicine.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Medicine can have side effects: effects you don't want, besides the one you take it for. You can read about them in the package leaflet that comes with the medicine.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> If you think you have a side effect, talk to your doctor – and don't change how you take the medicine on your own.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Some medicines mustn't be taken together with others – not even with medicine you can buy without a prescription. Ask the doctor or the pharmacy first.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> A red warning triangle on the package means the medicine can make you drowsy and slow your reactions. Think about that before you drive.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> You never take someone else's medicine or medicine past its expiry date, and you take old medicine back to the pharmacy.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Where can you read about a medicine's side effects – in the package leaflet or on social media?**
+
+- Choices: *in the package leaflet* (the right one) · *on social media*
+
+The teacher explains:
+
+> In the package leaflet that comes with the medicine. You can also ask at the pharmacy.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**2. Ida thinks her new medicine is giving her a side effect. What's the smart next step – talk to the doctor, or change how she takes it on her own?**
+
+- Choices: *talk to the doctor* (the right one) · *change it on her own*
+
+The teacher explains:
+
+> Talk to the doctor. You don't change how you take medicine on your own.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**3. What does a red warning triangle on a medicine package mean – that it can make you drowsy, or that it's extra strong?**
+
+- Choices: *it can make you drowsy* (the right one) · *it's extra strong*
+
+The teacher explains:
+
+> That it can make you drowsy and slow your reactions. Think about that before you drive.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**4. What do you do with old medicine – take it back to the pharmacy or throw it in the bin?**
+
+- Choices: *take it back to the pharmacy* (the right one) · *throw it in the bin*
+
+The teacher explains:
+
+> Take it back to the pharmacy.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+*If the child asks for a hint:* When in doubt about medicine, ask the doctor or the pharmacy.
+
+#### To finish
+
+> How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine.
+>
+> <small>*Source: sundhed.dk: [Børn og medicin (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/boern-og-medicin/); sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+*At the end of part B: where to call (here for a device in the United Kingdom):*
+
+> If you get ill or hurt, tell a grown-up.
+>
+> The grown-up can call your own doctor.
+>
+> When the doctor is closed, you can call NHS 111 on 111.
+>
+> If someone is in danger right now, call 999.
+
+
+### 15. Reliable health information
+
+*Level 3*
+
+#### The teacher tells
+
+> There's a lot about health on the internet and social media – some of it is right, and some of it is wrong.
+>
+> <small>*no source – the talk's own words*</small>
+
+> Ask yourself: who wrote it, what do they know about it, and do they want to sell me something?
+>
+> <small>*no source – the talk's own words*</small>
+
+> Patienthåndbogen, the patients' handbook on the Danish sundhed.dk, is made by doctors, free for everyone and paid for with public money – it isn't selling anything.
+>
+> <small>*Source: sundhed.dk: [About Patienthåndbogen](https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/)*</small>
+
+> About medicine, the package leaflet and the pharmacy are good places to get answers.
+>
+> <small>*Source: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> If something sounds too good to be true, check it somewhere you can trust, or ask a doctor.
+>
+> <small>*no source – the talk's own words*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Myth or fact: ringworm is caused by worms.**
+
+- Choices: *myth* (the right one) · *fact*
+
+The teacher explains:
+
+> Myth. Ringworm is a fungal infection of the skin – it has nothing to do with worms.
+>
+> <small>*Source: sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+**2. Myth or fact: type 1 diabetes comes from eating too many sweets.**
+
+- Choices: *myth* (the right one) · *fact*
+
+The teacher explains:
+
+> Myth. In type 1 diabetes, the cells in the pancreas that make insulin are destroyed.
+>
+> <small>*Source: sundhed.dk: [Type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/)*</small>
+
+**3. Where is it best to check a health claim – on a page written by doctors who aren't selling anything, or on a page selling a miracle cure?**
+
+- Choices: *a page written by doctors* (the right one) · *a page selling a miracle cure*
+
+The teacher explains:
+
+> On a page written by doctors who aren't selling anything – like the patients' handbook on sundhed.dk.
+>
+> <small>*Source: sundhed.dk: [About Patienthåndbogen](https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/)*</small>
+
+**4. Emma sees a video with a surprising health tip. Should she check it somewhere reliable first, or share it straight away?**
+
+- Choices: *check it first* (the right one) · *share it straight away*
+
+The teacher explains:
+
+> Check it first. Then she doesn't spread something that's wrong.
+>
+> <small>*no source – the talk's own words*</small>
+
+*If the child asks for a hint:* Think about who wrote it.
+
+#### To finish
+
+*At the end of part B: where to call (here for a device in the United Kingdom):*
+
+> If you get ill or hurt, tell a grown-up.
+>
+> The grown-up can call your own doctor.
+>
+> When the doctor is closed, you can call NHS 111 on 111.
+>
+> If someone is in danger right now, call 999.
+
+
+### 16. Chronic illnesses
+
+*Level 3*
+
+#### The teacher tells
+
+> A chronic illness is one you have for a long time – often your whole life. Asthma is the most common chronic illness in children.
+>
+> <small>*Source: sundhed.dk: [Astma hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/)*</small>
+
+> In asthma, the airways are irritated and become narrow. That causes coughing, especially at night and when you exert yourself, and sometimes trouble breathing. The medicine is usually breathed in with an inhaler.
+>
+> <small>*Source: sundhed.dk: [Astma hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/); sundhed.dk: [Astmabehandling af børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-behandling-af-boern/)*</small>
+
+> Children and young people with asthma should be physically active just like everyone else.
+>
+> <small>*Source: the Danish Health Authority: [National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)](https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx)*</small>
+
+> In type 1 diabetes, the body can't make insulin itself. The insulin is given from outside with injections or a pump, and you measure your blood sugar several times a day.
+>
+> <small>*Source: sundhed.dk: [Diabetes hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/hormonsygdomme/diabetes-hos-boern/); sundhed.dk: [Insulinbehandling ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/); sundhed.dk: [Kontrol ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvem-behandler-hvad/kontrol-ved-type-1-diabetes/)*</small>
+
+> Food allergy means the body reacts to a certain food, for example milk, eggs, peanuts or nuts. Many children grow out of it.
+>
+> <small>*Source: sundhed.dk: [Kost og allergi, børn og gravide (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-kostraad/kost-og-allergi-boern-og-gravide/)*</small>
+
+> Allergic shock is life-threatening and comes within a few minutes. Call 999 straight away, and if the person has an adrenaline pen, it should be used.
+>
+> <small>*Source: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/)*</small>
+
+> Family and friends should know the signs. A good friend asks how they can help, remembers what the other can't have, and quickly gets a grown-up if something is wrong.
+>
+> <small>*Source: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/); sundhed.dk: [Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/)*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Myth or fact: children with asthma should stay away from sport.**
+
+- Choices: *myth* (the right one) · *fact*
+
+The teacher explains:
+
+> Myth. Children and young people with asthma should be physically active just like everyone else.
+>
+> <small>*Source: the Danish Health Authority: [National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)](https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx)*</small>
+
+**2. Your friend has a nut allergy, and after a piece of cake she swells up and can't breathe properly. What do you do – call 999 and use her adrenaline pen, or wait and see?**
+
+- Choices: *call and use the adrenaline pen* (the right one) · *wait and see*
+
+The teacher explains:
+
+> Call 999 and use the adrenaline pen. Allergic shock is life-threatening and must be treated straight away.
+>
+> <small>*Source: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/)*</small>
+
+**3. In type 1 diabetes, where does the insulin come from – from outside with injections or a pump, or does the body make it itself?**
+
+- Choices: *from outside* (the right one) · *the body makes it itself*
+
+The teacher explains:
+
+> From outside. In type 1 diabetes, the body can't make insulin itself.
+>
+> <small>*Source: sundhed.dk: [Type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/); sundhed.dk: [Insulinbehandling ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/)*</small>
+
+**4. Jonas has a milk allergy. At the party, should you check the food together with him, or just give him anything?**
+
+- Choices: *check the food together with him* (the right one) · *just give him anything*
+
+The teacher explains:
+
+> Check the food together with him. Then he doesn't get something he can't have.
+>
+> <small>*Source: sundhed.dk: [Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/)*</small>
+
+*If the child asks for a hint:* Think about what helps your friend.
 
 #### To finish
 

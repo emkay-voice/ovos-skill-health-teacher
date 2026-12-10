@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Botikak heldu batek bakarrik ematen dizkizu.",
 "hint_sneeze": "Pentsatu zer ukitzen duen eskuak gero.",
 "hint_vaccines": "Txerto batek zerbait irakasten dio gorputzari.",
-"poison_emergency": "Norbait gaizki badago edo esnatzen ez bada, deitu {emergency} zenbakira orain.",
-"poison_heard": "Ondo egin duzu esatea. Joan heldu baten bila berehala.",
-"poison_line": "Helduak {poison} zerbitzura dei dezake: {poison_number}. Badakite zer egin.",
-"poison_no_line": "Helduak medikuari dei diezaioke eta gertatutakoa kontatu.",
 "progress_none": "Oraindik ez dugu osasunari buruz ezer ikusi, {name}.",
 "progress_talked": "{name} eta biok hau ikusi dugu: {topics}.",
 "q_after_nose": "Sofiek mukiak kendu ditu. Eta orain – eskuak garbitu, ala jolasten jarraitu?",
@@ -195,100 +191,718 @@
 "wash_thumbs": "Heldu erpuruari eta biratu.",
 "wash_title": "Eskuak garbitzea",
 "wash_wet": "Eskuak uretara – plisti, plasta, plisti!",
-"wash_wrists": "Eskumuturraren inguruan – askok ahazten dute."
+"wash_wrists": "Eskumuturraren inguruan – askok ahazten dute.",
+"topic_microbes": "bakterioak, birusak eta onddoak",
+"topic_medicine_body": "nola funtzionatzen duten botikek",
+"topic_health_info": "osasunari buruzko informazio fidagarria",
+"topic_chronic": "gaixotasun kronikoak",
+"talk_microbes_1": "Mikroorganismoak hainbat motatakoak dira: bakterioak, birusak eta onddoak. Antibiotikoek bakterioen aurka bakarrik egiten dute – ez birusen aurka.",
+"talk_microbes_2": "Onddoek azaleko eta azazkaletako infekzioak eragin ditzakete. Oin-onddoa da ohikoena – hamar pertsonatik batek gutxi gorabehera.",
+"talk_microbes_3": "Oin-onddoa azal-ezkata txikien bidez kutsatzen da, oinutsik ibiltzen den lekuetan. Saihesteko, dutxa ondoren behatzen artean ondo lehortu eta oinetako aireztatuak erabili.",
+"talk_microbes_4": "Bakterioek beren geneak alda ditzakete, antibiotiko batek haietan gehiago funtziona ez dezan. Horri erresistentzia deritzo – bakterioak bihurtzen dira erresistente, ez pertsona.",
+"talk_microbes_5": "Gizarte batek zenbat eta antibiotiko gehiago erabili, orduan eta bakterio erresistente gehiago daude. Horregatik medikuak beharrezkoa denean bakarrik ematen ditu antibiotikoak.",
+"talk_microbes_6": "Antibiotiko-tratamendu bat hasi baduzu, amaitu egin behar da medikuak esan bezala – ondo sentitzen bazara ere.",
+"q_fungus_spread": "Non kutsatzen da gehien oin-onddoa – oinutsik ibiltzen den lekuetan, aldagelan adibidez, ala airearen bidez?",
+"step_why_fungus_spread": "Oinutsik ibiltzen den lekuetan. Oin-onddoa azal-ezkaten bidez kutsatzen da, ez airearen bidez.",
+"q_resistant_who": "Nor bihurtzen da antibiotikoekiko erresistente – bakterioak ala pertsona?",
+"step_why_resistant_who": "Bakterioak. Bakterio erresistente bat ez du antibiotiko horrek hiltzen, eta beraz ez du haren aurka balio.",
+"q_antibiotics_more": "Egia ala gezurra: gizarte batek zenbat eta antibiotiko gehiago erabili, orduan eta bakterio erresistente gehiago daude.",
+"step_why_antibiotics_more": "Egia. Horregatik antibiotikoak beharrezkoa denean bakarrik erabiltzen dira.",
+"q_finish_course": "Madsek egun batzuk daramatza antibiotikoak hartzen eta ondo dago berriro. Tratamendua amaitu behar du medikuak esan bezala, ala orain utzi?",
+"step_why_finish_course": "Tratamendua amaitu medikuak esan bezala – ondo sentitzen bazara ere.",
+"hint_microbes": "Antibiotikoek bakterioetan bakarrik funtzionatzen dute.",
+"talk_medicine_body_1": "Botika batek denbora pixka bat behar du gorputzean eragiten hasi aurretik – eta zenbat denbora, botika batetik bestera aldatzen da.",
+"talk_medicine_body_2": "Botikek bigarren mailako ondorioak izan ditzakete: nahi ez diren eraginak, hartzen den helburuaz gain. Botikarekin datorren prospektuan irakur daitezke.",
+"talk_medicine_body_3": "Bigarren mailako ondorio bat duzula uste baduzu, hitz egin zure medikuarekin – eta ez aldatu zeuk botika hartzeko modua.",
+"talk_medicine_body_4": "Botika batzuk ezin dira beste batzuekin batera hartu – ezta errezetarik gabe erosten direnekin ere. Galdetu lehenengo medikuari edo farmazian.",
+"talk_medicine_body_5": "Kutxan triangelu gorri batek esan nahi du botikak logura eman dezakeela eta erreakzioak motelago egin. Hori kontuan hartu behar da gidatu aurretik.",
+"talk_medicine_body_6": "Ez da inoiz beste baten botikarik edo iraungitako botikarik hartzen, eta botika zaharrak farmaziara eramaten dira.",
+"q_leaflet": "Non irakur daitezke botika baten bigarren mailako ondorioak – prospektuan ala sare sozialetan?",
+"step_why_leaflet": "Botikarekin datorren prospektuan. Farmazian ere galde daiteke.",
+"q_side_effect": "Idak uste du botika berriak bigarren mailako ondorio bat ematen diola. Zein da hurrengo urrats egokia – medikuarekin hitz egin, ala berak bakarrik aldatu hartzeko modua?",
+"step_why_side_effect": "Medikuarekin hitz egin. Ez da norberak aldatzen botika hartzeko modua.",
+"q_triangle": "Zer esan nahi du botika-kutxa batean triangelu gorri batek – logura eman dezakeela, ala oso indartsua dela?",
+"step_why_triangle": "Logura eman dezakeela eta erreakzioak motelago egin. Hori kontuan hartu behar da gidatu aurretik.",
+"q_old_medicine": "Zer egiten da botika zaharrekin – farmaziara eraman ala zaborrontzira bota?",
+"step_why_old_medicine": "Farmaziara eraman.",
+"hint_medicine_body": "Botika batekin zalantza baduzu, galdetu medikuari edo farmazian.",
+"close_medicine_body_1": "Zenbat botika hartu kutxan edo errezetan dago idatzita. Farmaziak edo medikuak erantzuten dituzte botikei buruzko galderak.",
+"talk_health_info_1": "Interneten eta sare sozialetan asko dago osasunari buruz – batzuk zuzenak dira, eta beste batzuk okerrak.",
+"talk_health_info_2": "Galdetu zeure buruari: nork idatzi du, zer daki horri buruz, eta zerbait saldu nahi dit?",
+"talk_health_info_3": "Patienthåndbogen, sundhed.dk webgune daniarreko gaixoen eskuliburua, medikuek egiten dute, doakoa da guztientzat eta diru publikoarekin ordaintzen da – ez du ezer saltzen.",
+"talk_health_info_4": "Botikei buruz, prospektua eta farmazia leku onak dira erantzunak lortzeko.",
+"talk_health_info_5": "Zerbait egia izateko onegia iruditzen bazaizu, egiaztatu leku fidagarri batean, edo galdetu mediku bati.",
+"q_ringworm": "Mitoa ala egia: zizare batzuek eragiten dute tinea.",
+"step_why_ringworm": "Mitoa. Tinea azaleko onddo-infekzio bat da – ez du zerikusirik zizareekin.",
+"q_t1_sweets": "Mitoa ala egia: 1 motako diabetesa goxoki gehiegi jateagatik dator.",
+"step_why_t1_sweets": "Mitoa. 1 motako diabetesean, intsulina egiten duten pankreako zelulak suntsitzen dira.",
+"q_who_wrote": "Non da hobe osasunari buruzko baieztapen bat egiaztatzea – ezer saltzen ez duten medikuek idatzitako orri batean, ala sendabide miragarri bat saltzen duen orri batean?",
+"step_why_who_wrote": "Ezer saltzen ez duten medikuek idatzitako orri batean – adibidez sundhed.dk-ko gaixoen eskuliburuan.",
+"q_share_claim": "Emmak osasun-aholku harrigarri bat duen bideo bat ikusi du. Lehenengo leku fidagarri batean egiaztatu behar du, ala berehala partekatu?",
+"step_why_share_claim": "Lehenengo egiaztatu. Horrela ez du oker dagoen ezer zabaltzen.",
+"hint_health_info": "Pentsatu nork idatzi duen.",
+"talk_chronic_1": "Gaixotasun kroniko bat denbora luzez izaten den gaixotasuna da – askotan bizitza osoan. Asma da haurren gaixotasun kroniko ohikoena.",
+"talk_chronic_2": "Asman, arnasbideak narritatuta daude eta estutu egiten dira. Horrek eztula eragiten du, batez ere gauez eta ahalegina egitean, eta batzuetan arnasa hartzeko zailtasuna. Botika normalean arnastu egiten da.",
+"talk_chronic_3": "Asma duten haur eta gazteek jarduera fisikoa egin behar dute beste guztiek bezala.",
+"talk_chronic_4": "1 motako diabetesean, gorputzak ezin du berez intsulinarik egin. Intsulina kanpotik ematen da, injekzioekin edo ponpa batekin, eta odoleko azukrea egunean hainbat aldiz neurtzen da.",
+"talk_chronic_5": "Elikagai-alergiak esan nahi du gorputzak janari jakin bati erreakzionatzen diola, adibidez esneari, arrautzari, kakahueteari edo fruitu lehorrei. Haur askok gainditzen dute haztean.",
+"talk_chronic_6": "Shock alergikoa oso arriskutsua da eta minutu gutxitan agertzen da. Deitu berehala {emergency} zenbakira, eta pertsonak adrenalina-boligrafo bat badu, erabili egin behar da.",
+"talk_chronic_7": "Familiak eta lagunek seinaleak ezagutu behar dituzte. Lagun on batek nola lagun dezakeen galdetzen du, bestea zer ez duen jasaten gogoratzen du, eta azkar ekartzen du heldu bat zerbait gaizki badago.",
+"q_asthma_sport": "Mitoa ala egia: asma duten haurrek kirola saihestu behar dute.",
+"step_why_asthma_sport": "Mitoa. Asma duten haur eta gazteek jarduera fisikoa egin behar dute beste guztiek bezala.",
+"q_allergy_shock": "Zure lagunak fruitu lehorrekiko alergia du, eta pastel zati baten ondoren puztu egiten da eta ezin du ondo arnasa hartu. Zer egiten da – {emergency} zenbakira deitu eta bere adrenalina-boligrafoa erabili, ala itxaron eta ikusi?",
+"step_why_allergy_shock": "{emergency} zenbakira deitu eta adrenalina-boligrafoa erabili. Shock alergikoa oso arriskutsua da eta berehala tratatu behar da.",
+"q_insulin_from": "1 motako diabetesean, nondik dator intsulina – kanpotik, injekzioekin edo ponpa batekin, ala gorputzak berak egiten du?",
+"step_why_insulin_from": "Kanpotik. 1 motako diabetesean, gorputzak ezin du berez intsulinarik egin.",
+"q_party_food": "Jonasek esnearekiko alergia du. Festan, janaria berarekin batera begiratu behar da, ala edozer eman?",
+"step_why_party_food": "Janaria berarekin batera begiratu. Horrela ez diozu jasaten ez duen ezer ematen.",
+"hint_chronic": "Pentsatu zerk laguntzen dion zure lagunari."
 },
 "O": {
-"wash_first": ["lehenengo eskuak garbitu", "eskuak garbitu", "garbitu", "lehenengo garbitu"],
-"eat_now": ["berehala jan", "jan", "orain jan"],
-"song_long": ["abesti txiki batek irauten duen beste", "abesti bat", "abesti txiki bat", "luze"],
-"quick_splash": ["zipriztin azkar bat", "zipriztin bat", "azkar", "gutxi"],
-"missing_spots": ["erpuruak eta hatz artekoak ahaztu ditu", "ahaztu ditu", "ahaztu", "erpuruak"],
-"all_done": ["amaitu du", "amaitu", "nahikoa"],
-"in_sleeve": ["mahukan", "mahuka", "ukondoa"],
-"in_hand": ["eskuan", "eskua"],
-"wash_after": ["eskuak garbitu", "garbitu"],
-"play_on": ["jolasten jarraitu", "jolastu", "jarraitu"],
-"stay_home": ["etxean geratu", "etxean", "etxean geratzen da"],
-"go_anyway": ["eskolara joan hala ere", "eskola", "eskolara joan"],
-"clean_towel": ["bakoitzarentzat eskuoihal garbi bat", "eskuoihal bat bakoitzarentzat", "bere eskuoihala", "eskuoihal garbia"],
-"shared_towel": ["ondo dago handia", "handia", "eskuoihal handia"],
-"true": ["egia", "egia da", "bai"],
-"false": ["gezurra", "gezurra da", "ez"],
-"wash_tips": ["hatz-puntak ere bai", "hatz-puntak", "azazkalak"],
-"palms_enough": ["nahikoa dira ahurrak", "ahurrak", "nahikoa"],
-"too_small": ["ez, txikiegia da", "ez", "txikiegia", "oso txikia da"],
-"can_see": ["bai", "bai, ikus daiteke"],
-"cough_hands": ["eztulaz, doministikuz eta eskuz", "eztula", "doministikua", "eskuak"],
-"by_itself": ["berez etortzen da", "berez"],
-"rest_drink": ["atseden hartu eta zerbait edan", "atsedena", "edan"],
-"run_around": ["egun osoan korrika ibili", "korrika ibili", "korrika"],
-"tell_grownup": ["heldu bati esan", "heldu bati", "esan"],
-"keep_quiet": ["beretzat gorde", "ezer ez esan"],
-"get_grownup": ["heldu baten bila joan", "heldu bat", "bila joan"],
-"try_one": ["bat dastatu", "dastatu", "bat jan"],
-"never_others": ["ez eskerrik asko esan eta heldu bati kontatu", "ez eskerrik asko", "ezetz esan", "ez"],
-"share_ok": ["pilula hartu", "hartu", "bai"],
-"a_grownup": ["heldu batek", "heldu bat", "heldua"],
-"myself": ["neuk", "nik", "neronek"],
-"protects": ["babestuta egoteko", "babestuta", "babestu"],
-"makes_sick": ["gaixotzeko", "gaixotu", "gaixotu egiten du"],
-"may_ask": ["galderak egin daitezke", "galdetu", "bai"],
-"be_quiet": ["isilik egon behar da", "isilik", "ez"],
-"defend": ["gorputza defendatu", "defendatu", "borrokatu"],
-"colour": ["odolari kolorea eman", "kolorea"],
-"many_viruses": ["hotzeria-birus desberdin asko daude", "desberdin asko", "birus asko"],
-"broken": ["defentsak hautsita daude", "hautsita"],
-"virus": ["birusa", "birus bat"],
-"bacteria": ["bakterioa", "bakterio bat", "bakterioak"],
-"soap_water": ["ura eta xaboia", "xaboia", "garbitu"],
-"spirit_only": ["gel hidroalkoholikoa", "gela", "alkohola"],
-"trains": ["defentsak entrenatzen ditu", "entrenatzen", "entrenatu"],
-"free": ["doakoak dira", "doakoak", "doan"],
-"expensive": ["garestiak dira", "garestiak", "garesti"],
-"myth": ["mitoa", "mito bat da", "gezurra"],
-"fact": ["egia", "egia da", "zuzena"],
-"how_to_use": ["nola erabili esaten du", "nola erabili", "idatzita dagoelako"],
-"looks_nice": ["polita da", "polita"],
-"pharmacy_doctor": ["farmaziak edo medikuak", "farmazia", "medikua"],
-"a_friend": ["lagun batek", "lagun bat", "laguna"],
-"clean_plaster": ["ondo garbitu eta tirita bat jarri", "garbitu", "tirita", "garbitu ondo"],
-"leave_dirt": ["lurra barruan utzi", "utzi", "lurra"],
-"water_grownup": ["ur epela eta heldu baten bila joan", "ura", "uraren azpian", "heldu baten bila"],
-"wait_see": ["itxaron eta ikusi", "itxaron"],
-"call_emergency": ["laguntza eskatzeko deitu", "deitu", "anbulantzia"],
-"just_plaster": ["tirita bat bakarrik jarri", "tirita bat bakarrik", "tirita"]
+"wash_first": [
+"lehenengo eskuak garbitu",
+"eskuak garbitu",
+"garbitu",
+"lehenengo garbitu"
+],
+"eat_now": [
+"berehala jan",
+"jan",
+"orain jan"
+],
+"song_long": [
+"abesti txiki batek irauten duen beste",
+"abesti bat",
+"abesti txiki bat",
+"luze"
+],
+"quick_splash": [
+"zipriztin azkar bat",
+"zipriztin bat",
+"azkar",
+"gutxi"
+],
+"missing_spots": [
+"erpuruak eta hatz artekoak ahaztu ditu",
+"ahaztu ditu",
+"ahaztu",
+"erpuruak"
+],
+"all_done": [
+"amaitu du",
+"amaitu",
+"nahikoa"
+],
+"in_sleeve": [
+"mahukan",
+"mahuka",
+"ukondoa"
+],
+"in_hand": [
+"eskuan",
+"eskua"
+],
+"wash_after": [
+"eskuak garbitu",
+"garbitu"
+],
+"play_on": [
+"jolasten jarraitu",
+"jolastu",
+"jarraitu"
+],
+"stay_home": [
+"etxean geratu",
+"etxean",
+"etxean geratzen da"
+],
+"go_anyway": [
+"eskolara joan hala ere",
+"eskola",
+"eskolara joan"
+],
+"clean_towel": [
+"bakoitzarentzat eskuoihal garbi bat",
+"eskuoihal bat bakoitzarentzat",
+"bere eskuoihala",
+"eskuoihal garbia"
+],
+"shared_towel": [
+"ondo dago handia",
+"handia",
+"eskuoihal handia"
+],
+"true": [
+"egia",
+"egia da",
+"bai"
+],
+"false": [
+"gezurra",
+"gezurra da",
+"ez"
+],
+"wash_tips": [
+"hatz-puntak ere bai",
+"hatz-puntak",
+"azazkalak"
+],
+"palms_enough": [
+"nahikoa dira ahurrak",
+"ahurrak",
+"nahikoa"
+],
+"too_small": [
+"ez, txikiegia da",
+"ez",
+"txikiegia",
+"oso txikia da"
+],
+"can_see": [
+"bai",
+"bai, ikus daiteke"
+],
+"cough_hands": [
+"eztulaz, doministikuz eta eskuz",
+"eztula",
+"doministikua",
+"eskuak"
+],
+"by_itself": [
+"berez etortzen da",
+"berez"
+],
+"rest_drink": [
+"atseden hartu eta zerbait edan",
+"atsedena",
+"edan"
+],
+"run_around": [
+"egun osoan korrika ibili",
+"korrika ibili",
+"korrika"
+],
+"tell_grownup": [
+"heldu bati esan",
+"heldu bati",
+"esan"
+],
+"keep_quiet": [
+"beretzat gorde",
+"ezer ez esan"
+],
+"get_grownup": [
+"heldu baten bila joan",
+"heldu bat",
+"bila joan"
+],
+"try_one": [
+"bat dastatu",
+"dastatu",
+"bat jan"
+],
+"never_others": [
+"ez eskerrik asko esan eta heldu bati kontatu",
+"ez eskerrik asko",
+"ezetz esan",
+"ez"
+],
+"share_ok": [
+"pilula hartu",
+"hartu",
+"bai"
+],
+"a_grownup": [
+"heldu batek",
+"heldu bat",
+"heldua"
+],
+"myself": [
+"neuk",
+"nik",
+"neronek"
+],
+"protects": [
+"babestuta egoteko",
+"babestuta",
+"babestu"
+],
+"makes_sick": [
+"gaixotzeko",
+"gaixotu",
+"gaixotu egiten du"
+],
+"may_ask": [
+"galderak egin daitezke",
+"galdetu",
+"bai"
+],
+"be_quiet": [
+"isilik egon behar da",
+"isilik",
+"ez"
+],
+"defend": [
+"gorputza defendatu",
+"defendatu",
+"borrokatu"
+],
+"colour": [
+"odolari kolorea eman",
+"kolorea"
+],
+"many_viruses": [
+"hotzeria-birus desberdin asko daude",
+"desberdin asko",
+"birus asko"
+],
+"broken": [
+"defentsak hautsita daude",
+"hautsita"
+],
+"virus": [
+"birusa",
+"birus bat"
+],
+"bacteria": [
+"bakterioa",
+"bakterio bat",
+"bakterioak"
+],
+"soap_water": [
+"ura eta xaboia",
+"xaboia",
+"garbitu"
+],
+"spirit_only": [
+"gel hidroalkoholikoa",
+"gela",
+"alkohola"
+],
+"trains": [
+"defentsak entrenatzen ditu",
+"entrenatzen",
+"entrenatu"
+],
+"free": [
+"doakoak dira",
+"doakoak",
+"doan"
+],
+"expensive": [
+"garestiak dira",
+"garestiak",
+"garesti"
+],
+"myth": [
+"mitoa",
+"mito bat da",
+"gezurra"
+],
+"fact": [
+"egia",
+"egia da",
+"zuzena"
+],
+"how_to_use": [
+"nola erabili esaten du",
+"nola erabili",
+"idatzita dagoelako"
+],
+"looks_nice": [
+"polita da",
+"polita"
+],
+"pharmacy_doctor": [
+"farmaziak edo medikuak",
+"farmazia",
+"medikua"
+],
+"a_friend": [
+"lagun batek",
+"lagun bat",
+"laguna"
+],
+"clean_plaster": [
+"ondo garbitu eta tirita bat jarri",
+"garbitu",
+"tirita",
+"garbitu ondo"
+],
+"leave_dirt": [
+"lurra barruan utzi",
+"utzi",
+"lurra"
+],
+"water_grownup": [
+"ur epela eta heldu baten bila joan",
+"ura",
+"uraren azpian",
+"heldu baten bila"
+],
+"wait_see": [
+"itxaron eta ikusi",
+"itxaron"
+],
+"call_emergency": [
+"laguntza eskatzeko deitu",
+"deitu",
+"anbulantzia"
+],
+"just_plaster": [
+"tirita bat bakarrik jarri",
+"tirita bat bakarrik",
+"tirita"
+],
+"bare_feet": [
+"oinutsik ibiltzen den lekuetan",
+"oinutsik",
+"aldagela",
+"aldagelan"
+],
+"through_air": [
+"airearen bidez",
+"airea",
+"airean"
+],
+"the_bacteria": [
+"bakterioak",
+"bakterioa",
+"bakterio"
+],
+"the_person": [
+"pertsona",
+"pertsonak",
+"gorputza",
+"jendea"
+],
+"finish_course": [
+"tratamendua amaitu",
+"amaitu",
+"bukatu",
+"jarraitu"
+],
+"stop_early": [
+"orain utzi",
+"utzi",
+"gelditu"
+],
+"in_leaflet": [
+"prospektuan",
+"prospektua",
+"kutxan"
+],
+"on_social": [
+"sare sozialetan",
+"sare sozialak",
+"tiktok",
+"interneten"
+],
+"talk_doctor": [
+"medikuarekin hitz egin",
+"medikua",
+"medikuari galdetu"
+],
+"change_self": [
+"berak bakarrik aldatu",
+"bakarrik",
+"aldatu",
+"berak utzi"
+],
+"drowsy": [
+"logura eman dezakeela",
+"logura",
+"nekea",
+"lo"
+],
+"extra_strong": [
+"oso indartsua dela",
+"oso indartsua",
+"indartsua"
+],
+"back_pharmacy": [
+"farmaziara eraman",
+"farmazia",
+"farmaziara",
+"itzuli"
+],
+"in_bin": [
+"zaborrontzira bota",
+"zaborrontzia",
+"zaborra",
+"bota"
+],
+"doctors_page": [
+"medikuek idatzitako orri bat",
+"medikuak",
+"medikuena",
+"sundhed.dk"
+],
+"sales_page": [
+"sendabide miragarri bat saltzen duen orria",
+"sendabide miragarria",
+"saltzen duena",
+"iragarkia"
+],
+"check_first": [
+"lehenengo egiaztatu",
+"egiaztatu",
+"begiratu",
+"lehenengo begiratu"
+],
+"share_now": [
+"berehala partekatu",
+"partekatu",
+"bidali"
+],
+"call_and_pen": [
+"deitu eta adrenalina-boligrafoa erabili",
+"deitu",
+"laguntza eskatu",
+"boligrafoa",
+"adrenalina-boligrafoa"
+],
+"from_outside": [
+"kanpotik",
+"injekzioak",
+"ponpa",
+"ponpa bat"
+],
+"body_itself": [
+"gorputzak berak egiten du",
+"gorputzak",
+"gorputzak berak"
+],
+"check_food": [
+"janaria berarekin begiratu",
+"janaria begiratu",
+"berari galdetu",
+"berarekin"
+],
+"give_anything": [
+"edozer eman",
+"edozer",
+"zerbait eman"
+]
 },
 "V": {
-"ask_care.voc": ["guardiako medikuaren zenbakia", "nori deitu behar diot", "toxikologiaren zenbakia", "nora deitzen da gaixo zaudenean"],
-"ask_dose.voc": ["zenbat botika", "zenbat pilula", "dosia", "dosi normala", "zenbat parazetamol", "zenbat ibuprofeno", "botika har dezaket", "botika hartu behar dut", "zein botika hartu behar"],
-"ask_sick.voc": ["gaixo nago", "gripea dut", "sukarra dut", "nire umea gaixo dago", "zer daukat", "nire umeak sukarra du", "infekzio bat dut"],
-"care_numbers.intent": ["nori deitu behar diot gaixo nagoenean", "zein da guardiako medikuaren zenbakia", "zein da toxikologiaren zenbakia", "nora dei dezaket botikei buruz"],
-"explain.intent": ["azaldu berriro {topic}", "hitz egin berriro {topic} gaiaz"],
-"handwash.intent": ["orain eskuak garbituko ditugu", "garbitu eskuak nirekin", "eskuak garbitu behar ditut", "eskuak garbitzea", "lagundu eskuak garbitzen", "nola garbitzen dira eskuak"],
-"health_poison.voc": ["pilulak jan ditu", "botikak jan ditu", "pilulak irentsi ditu", "ontzi-garbigarria edan du", "garbigarria edan du", "zerbait pozoitsua jan du", "zerbait pozoitsua edan du", "pilula gehiegi hartu ditu", "pozoitu egin da", "perretxikoak jan ditu"],
-"lesson.intent": ["irakatsi osasunari buruz", "irakatsi higieneari buruz", "hasi osasun-irakaslea", "irakatsi {topic} gaiari buruz", "hitz egin {topic} gaiari buruz", "hitz egin dezagun {topic} gaiaz", "{topic} ikasi nahi dut"],
-"medicine_question.intent": ["zenbat botika har dezaket", "zenbat pilula har ditzaket", "zenbat parazetamol har dezake nire umeak", "zein da parazetamolaren dosia", "zein da dosi normala", "botika har dezaket", "zein botika hartu behar dut"],
-"progress.intent": ["zer ikusi dugu osasun-irakaslearekin", "zer ikasi dut osasunari buruz"],
-"qa_antibiotics_cold.voc": ["antibiotikoek hotzeria sendatzen dute", "antibiotikoek balio dute hotzeriarako"],
-"qa_bacteria_virus.voc": ["bakterioen eta birusen arteko aldea", "bakterio eta birus aldea"],
-"qa_cold_spread.voc": ["hotzeria kutsakorra da", "hotzeria kutsatzen da"],
-"qa_vaccine_how.voc": ["nola funtzionatzen du txerto batek", "nola funtzionatzen dute txertoek", "zer egiten du txerto batek"],
-"qa_wash_long.voc": ["zenbat denboran garbitu behar dira eskuak", "zenbat denboran garbitu eskuak"],
-"sick_question.intent": ["gaixo nago", "gripea dut", "sukarra dut", "nire umea gaixo dago", "zer daukat", "nire umeak sukarra du"],
-"subject.voc": ["osasuna", "higienea", "osasun-irakaslea", "gaixotasuna eta botikak"],
-"topic_being_sick.voc": ["gaixo egotea", "gaixo", "gaixotasuna"],
-"topic_clean.voc": ["azazkalak", "zorriak", "eskuoihalak", "ilea"],
-"topic_doctor_vaccine.voc": ["medikua", "medikuarengana joan", "ziztadak"],
-"topic_first_aid.voc": ["lehen sorospenak", "tiritak", "erredurak", "zauriak"],
-"topic_germs.voc": ["bakterioak", "birusak", "bakterioak eta birusak", "mikrobioak"],
-"topic_hands.voc": ["eskuak garbitzea", "eskuak", "esku-higienea"],
-"topic_immune.voc": ["immunitate-sistema", "immunitate sistema", "globulu zuriak", "defentsak"],
-"topic_infections.voc": ["kutsatzea", "gaixotasun kutsakorrak", "hotzeria", "gripea", "gastroenteritisa", "barizela"],
-"topic_medicine.voc": ["botikak", "antibiotikoak", "penizilina"],
-"topic_medicine_safety.voc": ["botikak eta segurtasuna", "pilulak"],
-"topic_sneeze.voc": ["eztula", "doministikua", "doministiku egin", "eztula eta doministikua"],
-"topic_vaccines.voc": ["txertoak", "txertoa", "txertaketa"]
+"ask_care.voc": [
+"guardiako medikuaren zenbakia",
+"nori deitu behar diot",
+"toxikologiaren zenbakia",
+"nora deitzen da gaixo zaudenean"
+],
+"ask_dose.voc": [
+"zenbat botika",
+"zenbat pilula",
+"dosia",
+"dosi normala",
+"zenbat parazetamol",
+"zenbat ibuprofeno",
+"botika har dezaket",
+"botika hartu behar dut",
+"zein botika hartu behar"
+],
+"ask_sick.voc": [
+"gaixo nago",
+"gripea dut",
+"sukarra dut",
+"nire umea gaixo dago",
+"zer daukat",
+"nire umeak sukarra du",
+"infekzio bat dut"
+],
+"care_numbers.intent": [
+"nori deitu behar diot gaixo nagoenean",
+"zein da guardiako medikuaren zenbakia",
+"zein da toxikologiaren zenbakia",
+"nora dei dezaket botikei buruz"
+],
+"explain.intent": [
+"azaldu berriro {topic}",
+"hitz egin berriro {topic} gaiaz"
+],
+"handwash.intent": [
+"orain eskuak garbituko ditugu",
+"garbitu eskuak nirekin",
+"eskuak garbitu behar ditut",
+"eskuak garbitzea",
+"lagundu eskuak garbitzen",
+"nola garbitzen dira eskuak"
+],
+"lesson.intent": [
+"irakatsi osasunari buruz",
+"irakatsi higieneari buruz",
+"hasi osasun-irakaslea",
+"irakatsi {topic} gaiari buruz",
+"hitz egin {topic} gaiari buruz",
+"hitz egin dezagun {topic} gaiaz",
+"{topic} ikasi nahi dut"
+],
+"medicine_question.intent": [
+"zenbat botika har dezaket",
+"zenbat pilula har ditzaket",
+"zenbat parazetamol har dezake nire umeak",
+"zein da parazetamolaren dosia",
+"zein da dosi normala",
+"botika har dezaket",
+"zein botika hartu behar dut"
+],
+"progress.intent": [
+"zer ikusi dugu osasun-irakaslearekin",
+"zer ikasi dut osasunari buruz"
+],
+"qa_antibiotics_cold.voc": [
+"antibiotikoek hotzeria sendatzen dute",
+"antibiotikoek balio dute hotzeriarako"
+],
+"qa_bacteria_virus.voc": [
+"bakterioen eta birusen arteko aldea",
+"bakterio eta birus aldea"
+],
+"qa_cold_spread.voc": [
+"hotzeria kutsakorra da",
+"hotzeria kutsatzen da"
+],
+"qa_vaccine_how.voc": [
+"nola funtzionatzen du txerto batek",
+"nola funtzionatzen dute txertoek",
+"zer egiten du txerto batek"
+],
+"qa_wash_long.voc": [
+"zenbat denboran garbitu behar dira eskuak",
+"zenbat denboran garbitu eskuak"
+],
+"sick_question.intent": [
+"gaixo nago",
+"gripea dut",
+"sukarra dut",
+"nire umea gaixo dago",
+"zer daukat",
+"nire umeak sukarra du"
+],
+"subject.voc": [
+"osasuna",
+"higienea",
+"osasun-irakaslea",
+"gaixotasuna eta botikak"
+],
+"topic_being_sick.voc": [
+"gaixo egotea",
+"gaixo",
+"gaixotasuna"
+],
+"topic_clean.voc": [
+"azazkalak",
+"zorriak",
+"eskuoihalak",
+"ilea"
+],
+"topic_doctor_vaccine.voc": [
+"medikua",
+"medikuarengana joan",
+"ziztadak"
+],
+"topic_first_aid.voc": [
+"lehen sorospenak",
+"tiritak",
+"erredurak",
+"zauriak"
+],
+"topic_germs.voc": [
+"bakterioak",
+"birusak",
+"bakterioak eta birusak",
+"mikrobioak"
+],
+"topic_hands.voc": [
+"eskuak garbitzea",
+"eskuak",
+"esku-higienea"
+],
+"topic_immune.voc": [
+"immunitate-sistema",
+"immunitate sistema",
+"globulu zuriak",
+"defentsak"
+],
+"topic_infections.voc": [
+"kutsatzea",
+"gaixotasun kutsakorrak",
+"hotzeria",
+"gripea",
+"gastroenteritisa",
+"barizela"
+],
+"topic_medicine.voc": [
+"botikak",
+"antibiotikoak",
+"penizilina"
+],
+"topic_medicine_safety.voc": [
+"botikak eta segurtasuna",
+"pilulak"
+],
+"topic_sneeze.voc": [
+"eztula",
+"doministikua",
+"doministiku egin",
+"eztula eta doministikua"
+],
+"topic_vaccines.voc": [
+"txertoak",
+"txertoa",
+"txertaketa"
+],
+"topic_microbes.voc": [
+"onddoak",
+"onddoa",
+"oin-onddoa",
+"erresistentzia",
+"antibiotikoekiko erresistentzia",
+"bakterio erresistenteak"
+],
+"topic_medicine_body.voc": [
+"nola funtzionatzen duten botikek",
+"bigarren mailako ondorioak",
+"prospektua",
+"botikak gorputzean"
+],
+"topic_health_info.voc": [
+"osasunari buruzko informazio fidagarria",
+"osasun-mitoak",
+"osasunari buruzko mitoak",
+"osasun-gezurrak",
+"osasun-informazioa"
+],
+"topic_chronic.voc": [
+"gaixotasun kronikoak",
+"gaixotasun kronikoa",
+"asma",
+"diabetesa",
+"1 motako diabetesa",
+"elikagai-alergia",
+"alergia"
+]
 },
-"SKILL": {"name": "Osasun-irakaslea", "description": "Higienea, mikrobioak, gaixotasuna eta botikak: eskuak garbitzeko laguna, mahukan eztul eta doministiku egitea, nola kutsatzen diren gaixotasunak, txertoak eta botikak heldu batengandik bakarrik. Inoiz ez dosirik ez diagnostikorik, beti nora deitu. Iturri daniarretan oinarritua: sundhed.dk, Sundhedsstyrelsen eta Statens Serum Institut. Itzulpen automatikoa, eta testuak oraindik ez ditu osasun-profesionalik berrikusi.", "examples": ["Orain eskuak garbituko ditugu.", "Irakatsi osasunari buruz.", "Hitz egin bakterioei eta birusei buruz.", "Nola funtzionatzen du txerto batek?", "Zenbat denboran garbitu behar dira eskuak?", "Nori deitu behar diot gaixo nagoenean?"]},
-"PANEL": {"health.title": "Osasun-irakaslea", "health.intro": "Higienea, mikrobioak, gaixotasuna eta botikak – eta haurrarekin 20–30 segundoz eskuak garbitzen dituen laguna. Irakasleak ez du inoiz botika-dosirik edo -kopururik ematen, ez du inoiz diagnostikorik egiten eta beti esaten du nora deitu: familia-medikua, guardiako medikua eta larrialdi-zenbakia, Emkayren kokapeneko herrialdearen arabera.", "health.privacy": "Irakasleak ez du inoiz norberaren gaixotasunei buruz galdetzen eta ez du osasunari buruz ezer gordetzen – zein gai ikusi diren bakarrik.", "health.not_reviewed": "Oraindik berrikusi gabe: osasun-profesionalik (medikua, erizaina, haur-erizaina edo farmazialaria) ez ditu oraindik testuak irakurri, eta itzulpen hau automatikoa da. Alfa bertsioa da: probatu haurrarekin batera eta irakurri lehenengo gida. Emkayren dendak berrikusi gabe gisa markatzen du.", "health.handwash_music": "Musika eskuak garbitzean", "health.handwash_music.hint": "Jambandak doinu bat jotzen du eskuak garbitzen dituzuen bitartean – instalatuta badago."}
+"SKILL": {
+"name": "Osasun-irakaslea",
+"description": "Higienea, mikrobioak, gaixotasuna eta botikak: eskuak garbitzeko laguna, mahukan eztul eta doministiku egitea, nola kutsatzen diren gaixotasunak, txertoak eta botikak heldu batengandik bakarrik. Inoiz ez dosirik ez diagnostikorik, beti nora deitu. Iturri daniarretan oinarritua: sundhed.dk, Sundhedsstyrelsen eta Statens Serum Institut. Itzulpen automatikoa, eta testuak oraindik ez ditu osasun-profesionalik berrikusi.",
+"examples": [
+"Orain eskuak garbituko ditugu.",
+"Irakatsi osasunari buruz.",
+"Hitz egin bakterioei eta birusei buruz.",
+"Nola funtzionatzen du txerto batek?",
+"Zenbat denboran garbitu behar dira eskuak?",
+"Nori deitu behar diot gaixo nagoenean?"
+]
+},
+"PANEL": {
+"health.title": "Osasun-irakaslea",
+"health.intro": "Higienea, mikrobioak, gaixotasuna eta botikak – eta haurrarekin 20–30 segundoz eskuak garbitzen dituen laguna. Irakasleak ez du inoiz botika-dosirik edo -kopururik ematen, ez du inoiz diagnostikorik egiten eta beti esaten du nora deitu: familia-medikua, guardiako medikua eta larrialdi-zenbakia, Emkayren kokapeneko herrialdearen arabera.",
+"health.privacy": "Irakasleak ez du inoiz norberaren gaixotasunei buruz galdetzen eta ez du osasunari buruz ezer gordetzen – zein gai ikusi diren bakarrik.",
+"health.not_reviewed": "Oraindik berrikusi gabe: osasun-profesionalik (medikua, erizaina, haur-erizaina edo farmazialaria) ez ditu oraindik testuak irakurri, eta itzulpen hau automatikoa da. Alfa bertsioa da: probatu haurrarekin batera eta irakurri lehenengo gida. Emkayren dendak berrikusi gabe gisa markatzen du.",
+"health.handwash_music": "Musika eskuak garbitzean",
+"health.handwash_music.hint": "Jambandak doinu bat jotzen du eskuak garbitzen dituzuen bitartean – instalatuta badago."
+}
 }

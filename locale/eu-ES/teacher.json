@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Gogoratu: botikak heldu batengandik bakarrik, eta botikei buruzko galderak farmaziari edo medikuari."
  ],
+ "close_medicine_body_1": [
+  "Zenbat botika hartu kutxan edo errezetan dago idatzita. Farmaziak edo medikuak erantzuten dituzte botikei buruzko galderak."
+ ],
  "close_medicine_safety_1": [
   "Zenbat botika hartu kutxan edo errezetan dago idatzita. Farmaziak edo medikuak erantzuten dituzte botikei buruzko galderak."
  ],
  "hint_being_sick": [
   "Pentsatu zer behar duen gorputzak sendatzeko."
+ ],
+ "hint_chronic": [
+  "Pentsatu zerk laguntzen dion zure lagunari."
  ],
  "hint_clean": [
   "Pentsatu non ezkuta daitezkeen mikrobioak."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Pentsatu non ezkuta daitekeen zikinkeria."
  ],
+ "hint_health_info": [
+  "Pentsatu nork idatzi duen."
+ ],
  "hint_immune": [
   "Gorputzak bere defendatzaileak ditu."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotikoek bakterioen aurka egiten dute."
  ],
+ "hint_medicine_body": [
+  "Botika batekin zalantza baduzu, galdetu medikuari edo farmazian."
+ ],
  "hint_medicine_safety": [
   "Botikak heldu batek bakarrik ematen dizkizu."
+ ],
+ "hint_microbes": [
+  "Antibiotikoek bakterioetan bakarrik funtzionatzen dute."
  ],
  "hint_sneeze": [
   "Pentsatu zer ukitzen duen eskuak gero."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "amaitu du"
  ],
+ "opt_back_pharmacy": [
+  "farmaziara eraman"
+ ],
  "opt_bacteria": [
   "bakterioa"
  ],
+ "opt_bare_feet": [
+  "oinutsik ibiltzen den lekuetan"
+ ],
  "opt_be_quiet": [
   "isilik egon behar da"
+ ],
+ "opt_body_itself": [
+  "gorputzak berak egiten du"
  ],
  "opt_broken": [
   "defentsak hautsita daude"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "berez etortzen da"
  ],
+ "opt_call_and_pen": [
+  "deitu eta adrenalina-boligrafoa erabili"
+ ],
  "opt_call_emergency": [
   "laguntza eskatzeko deitu"
  ],
  "opt_can_see": [
   "bai"
+ ],
+ "opt_change_self": [
+  "berak bakarrik aldatu"
+ ],
+ "opt_check_first": [
+  "lehenengo egiaztatu"
+ ],
+ "opt_check_food": [
+  "janaria berarekin begiratu"
  ],
  "opt_clean_plaster": [
   "ondo garbitu eta tirita bat jarri"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "gorputza defendatu"
  ],
+ "opt_doctors_page": [
+  "medikuek idatzitako orri bat"
+ ],
+ "opt_drowsy": [
+  "logura eman dezakeela"
+ ],
  "opt_eat_now": [
   "berehala jan"
  ],
  "opt_expensive": [
   "garestiak dira"
+ ],
+ "opt_extra_strong": [
+  "oso indartsua dela"
  ],
  "opt_fact": [
   "egia"
@@ -128,11 +173,20 @@
  "opt_false": [
   "gezurra"
  ],
+ "opt_finish_course": [
+  "tratamendua amaitu"
+ ],
  "opt_free": [
   "doakoak dira"
  ],
+ "opt_from_outside": [
+  "kanpotik"
+ ],
  "opt_get_grownup": [
   "heldu baten bila joan"
+ ],
+ "opt_give_anything": [
+  "edozer eman"
  ],
  "opt_go_anyway": [
   "eskolara joan hala ere"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "nola erabili esaten du"
  ],
+ "opt_in_bin": [
+  "zaborrontzira bota"
+ ],
  "opt_in_hand": [
   "eskuan"
+ ],
+ "opt_in_leaflet": [
+  "prospektuan"
  ],
  "opt_in_sleeve": [
   "mahukan"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "ez eskerrik asko esan eta heldu bati kontatu"
  ],
+ "opt_on_social": [
+  "sare sozialetan"
+ ],
  "opt_palms_enough": [
   "nahikoa dira ahurrak"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "egun osoan korrika ibili"
  ],
+ "opt_sales_page": [
+  "sendabide miragarri bat saltzen duen orria"
+ ],
+ "opt_share_now": [
+  "berehala partekatu"
+ ],
  "opt_share_ok": [
   "pilula hartu"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "etxean geratu"
  ],
+ "opt_stop_early": [
+  "orain utzi"
+ ],
+ "opt_talk_doctor": [
+  "medikuarekin hitz egin"
+ ],
  "opt_tell_grownup": [
   "heldu bati esan"
+ ],
+ "opt_the_bacteria": [
+  "bakterioak"
+ ],
+ "opt_the_person": [
+  "pertsona"
+ ],
+ "opt_through_air": [
+  "airearen bidez"
  ],
  "opt_too_small": [
   "ez, txikiegia da"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "ur epela eta heldu baten bila joan"
  ],
- "poison_emergency": [
-  "Norbait gaizki badago edo esnatzen ez bada, deitu {emergency} zenbakira orain."
- ],
- "poison_heard": [
-  "Ondo egin duzu esatea. Joan heldu baten bila berehala."
- ],
- "poison_line": [
-  "Helduak {poison} zerbitzura dei dezake: {poison_number}. Badakite zer egin."
- ],
- "poison_no_line": [
-  "Helduak medikuari dei diezaioke eta gertatutakoa kontatu."
- ],
  "progress_none": [
   "Oraindik ez dugu osasunari buruz ezer ikusi, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofiek mukiak kendu ditu. Eta orain – eskuak garbitu, ala jolasten jarraitu?"
  ],
+ "q_allergy_shock": [
+  "Zure lagunak fruitu lehorrekiko alergia du, eta pastel zati baten ondoren puztu egiten da eta ezin du ondo arnasa hartu. Zer egiten da – {emergency} zenbakira deitu eta bere adrenalina-boligrafoa erabili, ala itxaron eta ikusi?"
+ ],
  "q_antibiotics_cold": [
   "Mitoa ala egia: antibiotikoek hotzeria sendatzen dute."
+ ],
+ "q_antibiotics_more": [
+  "Egia ala gezurra: gizarte batek zenbat eta antibiotiko gehiago erabili, orduan eta bakterio erresistente gehiago daude."
  ],
  "q_ask_doctor": [
   "Medikuari galderak egin dakizkioke, ala isilik egon behar da?"
  ],
  "q_ask_who": [
   "Nork esan dezake zenbat botika hartu – farmaziak edo medikuak, ala lagun batek?"
+ ],
+ "q_asthma_sport": [
+  "Mitoa ala egia: asma duten haurrek kirola saihestu behar dute."
  ],
  "q_before_food": [
   "Ida lorategian jolasean ibili da, eta orain bazkaltzeko ordua da. Lehenengo eskuak garbitu behar ditu, ala berehala jan?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke hotzeriarekin dago. Zerk laguntzen dio gehien gorputzari – atseden hartu eta zerbait edan, ala egun osoan korrika ibili?"
  ],
+ "q_finish_course": [
+  "Madsek egun batzuk daramatza antibiotikoak hartzen eta ondo dago berriro. Tratamendua amaitu behar du medikuak esan bezala, ala orain utzi?"
+ ],
  "q_forgotten_spots": [
   "Noahk eskuen barruko aldea bakarrik garbitzen du. Erpuruak eta hatz artekoak ahaztu ditu, ala amaitu du?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Frejak buruko mina du. Bere lagunak esaten dio: «Nire pilula bat har dezakezu.» Frejak ez, eskerrik asko esan eta heldu bati kontatu behar dio, ala pilula hartu?"
  ],
+ "q_fungus_spread": [
+  "Non kutsatzen da gehien oin-onddoa – oinutsik ibiltzen den lekuetan, aldagelan adibidez, ala airearen bidez?"
+ ],
  "q_germs_see": [
   "Birus bat begiekin ikus daiteke? Ez, txikiegia da – ala bai?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "Egia ala gezurra: bakterio guztiak arriskutsuak dira."
+ ],
+ "q_insulin_from": [
+  "1 motako diabetesean, nondik dator intsulina – kanpotik, injekzioekin edo ponpa batekin, ala gorputzak berak egiten du?"
+ ],
+ "q_leaflet": [
+  "Non irakur daitezke botika baten bigarren mailako ondorioak – prospektuan ala sare sozialetan?"
  ],
  "q_lice_dirty": [
   "Egia ala gezurra: zikina bazaude bakarrik harrapatzen dira zorriak."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clarak zikinkeria du azazkalen azpian. Hatz-puntak ere garbitu behar ditu, ala nahikoa dira ahurrak?"
  ],
+ "q_old_medicine": [
+  "Zer egiten da botika zaharrekin – farmaziara eraman ala zaborrontzira bota?"
+ ],
  "q_own_towel": [
   "Gelan denek erabiltzen duten eskuoihal handi bat dago. Hobea da bakoitzarentzat eskuoihal garbi bat, ala ondo dago handia?"
+ ],
+ "q_party_food": [
+  "Jonasek esnearekiko alergia du. Festan, janaria berarekin batera begiratu behar da, ala edozer eman?"
  ],
  "q_read_package": [
   "Zergatik irakurtzen du helduak kutxa botika bat eman aurretik – nola erabili esaten duelako, ala polita delako?"
  ],
+ "q_resistant_who": [
+  "Nor bihurtzen da antibiotikoekiko erresistente – bakterioak ala pertsona?"
+ ],
+ "q_ringworm": [
+  "Mitoa ala egia: zizare batzuek eragiten dute tinea."
+ ],
+ "q_share_claim": [
+  "Emmak osasun-aholku harrigarri bat duen bideo bat ikusi du. Lehenengo leku fidagarri batean egiaztatu behar du, ala berehala partekatu?"
+ ],
  "q_sick_home": [
   "Maltek sukarra du eta gaizki dago. Etxean geratu behar du, ala eskolara joan hala ere?"
+ ],
+ "q_side_effect": [
+  "Idak uste du botika berriak bigarren mailako ondorio bat ematen diola. Zein da hurrengo urrats egokia – medikuarekin hitz egin, ala berak bakarrik aldatu hartzeko modua?"
  ],
  "q_small_cut": [
   "Sebastianek urradura txiki bat egin du belaunean. Zein da hurrengo urrats egokia – ondo garbitu eta tirita bat jarri, ala lurra barruan utzi?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "Gastroenteritisa dabilenean – eskuak urez eta xaboiz garbitu behar dira, ala nahikoa da gel hidroalkoholikoa?"
  ],
+ "q_t1_sweets": [
+  "Mitoa ala egia: 1 motako diabetesa goxoki gehiegi jateagatik dator."
+ ],
  "q_tell_grownup": [
   "Oscarrek sabeleko mina du eta gaizki dago. Heldu bati esan behar dio, ala beretzat gorde?"
+ ],
+ "q_triangle": [
+  "Zer esan nahi du botika-kutxa batean triangelu gorri batek – logura eman dezakeela, ala oso indartsua dela?"
  ],
  "q_vaccine_free": [
   "Zenbat balio dute haurren txertoek Danimarkan – doakoak dira, ala garestiak?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Nork eman diezazkizuke botikak – heldu batek, ala zuk zeuk har ditzakezu?"
+ ],
+ "q_who_wrote": [
+  "Non da hobe osasunari buruzko baieztapen bat egiaztatzea – ezer saltzen ez duten medikuek idatzitako orri batean, ala sendabide miragarri bat saltzen duen orri batean?"
  ],
  "qa_antibiotics_cold": [
   "Ez. Antibiotikoek ez dute hotzeriaren aurka egiten, hotzeria birusek eragiten dutelako. Berez pasatzen da. Hala dio sundhed.dk webgune daniarrak."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "Mukiak kendu ondoren, eskuak garbitzen dira. Horrela birusa ez da haietan geratzen."
  ],
+ "step_why_allergy_shock": [
+  "{emergency} zenbakira deitu eta adrenalina-boligrafoa erabili. Shock alergikoa oso arriskutsua da eta berehala tratatu behar da."
+ ],
  "step_why_antibiotics_cold": [
   "Mitoa. Hotzeria birusek eragiten dute, eta antibiotikoek ez dute birusen aurka egiten."
+ ],
+ "step_why_antibiotics_more": [
+  "Egia. Horregatik antibiotikoak beharrezkoa denean bakarrik erabiltzen dira."
  ],
  "step_why_ask_doctor": [
   "Medikuari beti galde dakioke zer gertatuko den, eta zergatik."
  ],
  "step_why_ask_who": [
   "Farmaziak edo medikuak. Kutxan edo errezetan ere badago."
+ ],
+ "step_why_asthma_sport": [
+  "Mitoa. Asma duten haur eta gazteek jarduera fisikoa egin behar dute beste guztiek bezala."
  ],
  "step_why_before_food": [
   "Jan aurretik eskuak garbitzen dira – batez ere kanpoan jolastu ondoren. Horrela zikinkeria eta mikrobioak ez dira janarira joaten."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Atseden hartu eta zerbait edan. Horrela gorputzak bere indarrak sendatzeko erabil ditzake."
  ],
+ "step_why_finish_course": [
+  "Tratamendua amaitu medikuak esan bezala – ondo sentitzen bazara ere."
+ ],
  "step_why_forgotten_spots": [
   "Erpuruak, hatz artekoak eta hatz-puntak askotan ahazten dira. Xaboiak leku guztietara iritsi behar du."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "Ez, eskerrik asko, eta heldu bati kontatu. Ez dira inoiz beste baten botikak hartzen."
  ],
+ "step_why_fungus_spread": [
+  "Oinutsik ibiltzen den lekuetan. Oin-onddoa azal-ezkaten bidez kutsatzen da, ez airearen bidez."
+ ],
  "step_why_germs_see": [
   "Ez. Bakterioak eta birusak txikiegiak dira ikusteko."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "Gezurra. Bakterio asko onak dira eta beti bizi dira gure barruan. Gutxi batzuek bakarrik gaixotzen gaituzte."
+ ],
+ "step_why_insulin_from": [
+  "Kanpotik. 1 motako diabetesean, gorputzak ezin du berez intsulinarik egin."
+ ],
+ "step_why_leaflet": [
+  "Botikarekin datorren prospektuan. Farmazian ere galde daiteke."
  ],
  "step_why_lice_dirty": [
   "Gezurra. Edonork izan ditzake zorriak, eta xanpu arruntak ez ditu kentzen. Zorriek ez dute zerikusirik zikinkeriarekin."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Hatz-puntak eta azazkalak ere bai. Hor ezkutatzen da zikinkeria."
  ],
+ "step_why_old_medicine": [
+  "Farmaziara eraman."
+ ],
  "step_why_own_towel": [
   "Onena bakoitzarentzat eskuoihal garbi bat da. Askok erabiltzen duten eskuoihal batek mikrobioak zabal ditzake."
+ ],
+ "step_why_party_food": [
+  "Janaria berarekin batera begiratu. Horrela ez diozu jasaten ez duen ezer ematen."
  ],
  "step_why_read_package": [
   "Botika nola erabili esaten duelako. Hori beti egiten da lehenengo."
  ],
+ "step_why_resistant_who": [
+  "Bakterioak. Bakterio erresistente bat ez du antibiotiko horrek hiltzen, eta beraz ez du haren aurka balio."
+ ],
+ "step_why_ringworm": [
+  "Mitoa. Tinea azaleko onddo-infekzio bat da – ez du zerikusirik zizareekin."
+ ],
+ "step_why_share_claim": [
+  "Lehenengo egiaztatu. Horrela ez du oker dagoen ezer zabaltzen."
+ ],
  "step_why_sick_home": [
   "Gaixo zaudenean, etxean geratzen zara ondo egon arte. Zuretzat ona da – eta besteak ez dira kutsatzen."
+ ],
+ "step_why_side_effect": [
+  "Medikuarekin hitz egin. Ez da norberak aldatzen botika hartzeko modua."
  ],
  "step_why_small_cut": [
   "Ondo garbitu eta tirita bat jarri. Horrela mikrobioak ez dira sartzen."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Ura eta xaboia. Gastroenteritisarekin, gela bakarrik ez da nahikoa."
  ],
+ "step_why_t1_sweets": [
+  "Mitoa. 1 motako diabetesean, intsulina egiten duten pankreako zelulak suntsitzen dira."
+ ],
  "step_why_tell_grownup": [
   "Heldu bati esan. Helduak zaindu dezake eta erabaki medikuari deitu behar zaion."
+ ],
+ "step_why_triangle": [
+  "Logura eman dezakeela eta erreakzioak motelago egin. Hori kontuan hartu behar da gidatu aurretik."
  ],
  "step_why_vaccine_free": [
   "Doakoak dira. Haurren txertaketa-programa haur guztiei eskaintzen zaie."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "Heldu batek. Botikak heldu batek bakarrik ematen dizkizu."
  ],
+ "step_why_who_wrote": [
+  "Ezer saltzen ez duten medikuek idatzitako orri batean – adibidez sundhed.dk-ko gaixoen eskuliburuan."
+ ],
  "subject": [
   "osasuna"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Eskerrik asko nirekin hitz egiteagatik, {name}."
+ ],
+ "talk_chronic_1": [
+  "Gaixotasun kroniko bat denbora luzez izaten den gaixotasuna da – askotan bizitza osoan. Asma da haurren gaixotasun kroniko ohikoena."
+ ],
+ "talk_chronic_2": [
+  "Asman, arnasbideak narritatuta daude eta estutu egiten dira. Horrek eztula eragiten du, batez ere gauez eta ahalegina egitean, eta batzuetan arnasa hartzeko zailtasuna. Botika normalean arnastu egiten da."
+ ],
+ "talk_chronic_3": [
+  "Asma duten haur eta gazteek jarduera fisikoa egin behar dute beste guztiek bezala."
+ ],
+ "talk_chronic_4": [
+  "1 motako diabetesean, gorputzak ezin du berez intsulinarik egin. Intsulina kanpotik ematen da, injekzioekin edo ponpa batekin, eta odoleko azukrea egunean hainbat aldiz neurtzen da."
+ ],
+ "talk_chronic_5": [
+  "Elikagai-alergiak esan nahi du gorputzak janari jakin bati erreakzionatzen diola, adibidez esneari, arrautzari, kakahueteari edo fruitu lehorrei. Haur askok gainditzen dute haztean."
+ ],
+ "talk_chronic_6": [
+  "Shock alergikoa oso arriskutsua da eta minutu gutxitan agertzen da. Deitu berehala {emergency} zenbakira, eta pertsonak adrenalina-boligrafo bat badu, erabili egin behar da."
+ ],
+ "talk_chronic_7": [
+  "Familiak eta lagunek seinaleak ezagutu behar dituzte. Lagun on batek nola lagun dezakeen galdetzen du, bestea zer ez duen jasaten gogoratzen du, eta azkar ekartzen du heldu bat zerbait gaizki badago."
  ],
  "talk_clean_1": [
   "Azazkalen azpian zikinkeria ezkuta daiteke. Horregatik, eskuak garbitzean hatz-puntak eta azazkalak ere garbitzen dira."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "Xaboia 15 eta 20 segundo artean igurzten da – abesti txiki batek irauten duen beste. Gero xaboia urberritzen da eta eskuak lehortzen dira."
  ],
+ "talk_health_info_1": [
+  "Interneten eta sare sozialetan asko dago osasunari buruz – batzuk zuzenak dira, eta beste batzuk okerrak."
+ ],
+ "talk_health_info_2": [
+  "Galdetu zeure buruari: nork idatzi du, zer daki horri buruz, eta zerbait saldu nahi dit?"
+ ],
+ "talk_health_info_3": [
+  "Patienthåndbogen, sundhed.dk webgune daniarreko gaixoen eskuliburua, medikuek egiten dute, doakoa da guztientzat eta diru publikoarekin ordaintzen da – ez du ezer saltzen."
+ ],
+ "talk_health_info_4": [
+  "Botikei buruz, prospektua eta farmazia leku onak dira erantzunak lortzeko."
+ ],
+ "talk_health_info_5": [
+  "Zerbait egia izateko onegia iruditzen bazaizu, egiaztatu leku fidagarri batean, edo galdetu mediku bati."
+ ],
  "talk_immune_1": [
   "Gorputzak bere defentsa du bakterioen eta birusen aurka. Immunitate-sistema deitzen da."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Botikak heldu batek bakarrik ematen dizkizu, eta haur txikiak iristen ez diren lekuan gordetzen dira."
  ],
+ "talk_medicine_body_1": [
+  "Botika batek denbora pixka bat behar du gorputzean eragiten hasi aurretik – eta zenbat denbora, botika batetik bestera aldatzen da."
+ ],
+ "talk_medicine_body_2": [
+  "Botikek bigarren mailako ondorioak izan ditzakete: nahi ez diren eraginak, hartzen den helburuaz gain. Botikarekin datorren prospektuan irakur daitezke."
+ ],
+ "talk_medicine_body_3": [
+  "Bigarren mailako ondorio bat duzula uste baduzu, hitz egin zure medikuarekin – eta ez aldatu zeuk botika hartzeko modua."
+ ],
+ "talk_medicine_body_4": [
+  "Botika batzuk ezin dira beste batzuekin batera hartu – ezta errezetarik gabe erosten direnekin ere. Galdetu lehenengo medikuari edo farmazian."
+ ],
+ "talk_medicine_body_5": [
+  "Kutxan triangelu gorri batek esan nahi du botikak logura eman dezakeela eta erreakzioak motelago egin. Hori kontuan hartu behar da gidatu aurretik."
+ ],
+ "talk_medicine_body_6": [
+  "Ez da inoiz beste baten botikarik edo iraungitako botikarik hartzen, eta botika zaharrak farmaziara eramaten dira."
+ ],
  "talk_medicine_safety_1": [
   "Botikek lagun dezakete gaixo zaudenean. Baina botika okerra arriskutsua izan daiteke."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Botikak haur txikiak iristen ez diren lekuan gorde behar dira."
+ ],
+ "talk_microbes_1": [
+  "Mikroorganismoak hainbat motatakoak dira: bakterioak, birusak eta onddoak. Antibiotikoek bakterioen aurka bakarrik egiten dute – ez birusen aurka."
+ ],
+ "talk_microbes_2": [
+  "Onddoek azaleko eta azazkaletako infekzioak eragin ditzakete. Oin-onddoa da ohikoena – hamar pertsonatik batek gutxi gorabehera."
+ ],
+ "talk_microbes_3": [
+  "Oin-onddoa azal-ezkata txikien bidez kutsatzen da, oinutsik ibiltzen den lekuetan. Saihesteko, dutxa ondoren behatzen artean ondo lehortu eta oinetako aireztatuak erabili."
+ ],
+ "talk_microbes_4": [
+  "Bakterioek beren geneak alda ditzakete, antibiotiko batek haietan gehiago funtziona ez dezan. Horri erresistentzia deritzo – bakterioak bihurtzen dira erresistente, ez pertsona."
+ ],
+ "talk_microbes_5": [
+  "Gizarte batek zenbat eta antibiotiko gehiago erabili, orduan eta bakterio erresistente gehiago daude. Horregatik medikuak beharrezkoa denean bakarrik ematen ditu antibiotikoak."
+ ],
+ "talk_microbes_6": [
+  "Antibiotiko-tratamendu bat hasi baduzu, amaitu egin behar da medikuak esan bezala – ondo sentitzen bazara ere."
  ],
  "talk_sneeze_1": [
   "Eztul eta doministiku egitean, tanta txikiak ateratzen dira. Haietan kutsatzen diren birusak egon daitezke."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "gaixo egotea"
  ],
+ "topic_chronic": [
+  "gaixotasun kronikoak"
+ ],
  "topic_clean": [
   "azazkalak, ilea eta eskuoihalak"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "eskuak eta eskuak garbitzea"
  ],
+ "topic_health_info": [
+  "osasunari buruzko informazio fidagarria"
+ ],
  "topic_immune": [
   "immunitate-sistema"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "botikak eta antibiotikoak"
  ],
+ "topic_medicine_body": [
+  "nola funtzionatzen duten botikek"
+ ],
  "topic_medicine_safety": [
   "botikak eta segurtasuna"
+ ],
+ "topic_microbes": [
+  "bakterioak, birusak eta onddoak"
  ],
  "topic_sneeze": [
   "eztula eta doministikua"

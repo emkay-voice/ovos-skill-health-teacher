@@ -1,0 +1,4 @@
+# medicine_body, level 3 (about 13 and up, grown-ups too): every question of the topic
+- id: level_3
+  grade: g7
+  params: {questions: [leaflet, side_effect, triangle, old_medicine]}

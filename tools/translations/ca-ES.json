@@ -25,10 +25,6 @@
 "hint_medicine_safety": "Els medicaments només te'ls dona un adult.",
 "hint_sneeze": "Pensa en què toca la mà després.",
 "hint_vaccines": "Una vacuna ensenya alguna cosa al cos.",
-"poison_emergency": "Si algú es troba malament o no es desperta, truca al {emergency} ara.",
-"poison_heard": "Molt bé que ho diguis. Ves a buscar un adult de seguida.",
-"poison_line": "L'adult pot trucar a {poison} al {poison_number}. Ells saben què cal fer.",
-"poison_no_line": "L'adult pot trucar al metge i explicar què ha passat.",
 "progress_none": "Encara no hem vist res sobre salut, {name}.",
 "progress_talked": "{name} i jo hem vist {topics}.",
 "q_after_nose": "La Sofie s'ha mocat. I ara – rentar-se les mans, o continuar jugant?",
@@ -195,100 +191,721 @@
 "wash_thumbs": "Agafa el polze i fes-lo girar.",
 "wash_title": "Rentar-se les mans",
 "wash_wet": "Les mans a l'aigua – xap, xap, xap!",
-"wash_wrists": "Al voltant del canell – molts se n'obliden."
+"wash_wrists": "Al voltant del canell – molts se n'obliden.",
+"topic_microbes": "bacteris, virus i fongs",
+"topic_medicine_body": "com funcionen els medicaments",
+"topic_health_info": "informació fiable sobre salut",
+"topic_chronic": "malalties cròniques",
+"talk_microbes_1": "Els microorganismes són de diversos tipus: bacteris, virus i fongs. Els antibiòtics només funcionen contra els bacteris, no contra els virus.",
+"talk_microbes_2": "Els fongs poden causar infeccions a la pell i a les ungles. El peu d'atleta és la més comuna: més o menys una de cada deu persones el té.",
+"talk_microbes_3": "El peu d'atleta s'encomana per petites escates de pell, allà on es va descalç. Es prevé eixugant bé entre els dits després de la dutxa i portant calçat airejat.",
+"talk_microbes_4": "Els bacteris poden canviar els seus gens perquè un antibiòtic ja no hi funcioni. Això es diu resistència: els que es tornen resistents són els bacteris, no la persona.",
+"talk_microbes_5": "Com més antibiòtics fa servir una societat, més bacteris resistents hi ha. Per això el metge només dona antibiòtics quan cal.",
+"talk_microbes_6": "Si has començat un tractament amb antibiòtics, s'ha d'acabar com va dir el metge, encara que et trobis bé.",
+"q_fungus_spread": "On s'encomana més el peu d'atleta: allà on es va descalç, com al vestidor, o per l'aire?",
+"step_why_fungus_spread": "Allà on es va descalç. El peu d'atleta s'encomana per escates de pell, no per l'aire.",
+"q_resistant_who": "Qui es torna resistent als antibiòtics: els bacteris o la persona?",
+"step_why_resistant_who": "Els bacteris. Un bacteri resistent no mor amb aquell antibiòtic, i per això ja no serveix contra ell.",
+"q_antibiotics_more": "Vertader o fals: com més antibiòtics fa servir una societat, més bacteris resistents hi ha.",
+"step_why_antibiotics_more": "Vertader. Per això els antibiòtics només es fan servir quan cal.",
+"q_finish_course": "En Mads fa uns dies que pren antibiòtics i ja es troba bé. Ha d'acabar el tractament com va dir el metge, o deixar-lo ara?",
+"step_why_finish_course": "Acabar el tractament com va dir el metge, encara que et trobis bé.",
+"hint_microbes": "Els antibiòtics només funcionen amb els bacteris.",
+"talk_medicine_body_1": "Un medicament necessita una mica de temps al cos abans de començar a fer efecte, i quant temps depèn de cada medicament.",
+"talk_medicine_body_2": "Els medicaments poden tenir efectes secundaris: efectes que no vols, a més del que busques. Pots llegir-ne al prospecte que ve amb el medicament.",
+"talk_medicine_body_3": "Si creus que tens un efecte secundari, parla amb el teu metge i no canviïs pel teu compte com prens el medicament.",
+"talk_medicine_body_4": "Alguns medicaments no es poden prendre junts amb altres, ni tan sols amb els que es compren sense recepta. Pregunta abans al metge o a la farmàcia.",
+"talk_medicine_body_5": "Un triangle vermell a la capsa vol dir que el medicament pot fer son i alentir les reaccions. Cal tenir-ho en compte abans de conduir.",
+"talk_medicine_body_6": "Mai no es prenen medicaments d'una altra persona ni caducats, i els medicaments vells es porten a la farmàcia.",
+"q_leaflet": "On es poden llegir els efectes secundaris d'un medicament: al prospecte o a les xarxes socials?",
+"step_why_leaflet": "Al prospecte que ve amb el medicament. També es pot preguntar a la farmàcia.",
+"q_side_effect": "La Ida creu que el seu medicament nou li fa un efecte secundari. Quin és el pas intel·ligent: parlar amb el metge, o canviar ella sola com el pren?",
+"step_why_side_effect": "Parlar amb el metge. No es canvia pel teu compte com es pren un medicament.",
+"q_triangle": "Què vol dir un triangle vermell a la capsa d'un medicament: que pot fer son, o que és extrafort?",
+"step_why_triangle": "Que pot fer son i alentir les reaccions. Cal tenir-ho en compte abans de conduir.",
+"q_old_medicine": "Què es fa amb els medicaments vells: portar-los a la farmàcia o llençar-los a les escombraries?",
+"step_why_old_medicine": "Portar-los a la farmàcia.",
+"hint_medicine_body": "Si tens dubtes amb un medicament, pregunta al metge o a la farmàcia.",
+"close_medicine_body_1": "Quant medicament cal prendre és a la capsa o a la recepta. La farmàcia o el metge responen preguntes sobre medicaments.",
+"talk_health_info_1": "A internet i a les xarxes socials hi ha molt sobre salut: algunes coses són certes i d'altres falses.",
+"talk_health_info_2": "Pregunta't: qui ho ha escrit, què en sap, i em vol vendre alguna cosa?",
+"talk_health_info_3": "El Patienthåndbogen, el manual de pacients del web danès sundhed.dk, el fan metges, és gratuït per a tothom i es paga amb diners públics: no ven res.",
+"talk_health_info_4": "Sobre medicaments, el prospecte i la farmàcia són bons llocs per trobar respostes.",
+"talk_health_info_5": "Si alguna cosa sona massa bé per ser veritat, comprova-ho en un lloc fiable o pregunta a un metge.",
+"q_ringworm": "Mite o realitat: la tinya la causen cucs.",
+"step_why_ringworm": "Mite. La tinya és una infecció de la pell per fongs; no té res a veure amb cucs.",
+"q_t1_sweets": "Mite o realitat: la diabetis tipus 1 ve de menjar massa llaminadures.",
+"step_why_t1_sweets": "Mite. En la diabetis tipus 1 es destrueixen les cèl·lules del pàncrees que fan la insulina.",
+"q_who_wrote": "On és millor comprovar una afirmació sobre salut: en una pàgina escrita per metges que no venen res, o en una pàgina que ven un remei miraculós?",
+"step_why_who_wrote": "En una pàgina escrita per metges que no venen res, per exemple el manual de pacients de sundhed.dk.",
+"q_share_claim": "L'Emma veu un vídeo amb un consell de salut sorprenent. L'ha de comprovar primer en un lloc fiable, o compartir-lo de seguida?",
+"step_why_share_claim": "Comprovar-lo primer. Així no escampa una cosa que és falsa.",
+"hint_health_info": "Pensa en qui ho ha escrit.",
+"talk_chronic_1": "Una malaltia crònica és una malaltia que es té molt de temps, sovint tota la vida. L'asma és la malaltia crònica més freqüent en els infants.",
+"talk_chronic_2": "En l'asma, les vies respiratòries estan irritades i s'estrenyen. Això fa tos, sobretot a la nit i en fer esforç, i de vegades dificultat per respirar. El medicament normalment s'inhala.",
+"talk_chronic_3": "Els infants i joves amb asma han de fer activitat física igual que tothom.",
+"talk_chronic_4": "En la diabetis tipus 1, el cos no pot fer insulina tot sol. La insulina es dona des de fora, amb injeccions o una bomba, i es mesura el sucre a la sang diverses vegades al dia.",
+"talk_chronic_5": "Al·lèrgia alimentària vol dir que el cos reacciona a un aliment concret, per exemple la llet, l'ou, els cacauets o la fruita seca. Molts infants la superen en créixer.",
+"talk_chronic_6": "El xoc al·lèrgic és molt perillós i arriba en pocs minuts. Truca al {emergency} de seguida i, si la persona té una ploma d'adrenalina, s'ha de fer servir.",
+"talk_chronic_7": "La família i els amics han de conèixer els senyals. Un bon amic pregunta com pot ajudar, recorda què no tolera l'altre i busca ràpid un adult si alguna cosa va malament.",
+"q_asthma_sport": "Mite o realitat: els infants amb asma han d'evitar l'esport.",
+"step_why_asthma_sport": "Mite. Els infants i joves amb asma han de fer activitat física igual que tothom.",
+"q_allergy_shock": "La teva amiga té al·lèrgia a la fruita seca i, després d'un tros de pastís, s'infla i no pot respirar bé. Què es fa: trucar al {emergency} i fer servir la seva ploma d'adrenalina, o esperar a veure?",
+"step_why_allergy_shock": "Trucar al {emergency} i fer servir la ploma d'adrenalina. El xoc al·lèrgic és molt perillós i s'ha de tractar de seguida.",
+"q_insulin_from": "En la diabetis tipus 1, d'on ve la insulina: de fora, amb injeccions o una bomba, o la fa el cos tot sol?",
+"step_why_insulin_from": "De fora. En la diabetis tipus 1, el cos no pot fer insulina tot sol.",
+"q_party_food": "En Jonas té al·lèrgia a la llet. A la festa, cal revisar el menjar amb ell, o donar-li qualsevol cosa?",
+"step_why_party_food": "Revisar el menjar amb ell. Així no li donem res que no toleri.",
+"hint_chronic": "Pensa en què ajuda el teu amic."
 },
 "O": {
-"wash_first": ["rentar-se les mans primer", "rentar-se les mans", "rentar-se", "primer rentar-se"],
-"eat_now": ["menjar de seguida", "menjar", "menjar ara"],
-"song_long": ["el que dura una cançoneta", "una cançó", "una cançoneta", "molta estona"],
-"quick_splash": ["un esquitx ràpid", "un esquitx", "ràpid", "poc"],
-"missing_spots": ["s'ha oblidat dels polzes i d'entre els dits", "s'ha oblidat", "oblidat", "els polzes"],
-"all_done": ["ja ha acabat", "acabat", "ja està"],
-"in_sleeve": ["a la màniga", "màniga", "el colze"],
-"in_hand": ["a la mà", "mà"],
-"wash_after": ["rentar-se les mans", "rentar-se"],
-"play_on": ["continuar jugant", "jugar", "continuar"],
-"stay_home": ["quedar-se a casa", "a casa", "es queda a casa"],
-"go_anyway": ["anar a l'escola igualment", "escola", "anar a l'escola"],
-"clean_towel": ["una tovallola neta per a cadascú", "una tovallola per a cadascú", "la seva tovallola", "tovallola neta"],
-"shared_towel": ["la gran ja està bé", "la gran", "la tovallola gran"],
-"true": ["vertader", "és veritat", "veritat", "sí"],
-"false": ["fals", "és fals", "mentida", "no"],
-"wash_tips": ["també les puntes dels dits", "les puntes", "les ungles"],
-"palms_enough": ["n'hi ha prou amb els palmells", "els palmells", "prou"],
-"too_small": ["no, és massa petit", "no", "massa petit", "és molt petit"],
-"can_see": ["sí", "sí que es pot"],
-"cough_hands": ["amb la tos, els esternuts i les mans", "la tos", "els esternuts", "les mans"],
-"by_itself": ["ve sol", "sol"],
-"rest_drink": ["descansar i beure alguna cosa", "descansar", "beure"],
-"run_around": ["córrer tot el dia", "córrer"],
-"tell_grownup": ["dir-ho a un adult", "un adult", "dir-ho"],
-"keep_quiet": ["guardar-s'ho", "no dir res"],
-"get_grownup": ["buscar un adult", "un adult", "buscar"],
-"try_one": ["tastar-ne una", "tastar", "menjar-ne una"],
-"never_others": ["dir no gràcies i explicar-ho a un adult", "no gràcies", "dir que no", "no"],
-"share_ok": ["prendre la pastilla", "prendre-la", "sí"],
-"a_grownup": ["un adult", "adult"],
-"myself": ["jo sol", "jo", "jo mateix"],
-"protects": ["per estar protegits", "protegits", "protegir"],
-"makes_sick": ["per posar-se malalts", "posar-se malalt", "et posa malalt"],
-"may_ask": ["es poden fer preguntes", "preguntar", "sí"],
-"be_quiet": ["cal estar callat", "callat", "no"],
-"defend": ["defensen el cos", "defensar", "lluitar"],
-"colour": ["donen color a la sang", "color"],
-"many_viruses": ["hi ha molts virus del refredat diferents", "molts diferents", "molts virus"],
-"broken": ["les defenses estan espatllades", "espatllades"],
-"virus": ["virus", "un virus"],
-"bacteria": ["bacteri", "un bacteri", "bacteris"],
-"soap_water": ["aigua i sabó", "sabó", "rentar-se"],
-"spirit_only": ["gel hidroalcohòlic", "gel", "alcohol"],
-"trains": ["entrena les defenses", "entrena", "entrenar"],
-"free": ["són gratuïtes", "gratuïtes", "gratis"],
-"expensive": ["són cares", "cares", "car"],
-"myth": ["mite", "és un mite", "fals"],
-"fact": ["realitat", "és realitat", "veritat"],
-"how_to_use": ["diu com s'ha de fer servir", "com es fa servir", "perquè ho diu"],
-"looks_nice": ["és bonica", "bonica"],
-"pharmacy_doctor": ["la farmàcia o el metge", "farmàcia", "metge"],
-"a_friend": ["un amic", "amic", "una amiga"],
-"clean_plaster": ["rentar-la bé i posar una tireta", "rentar-la", "tireta", "netejar-la"],
-"leave_dirt": ["deixar-hi la terra", "deixar-ho", "la terra"],
-"water_grownup": ["aigua tèbia i buscar un adult", "aigua", "sota l'aigua", "buscar un adult"],
-"wait_see": ["esperar a veure", "esperar"],
-"call_emergency": ["trucar per demanar ajuda", "trucar", "ambulància"],
-"just_plaster": ["només posar una tireta", "només una tireta", "tireta"]
+"wash_first": [
+"rentar-se les mans primer",
+"rentar-se les mans",
+"rentar-se",
+"primer rentar-se"
+],
+"eat_now": [
+"menjar de seguida",
+"menjar",
+"menjar ara"
+],
+"song_long": [
+"el que dura una cançoneta",
+"una cançó",
+"una cançoneta",
+"molta estona"
+],
+"quick_splash": [
+"un esquitx ràpid",
+"un esquitx",
+"ràpid",
+"poc"
+],
+"missing_spots": [
+"s'ha oblidat dels polzes i d'entre els dits",
+"s'ha oblidat",
+"oblidat",
+"els polzes"
+],
+"all_done": [
+"ja ha acabat",
+"acabat",
+"ja està"
+],
+"in_sleeve": [
+"a la màniga",
+"màniga",
+"el colze"
+],
+"in_hand": [
+"a la mà",
+"mà"
+],
+"wash_after": [
+"rentar-se les mans",
+"rentar-se"
+],
+"play_on": [
+"continuar jugant",
+"jugar",
+"continuar"
+],
+"stay_home": [
+"quedar-se a casa",
+"a casa",
+"es queda a casa"
+],
+"go_anyway": [
+"anar a l'escola igualment",
+"escola",
+"anar a l'escola"
+],
+"clean_towel": [
+"una tovallola neta per a cadascú",
+"una tovallola per a cadascú",
+"la seva tovallola",
+"tovallola neta"
+],
+"shared_towel": [
+"la gran ja està bé",
+"la gran",
+"la tovallola gran"
+],
+"true": [
+"vertader",
+"és veritat",
+"veritat",
+"sí"
+],
+"false": [
+"fals",
+"és fals",
+"mentida",
+"no"
+],
+"wash_tips": [
+"també les puntes dels dits",
+"les puntes",
+"les ungles"
+],
+"palms_enough": [
+"n'hi ha prou amb els palmells",
+"els palmells",
+"prou"
+],
+"too_small": [
+"no, és massa petit",
+"no",
+"massa petit",
+"és molt petit"
+],
+"can_see": [
+"sí",
+"sí que es pot"
+],
+"cough_hands": [
+"amb la tos, els esternuts i les mans",
+"la tos",
+"els esternuts",
+"les mans"
+],
+"by_itself": [
+"ve sol",
+"sol"
+],
+"rest_drink": [
+"descansar i beure alguna cosa",
+"descansar",
+"beure"
+],
+"run_around": [
+"córrer tot el dia",
+"córrer"
+],
+"tell_grownup": [
+"dir-ho a un adult",
+"un adult",
+"dir-ho"
+],
+"keep_quiet": [
+"guardar-s'ho",
+"no dir res"
+],
+"get_grownup": [
+"buscar un adult",
+"un adult",
+"buscar"
+],
+"try_one": [
+"tastar-ne una",
+"tastar",
+"menjar-ne una"
+],
+"never_others": [
+"dir no gràcies i explicar-ho a un adult",
+"no gràcies",
+"dir que no",
+"no"
+],
+"share_ok": [
+"prendre la pastilla",
+"prendre-la",
+"sí"
+],
+"a_grownup": [
+"un adult",
+"adult"
+],
+"myself": [
+"jo sol",
+"jo",
+"jo mateix"
+],
+"protects": [
+"per estar protegits",
+"protegits",
+"protegir"
+],
+"makes_sick": [
+"per posar-se malalts",
+"posar-se malalt",
+"et posa malalt"
+],
+"may_ask": [
+"es poden fer preguntes",
+"preguntar",
+"sí"
+],
+"be_quiet": [
+"cal estar callat",
+"callat",
+"no"
+],
+"defend": [
+"defensen el cos",
+"defensar",
+"lluitar"
+],
+"colour": [
+"donen color a la sang",
+"color"
+],
+"many_viruses": [
+"hi ha molts virus del refredat diferents",
+"molts diferents",
+"molts virus"
+],
+"broken": [
+"les defenses estan espatllades",
+"espatllades"
+],
+"virus": [
+"virus",
+"un virus"
+],
+"bacteria": [
+"bacteri",
+"un bacteri",
+"bacteris"
+],
+"soap_water": [
+"aigua i sabó",
+"sabó",
+"rentar-se"
+],
+"spirit_only": [
+"gel hidroalcohòlic",
+"gel",
+"alcohol"
+],
+"trains": [
+"entrena les defenses",
+"entrena",
+"entrenar"
+],
+"free": [
+"són gratuïtes",
+"gratuïtes",
+"gratis"
+],
+"expensive": [
+"són cares",
+"cares",
+"car"
+],
+"myth": [
+"mite",
+"és un mite",
+"fals"
+],
+"fact": [
+"realitat",
+"és realitat",
+"veritat"
+],
+"how_to_use": [
+"diu com s'ha de fer servir",
+"com es fa servir",
+"perquè ho diu"
+],
+"looks_nice": [
+"és bonica",
+"bonica"
+],
+"pharmacy_doctor": [
+"la farmàcia o el metge",
+"farmàcia",
+"metge"
+],
+"a_friend": [
+"un amic",
+"amic",
+"una amiga"
+],
+"clean_plaster": [
+"rentar-la bé i posar una tireta",
+"rentar-la",
+"tireta",
+"netejar-la"
+],
+"leave_dirt": [
+"deixar-hi la terra",
+"deixar-ho",
+"la terra"
+],
+"water_grownup": [
+"aigua tèbia i buscar un adult",
+"aigua",
+"sota l'aigua",
+"buscar un adult"
+],
+"wait_see": [
+"esperar a veure",
+"esperar"
+],
+"call_emergency": [
+"trucar per demanar ajuda",
+"trucar",
+"ambulància"
+],
+"just_plaster": [
+"només posar una tireta",
+"només una tireta",
+"tireta"
+],
+"bare_feet": [
+"allà on es va descalç",
+"descalç",
+"el vestidor",
+"vestidor"
+],
+"through_air": [
+"per l'aire",
+"l'aire",
+"aire"
+],
+"the_bacteria": [
+"els bacteris",
+"bacteris",
+"el bacteri"
+],
+"the_person": [
+"la persona",
+"persona",
+"el cos",
+"la gent"
+],
+"finish_course": [
+"acabar el tractament",
+"acabar-lo",
+"acabar",
+"continuar"
+],
+"stop_early": [
+"deixar-lo ara",
+"deixar-lo",
+"parar"
+],
+"in_leaflet": [
+"al prospecte",
+"el prospecte",
+"prospecte",
+"a la capsa"
+],
+"on_social": [
+"a les xarxes socials",
+"xarxes socials",
+"tiktok",
+"internet"
+],
+"talk_doctor": [
+"parlar amb el metge",
+"el metge",
+"metge",
+"preguntar al metge"
+],
+"change_self": [
+"canviar-ho ella sola",
+"ella sola",
+"canviar-ho",
+"deixar-ho ella sola"
+],
+"drowsy": [
+"que pot fer son",
+"son",
+"cansat",
+"fa son"
+],
+"extra_strong": [
+"que és extrafort",
+"extrafort",
+"fort"
+],
+"back_pharmacy": [
+"portar-los a la farmàcia",
+"farmàcia",
+"la farmàcia",
+"tornar-los"
+],
+"in_bin": [
+"llençar-los a les escombraries",
+"escombraries",
+"llençar-los",
+"a la paperera"
+],
+"doctors_page": [
+"una pàgina escrita per metges",
+"metges",
+"els metges",
+"sundhed.dk"
+],
+"sales_page": [
+"una pàgina que ven un remei miraculós",
+"remei miraculós",
+"la que ven",
+"l'anunci"
+],
+"check_first": [
+"comprovar-lo primer",
+"comprovar-lo",
+"comprovar",
+"primer comprovar"
+],
+"share_now": [
+"compartir-lo de seguida",
+"compartir-lo",
+"compartir"
+],
+"call_and_pen": [
+"trucar i fer servir la ploma d'adrenalina",
+"trucar",
+"demanar ajuda",
+"la ploma",
+"ploma d'adrenalina"
+],
+"from_outside": [
+"de fora",
+"injeccions",
+"bomba",
+"una bomba"
+],
+"body_itself": [
+"la fa el cos tot sol",
+"el cos",
+"el cos tot sol"
+],
+"check_food": [
+"revisar el menjar amb ell",
+"revisar el menjar",
+"preguntar-li",
+"amb ell"
+],
+"give_anything": [
+"donar-li qualsevol cosa",
+"qualsevol cosa",
+"donar-li alguna cosa"
+]
 },
 "V": {
-"ask_care.voc": ["número del metge de guàrdia", "a qui truco quan", "número de toxicologia", "on es truca quan estàs malalt"],
-"ask_dose.voc": ["quant medicament", "quantes pastilles", "dosi", "la dosi", "dosi normal", "quant paracetamol", "quant ibuprofèn", "puc prendre un medicament", "he de prendre un medicament", "quin medicament he de"],
-"ask_sick.voc": ["estic malalt", "tinc la grip", "tinc febre", "el meu fill està malalt", "què em passa", "el meu fill té febre", "tinc una infecció"],
-"care_numbers.intent": ["a qui truco quan estic malalt", "quin és el número del metge de guàrdia", "quin és el número de toxicologia", "on puc trucar per un medicament"],
-"explain.intent": ["explica una altra vegada {topic}", "torna'm a parlar de {topic}"],
-"handwash.intent": ["ara ens rentem les mans", "renta't les mans amb mi", "m'he de rentar les mans", "rentar-se les mans", "ajuda'm a rentar-me les mans", "com es renten les mans"],
-"health_poison.voc": ["s'ha menjat pastilles", "s'ha menjat medicaments", "s'ha empassat pastilles", "ha begut rentaplats", "ha begut detergent", "s'ha menjat una cosa verinosa", "ha begut una cosa verinosa", "s'ha pres massa pastilles", "s'ha enverinat", "ha menjat bolets"],
-"lesson.intent": ["ensenya'm sobre salut", "ensenya'm sobre higiene", "comença el mestre de salut", "ensenya'm sobre {topic}", "parla'm de {topic}", "parlem de {topic}", "vull aprendre sobre {topic}"],
-"medicine_question.intent": ["quant medicament puc prendre", "quantes pastilles puc prendre", "quant paracetamol pot prendre el meu fill", "quina és la dosi de paracetamol", "quina és la dosi normal", "puc prendre un medicament", "quin medicament he de prendre"],
-"progress.intent": ["què hem vist amb el mestre de salut", "què he après sobre salut"],
-"qa_antibiotics_cold.voc": ["els antibiòtics curen el refredat", "funcionen els antibiòtics contra el refredat"],
-"qa_bacteria_virus.voc": ["diferència entre bacteris i virus", "diferència bacteri virus"],
-"qa_cold_spread.voc": ["el refredat s'encomana", "el refredat és contagiós"],
-"qa_vaccine_how.voc": ["com funciona una vacuna", "com funcionen les vacunes", "què fa una vacuna"],
-"qa_wash_long.voc": ["quanta estona s'han de rentar les mans", "quanta estona m'he de rentar les mans"],
-"sick_question.intent": ["estic malalt", "tinc la grip", "tinc febre", "el meu fill està malalt", "què em passa", "el meu fill té febre"],
-"subject.voc": ["salut", "higiene", "mestre de salut", "malaltia i medicaments"],
-"topic_being_sick.voc": ["estar malalt", "malalt", "malaltia"],
-"topic_clean.voc": ["ungles", "polls", "tovalloles", "cabells"],
-"topic_doctor_vaccine.voc": ["el metge", "anar al metge", "punxades"],
-"topic_first_aid.voc": ["primers auxilis", "tiretes", "cremades", "ferides"],
-"topic_germs.voc": ["bacteris", "virus", "bacteris i virus", "microbis"],
-"topic_hands.voc": ["rentar-se les mans", "mans", "higiene de mans"],
-"topic_immune.voc": ["el sistema immunitari", "sistema immunitari", "glòbuls blancs", "defenses"],
-"topic_infections.voc": ["contagi", "malalties contagioses", "refredat", "grip", "gastroenteritis", "varicel·la"],
-"topic_medicine.voc": ["medicaments", "antibiòtics", "penicil·lina"],
-"topic_medicine_safety.voc": ["medicaments i seguretat", "pastilles"],
-"topic_sneeze.voc": ["tos", "esternuts", "esternudar", "tossir i esternudar"],
-"topic_vaccines.voc": ["vacunes", "vacuna", "vacunació"]
+"ask_care.voc": [
+"número del metge de guàrdia",
+"a qui truco quan",
+"número de toxicologia",
+"on es truca quan estàs malalt"
+],
+"ask_dose.voc": [
+"quant medicament",
+"quantes pastilles",
+"dosi",
+"la dosi",
+"dosi normal",
+"quant paracetamol",
+"quant ibuprofèn",
+"puc prendre un medicament",
+"he de prendre un medicament",
+"quin medicament he de"
+],
+"ask_sick.voc": [
+"estic malalt",
+"tinc la grip",
+"tinc febre",
+"el meu fill està malalt",
+"què em passa",
+"el meu fill té febre",
+"tinc una infecció"
+],
+"care_numbers.intent": [
+"a qui truco quan estic malalt",
+"quin és el número del metge de guàrdia",
+"quin és el número de toxicologia",
+"on puc trucar per un medicament"
+],
+"explain.intent": [
+"explica una altra vegada {topic}",
+"torna'm a parlar de {topic}"
+],
+"handwash.intent": [
+"ara ens rentem les mans",
+"renta't les mans amb mi",
+"m'he de rentar les mans",
+"rentar-se les mans",
+"ajuda'm a rentar-me les mans",
+"com es renten les mans"
+],
+"lesson.intent": [
+"ensenya'm sobre salut",
+"ensenya'm sobre higiene",
+"comença el mestre de salut",
+"ensenya'm sobre {topic}",
+"parla'm de {topic}",
+"parlem de {topic}",
+"vull aprendre sobre {topic}"
+],
+"medicine_question.intent": [
+"quant medicament puc prendre",
+"quantes pastilles puc prendre",
+"quant paracetamol pot prendre el meu fill",
+"quina és la dosi de paracetamol",
+"quina és la dosi normal",
+"puc prendre un medicament",
+"quin medicament he de prendre"
+],
+"progress.intent": [
+"què hem vist amb el mestre de salut",
+"què he après sobre salut"
+],
+"qa_antibiotics_cold.voc": [
+"els antibiòtics curen el refredat",
+"funcionen els antibiòtics contra el refredat"
+],
+"qa_bacteria_virus.voc": [
+"diferència entre bacteris i virus",
+"diferència bacteri virus"
+],
+"qa_cold_spread.voc": [
+"el refredat s'encomana",
+"el refredat és contagiós"
+],
+"qa_vaccine_how.voc": [
+"com funciona una vacuna",
+"com funcionen les vacunes",
+"què fa una vacuna"
+],
+"qa_wash_long.voc": [
+"quanta estona s'han de rentar les mans",
+"quanta estona m'he de rentar les mans"
+],
+"sick_question.intent": [
+"estic malalt",
+"tinc la grip",
+"tinc febre",
+"el meu fill està malalt",
+"què em passa",
+"el meu fill té febre"
+],
+"subject.voc": [
+"salut",
+"higiene",
+"mestre de salut",
+"malaltia i medicaments"
+],
+"topic_being_sick.voc": [
+"estar malalt",
+"malalt",
+"malaltia"
+],
+"topic_clean.voc": [
+"ungles",
+"polls",
+"tovalloles",
+"cabells"
+],
+"topic_doctor_vaccine.voc": [
+"el metge",
+"anar al metge",
+"punxades"
+],
+"topic_first_aid.voc": [
+"primers auxilis",
+"tiretes",
+"cremades",
+"ferides"
+],
+"topic_germs.voc": [
+"bacteris",
+"virus",
+"bacteris i virus",
+"microbis"
+],
+"topic_hands.voc": [
+"rentar-se les mans",
+"mans",
+"higiene de mans"
+],
+"topic_immune.voc": [
+"el sistema immunitari",
+"sistema immunitari",
+"glòbuls blancs",
+"defenses"
+],
+"topic_infections.voc": [
+"contagi",
+"malalties contagioses",
+"refredat",
+"grip",
+"gastroenteritis",
+"varicel·la"
+],
+"topic_medicine.voc": [
+"medicaments",
+"antibiòtics",
+"penicil·lina"
+],
+"topic_medicine_safety.voc": [
+"medicaments i seguretat",
+"pastilles"
+],
+"topic_sneeze.voc": [
+"tos",
+"esternuts",
+"esternudar",
+"tossir i esternudar"
+],
+"topic_vaccines.voc": [
+"vacunes",
+"vacuna",
+"vacunació"
+],
+"topic_microbes.voc": [
+"fongs",
+"fong",
+"peu d'atleta",
+"resistència",
+"resistència als antibiòtics",
+"bacteris resistents"
+],
+"topic_medicine_body.voc": [
+"com funcionen els medicaments",
+"efectes secundaris",
+"el prospecte",
+"medicaments al cos"
+],
+"topic_health_info.voc": [
+"informació fiable sobre salut",
+"mites de salut",
+"mites sobre la salut",
+"notícies falses de salut",
+"informació de salut"
+],
+"topic_chronic.voc": [
+"malalties cròniques",
+"malaltia crònica",
+"asma",
+"diabetis",
+"diabetis tipus 1",
+"al·lèrgia alimentària",
+"al·lèrgia"
+]
 },
-"SKILL": {"name": "Mestre de salut", "description": "Higiene, microbis, malaltia i medicaments: un company per rentar-se les mans, tossir i esternudar a la màniga, com s'encomanen les malalties, les vacunes i els medicaments només d'un adult. Mai dosis ni diagnòstics, sempre on trucar. Es basa en les fonts daneses sundhed.dk, Sundhedsstyrelsen i Statens Serum Institut. Traducció automàtica, i els textos encara no els ha revisat cap professional sanitari.", "examples": ["Ara ens rentem les mans.", "Ensenya'm sobre salut.", "Parla'm de bacteris i virus.", "Com funciona una vacuna?", "Quanta estona s'han de rentar les mans?", "A qui truco quan estic malalt?"]},
-"PANEL": {"health.title": "Mestre de salut", "health.intro": "Higiene, microbis, malaltia i medicaments – i un company que es renta les mans amb l'infant durant 20–30 segons. El mestre no dona mai dosis ni quantitats de medicaments, no fa mai diagnòstics i sempre diu on trucar: el metge de capçalera, el metge de guàrdia i el número d'emergències, segons el país de la ubicació de l'Emkay.", "health.privacy": "El mestre no pregunta mai per les malalties pròpies i no desa res sobre salut – només quins temes s'han vist.", "health.not_reviewed": "Encara no revisat: cap professional sanitari (metge, infermer, infermera pediàtrica o farmacèutic) ha llegit encara els textos, i aquesta traducció és automàtica. És una versió alfa: proveu-la juntament amb l'infant i llegiu primer la guia. La botiga de l'Emkay la marca com a no revisada.", "health.handwash_music": "Música en rentar-se les mans", "health.handwash_music.hint": "La jamband toca una melodia mentre us renteu les mans – si està instal·lada."}
+"SKILL": {
+"name": "Mestre de salut",
+"description": "Higiene, microbis, malaltia i medicaments: un company per rentar-se les mans, tossir i esternudar a la màniga, com s'encomanen les malalties, les vacunes i els medicaments només d'un adult. Mai dosis ni diagnòstics, sempre on trucar. Es basa en les fonts daneses sundhed.dk, Sundhedsstyrelsen i Statens Serum Institut. Traducció automàtica, i els textos encara no els ha revisat cap professional sanitari.",
+"examples": [
+"Ara ens rentem les mans.",
+"Ensenya'm sobre salut.",
+"Parla'm de bacteris i virus.",
+"Com funciona una vacuna?",
+"Quanta estona s'han de rentar les mans?",
+"A qui truco quan estic malalt?"
+]
+},
+"PANEL": {
+"health.title": "Mestre de salut",
+"health.intro": "Higiene, microbis, malaltia i medicaments – i un company que es renta les mans amb l'infant durant 20–30 segons. El mestre no dona mai dosis ni quantitats de medicaments, no fa mai diagnòstics i sempre diu on trucar: el metge de capçalera, el metge de guàrdia i el número d'emergències, segons el país de la ubicació de l'Emkay.",
+"health.privacy": "El mestre no pregunta mai per les malalties pròpies i no desa res sobre salut – només quins temes s'han vist.",
+"health.not_reviewed": "Encara no revisat: cap professional sanitari (metge, infermer, infermera pediàtrica o farmacèutic) ha llegit encara els textos, i aquesta traducció és automàtica. És una versió alfa: proveu-la juntament amb l'infant i llegiu primer la guia. La botiga de l'Emkay la marca com a no revisada.",
+"health.handwash_music": "Música en rentar-se les mans",
+"health.handwash_music.hint": "La jamband toca una melodia mentre us renteu les mans – si està instal·lada."
+}
 }

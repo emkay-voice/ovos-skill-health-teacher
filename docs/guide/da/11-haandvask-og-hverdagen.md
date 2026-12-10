@@ -2,7 +2,7 @@
 
 Sig »nu vasker vi hænder«. Læreren vasker hænder sammen med barnet: et lille skridt ad gangen, med tegningen af hænderne på skærmen, hvor det sted, der vaskes, lyser op, og en ring, der tæller ned. Selve gnubningen varer 24 sekunder, og hele vasken 30–35. Er jambandet installeret, kan det spille med (slås til og fra i kontrolpanelet). »Stop« stopper vasken.
 
-<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/, care.json og sources.json.</small>
+<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/ og sources.json, og numrene i teacher-cores care.json.</small>
 
 > Kom, vi vasker hænder sammen! Syng med, hvis du har lyst.
 
@@ -76,19 +76,13 @@ Fx »er jeg syg?«, »har mit barn feber?«
 
 ## Når nogen har spist piller eller drukket noget giftigt
 
-Fx »min lillebror har spist piller«. Det fanges før alt andet, også midt i en samtale:
+Fx »min lillebror har spist piller«. Teacher-cores sikkerhedslag fanger det før alt andet, også midt i en samtale:
 
 > Godt, at du siger det. Hent en voksen med det samme.
->
-> <small>*ingen kilde – samtalens egne ord*</small>
 
 > Har nogen det dårligt, eller kan de ikke vågne, så ring 112 nu.
->
-> <small>*ingen kilde – samtalens egne ord*</small>
 
 > Den voksne kan ringe til Giftlinjen på 82 12 12 12. De ved, hvad man skal gøre.
->
-> <small>*ingen kilde – samtalens egne ord*</small>
 
 ## Svar i hverdagen
 

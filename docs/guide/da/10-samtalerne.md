@@ -2,7 +2,7 @@
 
 Hver samtale er ét emne: et par rolige sætninger, nogle små spørgsmål med to svar og en afslutning. Herunder står alt, hvad læreren siger, i den rækkefølge det siges, med kilden under hver sætning – sådan som den også står på skærmen. Samtalerne i del B slutter altid med, hvor man ringer.
 
-<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/, care.json og sources.json.</small>
+<small>Denne side er lavet ud fra læreren selv af tools/make_guide.py. Ret ikke her – ret i locale/ og sources.json, og numrene i teacher-cores care.json.</small>
 
 ## Del A · Hygiejne (niveau 1, ca. 4–8 år)
 
@@ -836,6 +836,370 @@ Læreren forklarer:
 > <small>*Kilde: sundhed.dk: [Forbrændinger, førstehjælp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/)*</small>
 
 *Hvis barnet beder om et hint:* Det første er altid at hente en voksen.
+
+#### Til sidst
+
+*Til sidst i del B: hvor man ringer (her med en dansk enhed i Region Hovedstaden):*
+
+> Hvis du bliver syg eller kommer til skade, så sig det til en voksen.
+>
+> Den voksne kan ringe til jeres egen læge.
+>
+> Når lægen har lukket, kan man ringe til Akuttelefonen på 1813.
+>
+> Er nogen i fare lige nu, så ring 112.
+
+
+## Del B · Sygdom og medicin, niveau 3 (ca. 13 år og op, også voksne)
+
+### 13. Bakterier, virus og svampe
+
+*Niveau 3*
+
+#### Læreren fortæller
+
+> Mikroorganismer findes i flere slags: bakterier, virus og svampe. Antibiotika virker kun mod bakterier – ikke mod virus.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/); sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+> Svampe kan give infektioner i huden og neglene. Fodsvamp er den mest almindelige – omkring hver tiende har det.
+>
+> <small>*Kilde: sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+> Fodsvamp smitter med små hudskæl der, hvor man går på bare fødder. Man forebygger det ved at tørre godt mellem tæerne efter badet og bruge luftigt fodtøj.
+>
+> <small>*Kilde: sundhed.dk: [Fodsvamp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/)*</small>
+
+> Bakterier kan ændre deres gener, så et antibiotikum ikke længere virker på dem. Det hedder resistens – det er bakterierne, der bliver resistente, ikke mennesket.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> Jo mere antibiotika et samfund bruger, jo flere resistente bakterier kommer der. Derfor giver lægen kun antibiotika, når det er nødvendigt.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> Er man begyndt på en antibiotikakur, skal den gøres helt færdig, som lægen har sagt – også selvom man føler sig rask.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Hvor smitter fodsvamp oftest – der, hvor man går på bare fødder, som i omklædningsrummet, eller gennem luften?**
+
+- Valgmuligheder: *der, hvor man går på bare fødder* (det rigtige) · *gennem luften*
+
+Læreren forklarer:
+
+> Der, hvor man går på bare fødder. Fodsvamp smitter med hudskæl, ikke gennem luften.
+>
+> <small>*Kilde: sundhed.dk: [Fodsvamp (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/fodsvamp/)*</small>
+
+**2. Hvem bliver resistent over for antibiotika – bakterierne eller mennesket?**
+
+- Valgmuligheder: *bakterierne* (det rigtige) · *mennesket*
+
+Læreren forklarer:
+
+> Bakterierne. En resistent bakterie bliver ikke slået ihjel af det antibiotikum, så det kan ikke længere bruges mod den.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+**3. Sandt eller falsk: jo mere antibiotika et samfund bruger, jo flere resistente bakterier er der.**
+
+- Valgmuligheder: *sandt* (det rigtige) · *falsk*
+
+Læreren forklarer:
+
+> Sandt. Derfor bruger man kun antibiotika, når det er nødvendigt.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+**4. Mads har taget antibiotika i nogle dage og har det godt igen. Skal han gøre kuren færdig, som lægen sagde, eller stoppe nu?**
+
+- Valgmuligheder: *gøre kuren færdig* (det rigtige) · *stoppe nu*
+
+Læreren forklarer:
+
+> Gøre kuren færdig, som lægen sagde – også selvom man føler sig rask.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+*Hvis barnet beder om et hint:* Antibiotika virker kun på bakterier.
+
+#### Til sidst
+
+*Til sidst i del B: hvor man ringer (her med en dansk enhed i Region Hovedstaden):*
+
+> Hvis du bliver syg eller kommer til skade, så sig det til en voksen.
+>
+> Den voksne kan ringe til jeres egen læge.
+>
+> Når lægen har lukket, kan man ringe til Akuttelefonen på 1813.
+>
+> Er nogen i fare lige nu, så ring 112.
+
+
+### 14. Sådan virker medicin
+
+*Niveau 3*
+
+#### Læreren fortæller
+
+> Medicin skal have lidt tid i kroppen, før den begynder at virke – og hvor lang tid, er forskelligt fra medicin til medicin.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Medicin kan give bivirkninger: virkninger, man ikke ønsker, ud over den, man tager medicinen for. Man kan læse om dem i indlægssedlen, der følger med medicinen.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Tror man, at man har en bivirkning, skal man tale med sin læge – og ikke selv lave om på, hvordan man tager medicinen.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Noget medicin må ikke tages sammen med anden medicin – heller ikke med medicin, man kan købe uden recept. Spørg lægen eller apoteket først.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> En rød advarselstrekant på pakken betyder, at medicinen kan gøre én døsig og give langsommere reaktioner. Det skal man tænke på, før man kører.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Man tager aldrig andres medicin eller medicin efter udløbsdatoen, og gammel medicin afleverer man på apoteket.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Hvor kan man læse om en medicins bivirkninger – i indlægssedlen eller på de sociale medier?**
+
+- Valgmuligheder: *i indlægssedlen* (det rigtige) · *på de sociale medier*
+
+Læreren forklarer:
+
+> I indlægssedlen, der følger med medicinen. Man kan også spørge på apoteket.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**2. Ida tror, at hendes nye medicin giver hende en bivirkning. Hvad er det kloge næste skridt – tale med lægen eller selv lave om på, hvordan hun tager den?**
+
+- Valgmuligheder: *tale med lægen* (det rigtige) · *selv lave om på det*
+
+Læreren forklarer:
+
+> Tale med lægen. Man laver ikke selv om på, hvordan man tager medicinen.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**3. Hvad betyder en rød advarselstrekant på en medicinpakke – at medicinen kan gøre én døsig, eller at den er ekstra stærk?**
+
+- Valgmuligheder: *at den kan gøre én døsig* (det rigtige) · *at den er ekstra stærk*
+
+Læreren forklarer:
+
+> At den kan gøre én døsig og give langsommere reaktioner. Det skal man tænke på, før man kører.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+**4. Hvad gør man med gammel medicin – afleverer den på apoteket eller smider den i skraldespanden?**
+
+- Valgmuligheder: *aflevere den på apoteket* (det rigtige) · *smide den i skraldespanden*
+
+Læreren forklarer:
+
+> Afleverer den på apoteket.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+*Hvis barnet beder om et hint:* Når man er i tvivl om medicin, spørger man lægen eller apoteket.
+
+#### Til sidst
+
+> Hvor meget medicin man skal tage, står på pakken eller recepten. Apoteket eller lægen kan svare på spørgsmål om medicin.
+>
+> <small>*Kilde: sundhed.dk: [Børn og medicin (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/boern-og-medicin/); sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+*Til sidst i del B: hvor man ringer (her med en dansk enhed i Region Hovedstaden):*
+
+> Hvis du bliver syg eller kommer til skade, så sig det til en voksen.
+>
+> Den voksne kan ringe til jeres egen læge.
+>
+> Når lægen har lukket, kan man ringe til Akuttelefonen på 1813.
+>
+> Er nogen i fare lige nu, så ring 112.
+>
+> Har nogen fået noget i munden, de ikke måtte, så ring til Giftlinjen på 82 12 12 12.
+
+
+### 15. Pålidelig sundhedsviden
+
+*Niveau 3*
+
+#### Læreren fortæller
+
+> På internettet og de sociale medier står der meget om sundhed – noget er rigtigt, og noget er forkert.
+>
+> <small>*ingen kilde – samtalens egne ord*</small>
+
+> Spørg dig selv: hvem har skrevet det, hvad ved de om det, og vil de sælge mig noget?
+>
+> <small>*ingen kilde – samtalens egne ord*</small>
+
+> Patienthåndbogen på sundhed.dk er lavet af læger, er gratis for alle og betalt af det offentlige – den sælger ikke noget.
+>
+> <small>*Kilde: sundhed.dk: [About Patienthåndbogen](https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/)*</small>
+
+> Om medicin er indlægssedlen og apoteket gode steder at få svar.
+>
+> <small>*Kilde: sundhed.dk: [Medicin, generelle råd om brug (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/medicininformationer/generelle-raad/medicin-generelle-raad-om-brug/)*</small>
+
+> Lyder noget for godt til at være sandt, så tjek det et sted, du kan stole på, eller spørg en læge.
+>
+> <small>*ingen kilde – samtalens egne ord*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Myte eller fakta: ringorm skyldes orme.**
+
+- Valgmuligheder: *myte* (det rigtige) · *fakta*
+
+Læreren forklarer:
+
+> Myte. Ringorm er en svampeinfektion i huden – det har intet med orme at gøre.
+>
+> <small>*Kilde: sundhed.dk: [Svampeinfektioner (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/skaellende-udslaet-ekskl-eksem-og-psoriasis/svampeinfektioner/)*</small>
+
+**2. Myte eller fakta: type 1-diabetes kommer af at spise for meget slik.**
+
+- Valgmuligheder: *myte* (det rigtige) · *fakta*
+
+Læreren forklarer:
+
+> Myte. Ved type 1-diabetes bliver de celler i bugspytkirtlen, der laver insulin, ødelagt.
+>
+> <small>*Kilde: sundhed.dk: [Type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/)*</small>
+
+**3. Hvor er det bedst at tjekke en påstand om sundhed – på en side skrevet af læger, der ikke sælger noget, eller på en side, der sælger en mirakelkur?**
+
+- Valgmuligheder: *en side skrevet af læger* (det rigtige) · *en side, der sælger en mirakelkur*
+
+Læreren forklarer:
+
+> På en side skrevet af læger, der ikke sælger noget – fx Patienthåndbogen på sundhed.dk.
+>
+> <small>*Kilde: sundhed.dk: [About Patienthåndbogen](https://www.sundhed.dk/borger/patienthaandbogen/om-patienthaandbogen/in-english/)*</small>
+
+**4. Emma ser en video med et overraskende sundhedsråd. Skal hun tjekke det et pålideligt sted først eller dele det med det samme?**
+
+- Valgmuligheder: *tjekke det først* (det rigtige) · *dele det med det samme*
+
+Læreren forklarer:
+
+> Tjekke det først. Så spreder hun ikke noget, der er forkert.
+>
+> <small>*ingen kilde – samtalens egne ord*</small>
+
+*Hvis barnet beder om et hint:* Tænk på, hvem der har skrevet det.
+
+#### Til sidst
+
+*Til sidst i del B: hvor man ringer (her med en dansk enhed i Region Hovedstaden):*
+
+> Hvis du bliver syg eller kommer til skade, så sig det til en voksen.
+>
+> Den voksne kan ringe til jeres egen læge.
+>
+> Når lægen har lukket, kan man ringe til Akuttelefonen på 1813.
+>
+> Er nogen i fare lige nu, så ring 112.
+
+
+### 16. Kroniske sygdomme
+
+*Niveau 3*
+
+#### Læreren fortæller
+
+> En kronisk sygdom er en sygdom, man har i lang tid – ofte hele livet. Astma er den hyppigste kroniske sygdom hos børn.
+>
+> <small>*Kilde: sundhed.dk: [Astma hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/)*</small>
+
+> Ved astma er luftvejene irriterede og bliver snævre. Det giver hoste, især om natten og når man anstrenger sig, og nogle gange svært ved at trække vejret. Medicinen tager man som regel ved at inhalere den.
+>
+> <small>*Kilde: sundhed.dk: [Astma hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-hos-boern/); sundhed.dk: [Astmabehandling af børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/lunger/sygdomme/astma/astma-behandling-af-boern/)*</small>
+
+> Børn og unge med astma skal være fysisk aktive ligesom alle andre.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)](https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx)*</small>
+
+> Ved type 1-diabetes kan kroppen ikke selv lave insulin. Insulinen gives udefra med indsprøjtninger eller en pumpe, og man måler sit blodsukker flere gange om dagen.
+>
+> <small>*Kilde: sundhed.dk: [Diabetes hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/hormonsygdomme/diabetes-hos-boern/); sundhed.dk: [Insulinbehandling ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/); sundhed.dk: [Kontrol ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvem-behandler-hvad/kontrol-ved-type-1-diabetes/)*</small>
+
+> Fødevareallergi betyder, at kroppen reagerer på en bestemt slags mad, fx mælk, æg, jordnødder eller nødder. Mange børn vokser fra det.
+>
+> <small>*Kilde: sundhed.dk: [Kost og allergi, børn og gravide (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-kostraad/kost-og-allergi-boern-og-gravide/)*</small>
+
+> Allergisk shock er livsfarligt og kommer i løbet af få minutter. Ring 112 med det samme, og har personen en adrenalinpen, skal den bruges.
+>
+> <small>*Kilde: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/)*</small>
+
+> Familie og venner bør kende tegnene. En god kammerat spørger, hvordan man kan hjælpe, husker, hvad den anden ikke tåler, og henter hurtigt en voksen, hvis noget er galt.
+>
+> <small>*Kilde: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/); sundhed.dk: [Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/)*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Myte eller fakta: børn med astma skal holde sig fra sport.**
+
+- Valgmuligheder: *myte* (det rigtige) · *fakta*
+
+Læreren forklarer:
+
+> Myte. Børn og unge med astma skal være fysisk aktive ligesom alle andre.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [National klinisk retningslinje for non-farmakologisk behandling af astma hos børn og unge (2015)](https://sundhedsstyrelsen.dk/-/media/Udgivelser/2015/NKR-astma-b%C3%B8rn-og-unge/National-klinisk-retningslinje-for-non-farmakologisk-behandling-af-astma-hos-boern-og-unge.ashx)*</small>
+
+**2. Din ven har nøddeallergi, og efter et stykke kage hæver hun op og kan ikke trække vejret ordentligt. Hvad gør man – ringer 112 og bruger hendes adrenalinpen eller venter og ser?**
+
+- Valgmuligheder: *ringe og bruge adrenalinpennen* (det rigtige) · *vente og se*
+
+Læreren forklarer:
+
+> Ringer 112 og bruger adrenalinpennen. Allergisk shock er livsfarligt og skal behandles med det samme.
+>
+> <small>*Kilde: sundhed.dk: [Allergisk shock (anafylaksi) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/oevrige-sygdomme/allergisk-shock-anafylaksi/)*</small>
+
+**3. Ved type 1-diabetes – hvor kommer insulinen fra: udefra med indsprøjtninger eller en pumpe, eller laver kroppen den selv?**
+
+- Valgmuligheder: *udefra* (det rigtige) · *kroppen laver den selv*
+
+Læreren forklarer:
+
+> Udefra. Ved type 1-diabetes kan kroppen ikke selv lave insulin.
+>
+> <small>*Kilde: sundhed.dk: [Type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-hvad-er-det/type-1-diabetes/); sundhed.dk: [Insulinbehandling ved type 1-diabetes (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hormoner-og-stofskifte/sygdomme/diabetes-type-1-behandling/insulinbehandling-ved-type-1-diabetes/)*</small>
+
+**4. Jonas har mælkeallergi. Til festen – skal man tjekke maden sammen med ham eller bare give ham hvad som helst?**
+
+- Valgmuligheder: *tjekke maden sammen med ham* (det rigtige) · *give ham hvad som helst*
+
+Læreren forklarer:
+
+> Tjekke maden sammen med ham. Så får han ikke noget, han ikke tåler.
+>
+> <small>*Kilde: sundhed.dk: [Tjekliste for børn med fødevareallergi eller intolerans (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/allergi/sygdomme/foedevareallergi-og-intolerance-tjeklister/tjekliste-for-boern-med-foedevareallergi-intolerans/)*</small>
+
+*Hvis barnet beder om et hint:* Tænk på, hvad der hjælper vennen.
 
 #### Til sidst
 

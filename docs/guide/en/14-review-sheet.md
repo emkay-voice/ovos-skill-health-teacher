@@ -2,7 +2,7 @@
 
 One line per text. A text is reviewed when it has a health professional as reviewer (doctor, nurse, health visitor or pharmacist) and a date in review.json. Please write corrections in the comment column. The word lists the teacher listens for (.voc and .intent) are in review.json on their own.
 
-<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.</small>
+<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.</small>
 
 | Text | What is said | Source | Reviewed | Comment |
 |---|---|---|---|---|
@@ -18,42 +18,62 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `care_title` | Who to call |  | not yet | |
 | `close_hands_1` | Would you like to practise? Say "let's wash our hands", and I'll wash my hands with you. |  | not yet | |
 | `close_medicine_1` | Remember: medicine only from a grown-up, and questions about medicine to the pharmacy or the doctor. | sundhed_kids_medicine | not yet | |
+| `close_medicine_body_1` | How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine. | sundhed_kids_medicine, sundhed_medicine_advice | not yet | |
 | `close_medicine_safety_1` | How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine. | sundhed_kids_medicine | not yet | |
 | `hint_being_sick` | Think about what the body needs to get well. |  | not yet | |
+| `hint_chronic` | Think about what helps your friend. |  | not yet | |
 | `hint_clean` | Think about where bacteria can hide. |  | not yet | |
 | `hint_doctor_vaccine` | A vaccine helps look after the body. |  | not yet | |
 | `hint_first_aid` | The first thing is always to get a grown-up. |  | not yet | |
 | `hint_germs` | Bacteria and viruses are very, very small. |  | not yet | |
 | `hint_hands` | Think about where dirt can hide. |  | not yet | |
+| `hint_health_info` | Think about who wrote it. |  | not yet | |
 | `hint_immune` | The body has its own defenders. |  | not yet | |
 | `hint_infections` | Think about how it gets from one person to another. |  | not yet | |
 | `hint_medicine` | Antibiotics work on bacteria. |  | not yet | |
+| `hint_medicine_body` | When in doubt about medicine, ask the doctor or the pharmacy. |  | not yet | |
 | `hint_medicine_safety` | Medicine only comes from a grown-up. |  | not yet | |
+| `hint_microbes` | Antibiotics only work on bacteria. |  | not yet | |
 | `hint_sneeze` | Think about what your hand touches afterwards. |  | not yet | |
 | `hint_vaccines` | A vaccine teaches the body something. |  | not yet | |
 | `opt_a_friend` | a friend |  | not yet | |
 | `opt_a_grownup` | a grown-up |  | not yet | |
 | `opt_all_done` | he's done |  | not yet | |
+| `opt_back_pharmacy` | take it back to the pharmacy |  | not yet | |
 | `opt_bacteria` | bacteria |  | not yet | |
+| `opt_bare_feet` | where people walk barefoot |  | not yet | |
 | `opt_be_quiet` | keep quiet |  | not yet | |
+| `opt_body_itself` | the body makes it itself |  | not yet | |
 | `opt_broken` | the immune system is broken |  | not yet | |
 | `opt_by_itself` | it just comes by itself |  | not yet | |
+| `opt_call_and_pen` | call and use the adrenaline pen |  | not yet | |
 | `opt_call_emergency` | call for help |  | not yet | |
 | `opt_can_see` | yes |  | not yet | |
+| `opt_change_self` | change it on her own |  | not yet | |
+| `opt_check_first` | check it first |  | not yet | |
+| `opt_check_food` | check the food together with him |  | not yet | |
 | `opt_clean_plaster` | wash it clean and put a plaster on |  | not yet | |
 | `opt_clean_towel` | a clean towel each |  | not yet | |
 | `opt_colour` | give the blood its colour |  | not yet | |
 | `opt_cough_hands` | with coughs, sneezes and hands |  | not yet | |
 | `opt_defend` | defend the body |  | not yet | |
+| `opt_doctors_page` | a page written by doctors |  | not yet | |
+| `opt_drowsy` | it can make you drowsy |  | not yet | |
 | `opt_eat_now` | eat straight away |  | not yet | |
 | `opt_expensive` | they're expensive |  | not yet | |
+| `opt_extra_strong` | it's extra strong |  | not yet | |
 | `opt_fact` | fact |  | not yet | |
 | `opt_false` | false |  | not yet | |
+| `opt_finish_course` | finish the course |  | not yet | |
 | `opt_free` | they're free |  | not yet | |
+| `opt_from_outside` | from outside |  | not yet | |
 | `opt_get_grownup` | get a grown-up |  | not yet | |
+| `opt_give_anything` | just give him anything |  | not yet | |
 | `opt_go_anyway` | go to school anyway |  | not yet | |
 | `opt_how_to_use` | it says how to use it |  | not yet | |
+| `opt_in_bin` | throw it in the bin |  | not yet | |
 | `opt_in_hand` | into his hand |  | not yet | |
+| `opt_in_leaflet` | in the package leaflet |  | not yet | |
 | `opt_in_sleeve` | into his sleeve |  | not yet | |
 | `opt_just_plaster` | just put a plaster on |  | not yet | |
 | `opt_keep_quiet` | keep it to himself |  | not yet | |
@@ -66,6 +86,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_myself` | myself |  | not yet | |
 | `opt_myth` | myth |  | not yet | |
 | `opt_never_others` | say no thank you and tell a grown-up |  | not yet | |
+| `opt_on_social` | on social media |  | not yet | |
 | `opt_palms_enough` | her palms are enough |  | not yet | |
 | `opt_pharmacy_doctor` | the pharmacy or the doctor |  | not yet | |
 | `opt_play_on` | go on playing |  | not yet | |
@@ -73,13 +94,20 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_quick_splash` | a quick splash |  | not yet | |
 | `opt_rest_drink` | rest and something to drink |  | not yet | |
 | `opt_run_around` | running around all day |  | not yet | |
+| `opt_sales_page` | a page selling a miracle cure |  | not yet | |
+| `opt_share_now` | share it straight away |  | not yet | |
 | `opt_share_ok` | take the pill |  | not yet | |
 | `opt_shared_towel` | the big one is fine |  | not yet | |
 | `opt_soap_water` | soap and water |  | not yet | |
 | `opt_song_long` | as long as a little song |  | not yet | |
 | `opt_spirit_only` | hand sanitiser |  | not yet | |
 | `opt_stay_home` | stay at home |  | not yet | |
+| `opt_stop_early` | stop now |  | not yet | |
+| `opt_talk_doctor` | talk to the doctor |  | not yet | |
 | `opt_tell_grownup` | tell a grown-up |  | not yet | |
+| `opt_the_bacteria` | the bacteria |  | not yet | |
+| `opt_the_person` | the person |  | not yet | |
+| `opt_through_air` | through the air |  | not yet | |
 | `opt_too_small` | no, it's too small |  | not yet | |
 | `opt_trains` | train the immune system |  | not yet | |
 | `opt_true` | true |  | not yet | |
@@ -90,16 +118,15 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_wash_first` | wash her hands first |  | not yet | |
 | `opt_wash_tips` | her fingertips too |  | not yet | |
 | `opt_water_grownup` | lukewarm water and get a grown-up |  | not yet | |
-| `poison_emergency` | If someone feels poorly, or won't wake up, call 999 now. |  | not yet | |
-| `poison_heard` | Good that you told me. Get a grown-up straight away. |  | not yet | |
-| `poison_line` | The grown-up can call  on . They know what to do. |  | not yet | |
-| `poison_no_line` | The grown-up can call the doctor and say what has happened. |  | not yet | |
 | `progress_none` | We haven't gone through anything about health yet, Sofie. |  | not yet | |
 | `progress_talked` | Sofie and I have gone through {topics}. |  | not yet | |
 | `q_after_nose` | Sofie has blown her nose. What now – wash her hands, or go on playing? |  | not yet | |
+| `q_allergy_shock` | Your friend has a nut allergy, and after a piece of cake she swells up and can't breathe properly. What do you do – call 999 and use her adrenaline pen, or wait and see? |  | not yet | |
 | `q_antibiotics_cold` | Myth or fact: antibiotics help against a cold. |  | not yet | |
+| `q_antibiotics_more` | True or false: the more antibiotics a society uses, the more resistant bacteria there are. |  | not yet | |
 | `q_ask_doctor` | May you ask the doctor questions, or should you keep quiet? |  | not yet | |
 | `q_ask_who` | Who can say how much medicine to take – the pharmacy or the doctor, or a friend? |  | not yet | |
+| `q_asthma_sport` | Myth or fact: children with asthma should stay away from sport. |  | not yet | |
 | `q_before_food` | Ida has been playing in the garden, and now it's dinner time. Should she wash her hands first, or eat straight away? |  | not yet | |
 | `q_big_burn` | Someone has badly burnt a large part of their arm. Do you call 999, or just put a plaster on? |  | not yet | |
 | `q_burn_water` | Asta has burnt her finger on a hot pan. What do you do – hold the finger under lukewarm running water and get a grown-up, or wait and see? |  | not yet | |
@@ -107,23 +134,35 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `q_cold_cause` | Bacteria or virus: what causes a cold? |  | not yet | |
 | `q_cold_goes` | True or false: a cold usually gets better by itself. |  | not yet | |
 | `q_cold_rest` | Lærke has a cold. What helps her body most – rest and something to drink, or running around all day? |  | not yet | |
+| `q_finish_course` | Mads has taken antibiotics for a few days and feels well again. Should he finish the course the way the doctor said, or stop now? |  | not yet | |
 | `q_forgotten_spots` | Noah only washes the insides of his hands. Has he missed his thumbs and between his fingers, or is he done? |  | not yet | |
 | `q_found_pills` | Your little brother has found a packet of pills on the table. What do you do – get a grown-up straight away, or taste one? |  | not yet | |
 | `q_friends_medicine` | Freja has a headache. Her friend says: "You can have one of my pills." Should Freja say no thank you and tell a grown-up, or take the pill? |  | not yet | |
+| `q_fungus_spread` | Where does athlete's foot spread most – where people walk barefoot, like the changing room, or through the air? |  | not yet | |
 | `q_germs_see` | Can you see a virus with your eyes? No, it's too small – or yes? |  | not yet | |
 | `q_germs_spread` | How does a cold get from one person to another – with coughs, sneezes and hands, or does it just come by itself? |  | not yet | |
 | `q_good_bacteria` | True or false: all bacteria are dangerous. |  | not yet | |
+| `q_insulin_from` | In type 1 diabetes, where does the insulin come from – from outside with injections or a pump, or does the body make it itself? |  | not yet | |
+| `q_leaflet` | Where can you read about a medicine's side effects – in the package leaflet or on social media? |  | not yet | |
 | `q_lice_dirty` | True or false: you only get lice if you're dirty. |  | not yet | |
 | `q_many_colds` | Why can you catch a cold again and again – because there are lots of different cold viruses, or because the immune system is broken? |  | not yet | |
 | `q_memory_cells` | True or false: the body can remember an illness it has had before. |  | not yet | |
 | `q_nails_dirt` | Clara has dirt under her nails. Should she wash her fingertips too, or are her palms enough? |  | not yet | |
+| `q_old_medicine` | What do you do with old medicine – take it back to the pharmacy or throw it in the bin? |  | not yet | |
 | `q_own_towel` | In the classroom there's one big towel everybody uses. Is a clean towel each better, or is the big one fine? |  | not yet | |
+| `q_party_food` | Jonas has a milk allergy. At the party, should you check the food together with him, or just give him anything? |  | not yet | |
 | `q_read_package` | Why does the grown-up read the package before you get medicine – because it says how to use it, or because it looks nice? |  | not yet | |
+| `q_resistant_who` | Who becomes resistant to antibiotics – the bacteria or the person? |  | not yet | |
+| `q_ringworm` | Myth or fact: ringworm is caused by worms. |  | not yet | |
+| `q_share_claim` | Emma sees a video with a surprising health tip. Should she check it somewhere reliable first, or share it straight away? |  | not yet | |
 | `q_sick_home` | Malte has a fever and feels poorly. Should he stay at home, or go to school anyway? |  | not yet | |
+| `q_side_effect` | Ida thinks her new medicine is giving her a side effect. What's the smart next step – talk to the doctor, or change how she takes it on her own? |  | not yet | |
 | `q_small_cut` | Sebastian has a little graze on his knee. What's the good next step – wash it clean and put a plaster on, or leave the dirt in? |  | not yet | |
 | `q_sneeze_where` | Emil is about to sneeze. Should he sneeze into his sleeve or into his hand? |  | not yet | |
 | `q_stomach_hands` | When there's a tummy bug around – should you wash your hands with soap and water, or is hand sanitiser enough? |  | not yet | |
+| `q_t1_sweets` | Myth or fact: type 1 diabetes comes from eating too many sweets. |  | not yet | |
 | `q_tell_grownup` | Oscar has a tummy ache and feels poorly. Should he tell a grown-up, or keep it to himself? |  | not yet | |
+| `q_triangle` | What does a red warning triangle on a medicine package mean – that it can make you drowsy, or that it's extra strong? |  | not yet | |
 | `q_vaccine_free` | What do the childhood vaccinations cost in Denmark – they're free, or they're expensive? |  | not yet | |
 | `q_vaccine_others` | True or false: vaccines can also protect small babies who aren't vaccinated yet. |  | not yet | |
 | `q_vaccine_train` | What does a vaccine do – train the immune system, or make you ill? |  | not yet | |
@@ -131,6 +170,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `q_wash_long` | How long should you rub in the soap – as long as a little song, or just a quick splash? |  | not yet | |
 | `q_white_cells` | What do white blood cells do – defend the body, or give the blood its colour? |  | not yet | |
 | `q_who_gives` | Who may give you medicine – a grown-up, or can you take it yourself? |  | not yet | |
+| `q_who_wrote` | Where is it best to check a health claim – on a page written by doctors who aren't selling anything, or on a page selling a miracle cure? |  | not yet | |
 | `qa_antibiotics_cold` | No. Antibiotics don't work against a cold, because a cold is caused by a virus. It gets better by itself. That's what sundhed.dk says. | sundhed_cold | not yet | |
 | `qa_bacteria_virus` | Both bacteria and viruses can make us ill, but lots of bacteria are good. Antibiotics work against bacteria, but not against viruses – so they don't help against a cold. That's what sundhed.dk says. | sundhed_antibiotics | not yet | |
 | `qa_cold_spread` | Yes. A cold spreads when you cough, sneeze and blow your nose – and a lot on hands and things. That's what sundhed.dk says. | sundhed_cold | not yet | |
@@ -144,9 +184,12 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `refer_sick` | I can't tell whether someone is ill – the doctor can. Tell a grown-up. Would you like the number? |  | not yet | |
 | `refer_sick_short` | I can't tell whether someone is ill – the doctor can. Tell a grown-up. |  | not yet | |
 | `step_why_after_nose` | After blowing your nose, you wash your hands. Then the virus doesn't stay on them. | sst_ren_rutine | not yet | |
+| `step_why_allergy_shock` | Call 999 and use the adrenaline pen. Allergic shock is life-threatening and must be treated straight away. | sundhed_anaphylaxis | not yet | |
 | `step_why_antibiotics_cold` | Myth. A cold is caused by a virus, and antibiotics don't work against viruses. | sundhed_cold, sundhed_antibiotics | not yet | |
+| `step_why_antibiotics_more` | True. That's why antibiotics are only used when they're needed. | sundhed_antibiotics | not yet | |
 | `step_why_ask_doctor` | You may always ask the doctor what's going to happen, and why. |  | not yet | |
 | `step_why_ask_who` | The pharmacy or the doctor. It's also on the package or the prescription. | sundhed_kids_medicine | not yet | |
+| `step_why_asthma_sport` | Myth. Children and young people with asthma should be physically active just like everyone else. | sst_asthma_nkr | not yet | |
 | `step_why_before_food` | Before you eat, you wash your hands – especially after playing outside. Then dirt and bacteria don't end up in the food. | sst_hygiene_handbook | not yet | |
 | `step_why_big_burn` | You call 999. A big burn needs a doctor straight away. | sundhed_burns | not yet | |
 | `step_why_burn_water` | Under lukewarm running water straight away, for a long time. And get a grown-up. | sundhed_burns | not yet | |
@@ -154,23 +197,35 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `step_why_cold_cause` | A virus. A cold is always caused by a virus. | sundhed_cold | not yet | |
 | `step_why_cold_goes` | True. A cold gets better by itself. There's no medicine that makes it shorter. | sundhed_cold | not yet | |
 | `step_why_cold_rest` | Rest and something to drink. Then the body can use its strength to get well. | sundhed_cold | not yet | |
+| `step_why_finish_course` | Finish the course the way the doctor said – even if you feel well. | sundhed_antibiotics | not yet | |
 | `step_why_forgotten_spots` | Thumbs, between the fingers and fingertips are often forgotten. The soap has to reach them all. | sst_handwash_poster | not yet | |
 | `step_why_found_pills` | Get a grown-up straight away. If he has eaten any, the grown-up calls for help. | sundhed_kids_medicine, sundhed_poison_plants | not yet | |
 | `step_why_friends_medicine` | No thank you, and tell a grown-up. You never take someone else's medicine. | sundhed_kids_medicine | not yet | |
+| `step_why_fungus_spread` | Where people walk barefoot. Athlete's foot spreads through flakes of skin, not through the air. | sundhed_athletes_foot | not yet | |
 | `step_why_germs_see` | No. Bacteria and viruses are far too small to see. | sundhed_immune | not yet | |
 | `step_why_germs_spread` | With coughs, sneezes and hands. A cold is caused by a virus that spreads. | sundhed_cold | not yet | |
 | `step_why_good_bacteria` | False. Lots of bacteria are good and live in us all the time. Only a few make us ill. | sundhed_antibiotics | not yet | |
+| `step_why_insulin_from` | From outside. In type 1 diabetes, the body can't make insulin itself. | sundhed_t1, sundhed_insulin | not yet | |
+| `step_why_leaflet` | In the package leaflet that comes with the medicine. You can also ask at the pharmacy. | sundhed_medicine_advice | not yet | |
 | `step_why_lice_dirty` | False. Anyone can get lice, and ordinary shampoo doesn't wash them out. Lice have nothing to do with being dirty. | sundhed_lice | not yet | |
 | `step_why_many_colds` | Because there are lots of different cold viruses. You become immune to one, but not to the others. | sundhed_cold | not yet | |
 | `step_why_memory_cells` | True. The body keeps memory cells, so it can fight faster next time. | sundhed_vaccination | not yet | |
 | `step_why_nails_dirt` | Fingertips and nails too. That's where dirt hides. | sst_handwash_poster, sst_hygiene_handbook | not yet | |
+| `step_why_old_medicine` | Take it back to the pharmacy. | sundhed_medicine_advice | not yet | |
 | `step_why_own_towel` | A clean towel each is best. A towel lots of people use can spread bacteria. | sst_hygiene_handbook | not yet | |
+| `step_why_party_food` | Check the food together with him. Then he doesn't get something he can't have. | sundhed_food_allergy_checklist | not yet | |
 | `step_why_read_package` | Because it says how to use the medicine. You always do that first. | sundhed_kids_medicine | not yet | |
+| `step_why_resistant_who` | The bacteria. A resistant bacterium isn't killed by that antibiotic, so it can no longer be used against it. | sundhed_antibiotics | not yet | |
+| `step_why_ringworm` | Myth. Ringworm is a fungal infection of the skin – it has nothing to do with worms. | sundhed_fungus | not yet | |
+| `step_why_share_claim` | Check it first. Then she doesn't spread something that's wrong. |  | not yet | |
 | `step_why_sick_home` | When you're ill, you stay at home until you're well again. It's good for you – and the others don't catch it. | sst_ren_rutine, sundhed_daycare_sick | not yet | |
+| `step_why_side_effect` | Talk to the doctor. You don't change how you take medicine on your own. | sundhed_medicine_advice | not yet | |
 | `step_why_small_cut` | Wash it clean and put a plaster on. Then the bacteria don't get in. | sundhed_wounds | not yet | |
 | `step_why_sneeze_where` | Into his sleeve. His hand touches all sorts of things afterwards, and the virus comes along. | sst_ren_rutine | not yet | |
 | `step_why_stomach_hands` | Soap and water. With a tummy bug, hand sanitiser alone isn't enough. | sundhed_gastro | not yet | |
+| `step_why_t1_sweets` | Myth. In type 1 diabetes, the cells in the pancreas that make insulin are destroyed. | sundhed_t1 | not yet | |
 | `step_why_tell_grownup` | Tell a grown-up. The grown-up can look after him and find out whether to call the doctor. |  | not yet | |
+| `step_why_triangle` | That it can make you drowsy and slow your reactions. Think about that before you drive. | sundhed_medicine_advice | not yet | |
 | `step_why_vaccine_free` | They're free. The childhood vaccination programme is offered to every child. | ssi_programme | not yet | |
 | `step_why_vaccine_others` | True. When the bigger ones are vaccinated, they don't pass it on to the little ones so easily. | ssi_programme | not yet | |
 | `step_why_vaccine_train` | It trains the immune system, so the body can stop the illness quickly. | sundhed_vaccination | not yet | |
@@ -178,12 +233,20 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `step_why_wash_long` | Rub the soap in for 15 to 20 seconds. A little song is a good clock. | sst_handwash_poster, sst_ren_rutine | not yet | |
 | `step_why_white_cells` | They defend the body. White blood cells fight bacteria and viruses. | sundhed_immune, sundhed_vaccination | not yet | |
 | `step_why_who_gives` | A grown-up. Medicine only comes from a grown-up. | sundhed_kids_medicine | not yet | |
+| `step_why_who_wrote` | On a page written by doctors who aren't selling anything – like the patients' handbook on sundhed.dk. | sundhed_about | not yet | |
 | `subject` | health |  | not yet | |
 | `talk_being_sick_1` | When you're ill, your body is busy getting well. It needs rest. | sundhed_cold | not yet | |
 | `talk_being_sick_2` | It's good to drink something, water for example. | sundhed_cold | not yet | |
 | `talk_being_sick_3` | When you're ill, you stay at home until you're well, so you don't pass it on. | sundhed_daycare_sick, sst_ren_rutine | not yet | |
 | `talk_being_sick_4` | And there should be a grown-up looking after you. Always tell a grown-up when you feel poorly. |  | not yet | |
 | `talk_bye` | Thank you for talking with me, Sofie. |  | not yet | |
+| `talk_chronic_1` | A chronic illness is one you have for a long time – often your whole life. Asthma is the most common chronic illness in children. | sundhed_asthma_kids | not yet | |
+| `talk_chronic_2` | In asthma, the airways are irritated and become narrow. That causes coughing, especially at night and when you exert yourself, and sometimes trouble breathing. The medicine is usually breathed in with an inhaler. | sundhed_asthma_kids, sundhed_asthma_treatment | not yet | |
+| `talk_chronic_3` | Children and young people with asthma should be physically active just like everyone else. | sst_asthma_nkr | not yet | |
+| `talk_chronic_4` | In type 1 diabetes, the body can't make insulin itself. The insulin is given from outside with injections or a pump, and you measure your blood sugar several times a day. | sundhed_t1_kids, sundhed_insulin, sundhed_t1_control | not yet | |
+| `talk_chronic_5` | Food allergy means the body reacts to a certain food, for example milk, eggs, peanuts or nuts. Many children grow out of it. | sundhed_food_allergy_kids | not yet | |
+| `talk_chronic_6` | Allergic shock is life-threatening and comes within a few minutes. Call 999 straight away, and if the person has an adrenaline pen, it should be used. | sundhed_anaphylaxis | not yet | |
+| `talk_chronic_7` | Family and friends should know the signs. A good friend asks how they can help, remembers what the other can't have, and quickly gets a grown-up if something is wrong. | sundhed_anaphylaxis, sundhed_food_allergy_checklist | not yet | |
 | `talk_clean_1` | Dirt can hide under your nails. So you wash your fingertips and nails too when you wash your hands. | sst_handwash_poster, sst_hygiene_handbook | not yet | |
 | `talk_clean_2` | Dry your hands on a clean towel. A towel lots of people use can spread bacteria from one to another. | sst_hygiene_handbook | not yet | |
 | `talk_clean_3` | And you don't share a spoon, a fork or a cup with others. | sst_hygiene_handbook | not yet | |
@@ -204,6 +267,11 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `talk_hands_2` | You wash your hands after the toilet, before you eat, after blowing your nose, after playing outside, and when your hands are dirty. | sst_ren_rutine, sst_hygiene_handbook | not yet | |
 | `talk_hands_3` | First water on your hands, then soap. Rub the soap in everywhere: your palms, the backs of your hands, between your fingers, round your thumbs, your fingertips and your wrists. | sst_handwash_poster | not yet | |
 | `talk_hands_4` | Rub the soap in for 15 to 20 seconds – as long as a little song. Then rinse the soap off well and dry your hands. | sst_handwash_poster, sst_ren_rutine | not yet | |
+| `talk_health_info_1` | There's a lot about health on the internet and social media – some of it is right, and some of it is wrong. |  | not yet | |
+| `talk_health_info_2` | Ask yourself: who wrote it, what do they know about it, and do they want to sell me something? |  | not yet | |
+| `talk_health_info_3` | Patienthåndbogen, the patients' handbook on the Danish sundhed.dk, is made by doctors, free for everyone and paid for with public money – it isn't selling anything. | sundhed_about | not yet | |
+| `talk_health_info_4` | About medicine, the package leaflet and the pharmacy are good places to get answers. | sundhed_medicine_advice | not yet | |
+| `talk_health_info_5` | If something sounds too good to be true, check it somewhere you can trust, or ask a doctor. |  | not yet | |
 | `talk_immune_1` | The body has its own defence against bacteria and viruses. It's called the immune system. | sundhed_immune | not yet | |
 | `talk_immune_2` | Your skin is like a wall that keeps bacteria out. That's why it matters to keep a cut clean. | sundhed_wounds | not yet | |
 | `talk_immune_3` | White blood cells are the body's defenders. They're made in the bone marrow and fight bacteria and viruses. | sundhed_immune, sundhed_vaccination | not yet | |
@@ -220,10 +288,22 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `talk_medicine_4` | Antibiotics are medicine against bacteria. They don't work against viruses – so not against a cold. | sundhed_antibiotics, sundhed_cold | not yet | |
 | `talk_medicine_5` | If you use antibiotics when you don't need them, bacteria can become resistant. Then the medicine stops working. | sundhed_antibiotics_children | not yet | |
 | `talk_medicine_6` | Medicine only comes from a grown-up, and it's kept where small children can't reach it. | sundhed_kids_medicine | not yet | |
+| `talk_medicine_body_1` | Medicine needs a little time in the body before it starts to work – and how long differs from medicine to medicine. | sundhed_medicine_advice | not yet | |
+| `talk_medicine_body_2` | Medicine can have side effects: effects you don't want, besides the one you take it for. You can read about them in the package leaflet that comes with the medicine. | sundhed_medicine_advice | not yet | |
+| `talk_medicine_body_3` | If you think you have a side effect, talk to your doctor – and don't change how you take the medicine on your own. | sundhed_medicine_advice | not yet | |
+| `talk_medicine_body_4` | Some medicines mustn't be taken together with others – not even with medicine you can buy without a prescription. Ask the doctor or the pharmacy first. | sundhed_medicine_advice | not yet | |
+| `talk_medicine_body_5` | A red warning triangle on the package means the medicine can make you drowsy and slow your reactions. Think about that before you drive. | sundhed_medicine_advice | not yet | |
+| `talk_medicine_body_6` | You never take someone else's medicine or medicine past its expiry date, and you take old medicine back to the pharmacy. | sundhed_medicine_advice | not yet | |
 | `talk_medicine_safety_1` | Medicine can help when you're ill. But the wrong medicine can be dangerous. | sundhed_kids_medicine | not yet | |
 | `talk_medicine_safety_2` | So you only get medicine from a grown-up – never something you find yourself. | sundhed_kids_medicine | not yet | |
 | `talk_medicine_safety_3` | You never take someone else's medicine. It's for the person the doctor gave it to. | sundhed_kids_medicine | not yet | |
 | `talk_medicine_safety_4` | Medicine has to be kept where small children can't reach it. | sundhed_kids_medicine | not yet | |
+| `talk_microbes_1` | Microbes come in several kinds: bacteria, viruses and fungi. Antibiotics only work on bacteria – not on viruses. | sundhed_antibiotics, sundhed_fungus | not yet | |
+| `talk_microbes_2` | Fungi can cause infections in the skin and nails. Athlete's foot is the most common – about one in ten people has it. | sundhed_fungus | not yet | |
+| `talk_microbes_3` | Athlete's foot spreads through tiny flakes of skin where people walk barefoot. You prevent it by drying well between your toes after a shower and wearing airy shoes. | sundhed_athletes_foot | not yet | |
+| `talk_microbes_4` | Bacteria can change their genes so that an antibiotic no longer works on them. That's called resistance – it's the bacteria that become resistant, not the person. | sundhed_antibiotics | not yet | |
+| `talk_microbes_5` | The more antibiotics a society uses, the more resistant bacteria there are. That's why doctors only give antibiotics when they're needed. | sundhed_antibiotics | not yet | |
+| `talk_microbes_6` | If you've started a course of antibiotics, finish it the way the doctor said – even if you feel well. | sundhed_antibiotics | not yet | |
 | `talk_sneeze_1` | When you cough and sneeze, tiny drops come out. They can carry viruses that spread. | sundhed_cold | not yet | |
 | `talk_sneeze_2` | So you cough and sneeze into your sleeve – not your hand. Your hand touches door handles and toys afterwards. | sst_ren_rutine | not yet | |
 | `talk_sneeze_3` | After blowing your nose, you wash your hands. | sst_ren_rutine | not yet | |
@@ -234,15 +314,19 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `talk_vaccines_3` | The programme protects against measles, mumps, rubella, whooping cough, tetanus and polio, among others. | ssi_programme | not yet | |
 | `talk_vaccines_4` | Vaccines don't only protect the person who gets them. They protect the people around them too, such as very young babies. | ssi_programme | not yet | |
 | `topic_being_sick` | being ill |  | not yet | |
+| `topic_chronic` | chronic illnesses |  | not yet | |
 | `topic_clean` | nails, hair and towels |  | not yet | |
 | `topic_doctor_vaccine` | the doctor and vaccines |  | not yet | |
 | `topic_first_aid` | small first aid |  | not yet | |
 | `topic_germs` | bacteria and viruses |  | not yet | |
 | `topic_hands` | hands and hand washing |  | not yet | |
+| `topic_health_info` | reliable health information |  | not yet | |
 | `topic_immune` | the immune system |  | not yet | |
 | `topic_infections` | how illnesses spread |  | not yet | |
 | `topic_medicine` | medicine and antibiotics |  | not yet | |
+| `topic_medicine_body` | how medicine works |  | not yet | |
 | `topic_medicine_safety` | medicine and safety |  | not yet | |
+| `topic_microbes` | bacteria, viruses and fungi |  | not yet | |
 | `topic_sneeze` | coughs and sneezes |  | not yet | |
 | `topic_unknown` | I don't know that topic. I can talk about {topics}. |  | not yet | |
 | `topic_vaccines` | how vaccines work |  | not yet | |

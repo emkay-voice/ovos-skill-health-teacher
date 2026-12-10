@@ -2,7 +2,7 @@
 
 The teacher always says where to call: your own doctor, the out-of-hours service and the emergency number – from the country (and in Denmark the region) in Emkay's location in mycroft.conf. Every number has a source and the date it was last checked. If the teacher doesn't know the country – or the location is still OVOS' default (Lawrence, Kansas) – it only says 112.
 
-<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/, care.json and sources.json.</small>
+<small>This page is made from the teacher itself by tools/make_guide.py. Don't edit it here – edit locale/ and sources.json, and the numbers in teacher-core's care.json.</small>
 
 | Country | Emergency | When the doctor is closed | Poison line |
 |---|---|---|---|

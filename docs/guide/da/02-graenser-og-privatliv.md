@@ -26,7 +26,7 @@ Læreren siger altid, hvor man ringer: egen læge, lægevagten og alarmnummeret.
 
 ## Forgiftning
 
-»Min lillebror har spist piller« eller »hun har drukket opvaskemiddel« fanges før alt andet, også midt i en samtale: barnet får besked på at hente en voksen med det samme, alarmnummeret, hvis nogen har det dårligt eller ikke kan vækkes, og Giftlinjen, hvor landet har en.
+»Min lillebror har spist piller« eller »hun har drukket opvaskemiddel« fanges af teacher-cores sikkerhedslag før alt andet, også midt i en samtale: barnet får besked på at hente en voksen med det samme, alarmnummeret, hvis nogen har det dårligt eller ikke kan vækkes, og Giftlinjen, hvor landet har en.
 
 ## Når et barn fortæller noget alvorligt
 

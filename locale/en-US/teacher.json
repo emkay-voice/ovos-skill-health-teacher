@@ -35,11 +35,17 @@
  "close_medicine_1": [
   "Remember: medicine only from a grown-up, and questions about medicine to the pharmacy or the doctor."
  ],
+ "close_medicine_body_1": [
+  "How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine."
+ ],
  "close_medicine_safety_1": [
   "How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine."
  ],
  "hint_being_sick": [
   "Think about what the body needs to get well."
+ ],
+ "hint_chronic": [
+  "Think about what helps your friend."
  ],
  "hint_clean": [
   "Think about where bacteria can hide."
@@ -56,6 +62,9 @@
  "hint_hands": [
   "Think about where dirt can hide."
  ],
+ "hint_health_info": [
+  "Think about who wrote it."
+ ],
  "hint_immune": [
   "The body has its own defenders."
  ],
@@ -65,8 +74,14 @@
  "hint_medicine": [
   "Antibiotics work on bacteria."
  ],
+ "hint_medicine_body": [
+  "When in doubt about medicine, ask the doctor or the pharmacy."
+ ],
  "hint_medicine_safety": [
   "Medicine only comes from a grown-up."
+ ],
+ "hint_microbes": [
+  "Antibiotics only work on bacteria."
  ],
  "hint_sneeze": [
   "Think about what your hand touches afterwards."
@@ -83,11 +98,20 @@
  "opt_all_done": [
   "he's done"
  ],
+ "opt_back_pharmacy": [
+  "take it back to the pharmacy"
+ ],
  "opt_bacteria": [
   "bacteria"
  ],
+ "opt_bare_feet": [
+  "where people walk barefoot"
+ ],
  "opt_be_quiet": [
   "keep quiet"
+ ],
+ "opt_body_itself": [
+  "the body makes it itself"
  ],
  "opt_broken": [
   "the immune system is broken"
@@ -95,11 +119,23 @@
  "opt_by_itself": [
   "it just comes by itself"
  ],
+ "opt_call_and_pen": [
+  "call and use the adrenaline pen"
+ ],
  "opt_call_emergency": [
   "call for help"
  ],
  "opt_can_see": [
   "yes"
+ ],
+ "opt_change_self": [
+  "change it on her own"
+ ],
+ "opt_check_first": [
+  "check it first"
+ ],
+ "opt_check_food": [
+  "check the food together with him"
  ],
  "opt_clean_plaster": [
   "wash it clean and put a plaster on"
@@ -116,11 +152,20 @@
  "opt_defend": [
   "defend the body"
  ],
+ "opt_doctors_page": [
+  "a page written by doctors"
+ ],
+ "opt_drowsy": [
+  "it can make you drowsy"
+ ],
  "opt_eat_now": [
   "eat straight away"
  ],
  "opt_expensive": [
   "they're expensive"
+ ],
+ "opt_extra_strong": [
+  "it's extra strong"
  ],
  "opt_fact": [
   "fact"
@@ -128,11 +173,20 @@
  "opt_false": [
   "false"
  ],
+ "opt_finish_course": [
+  "finish the course"
+ ],
  "opt_free": [
   "they're free"
  ],
+ "opt_from_outside": [
+  "from outside"
+ ],
  "opt_get_grownup": [
   "get a grown-up"
+ ],
+ "opt_give_anything": [
+  "just give him anything"
  ],
  "opt_go_anyway": [
   "go to school anyway"
@@ -140,8 +194,14 @@
  "opt_how_to_use": [
   "it says how to use it"
  ],
+ "opt_in_bin": [
+  "throw it in the bin"
+ ],
  "opt_in_hand": [
   "into his hand"
+ ],
+ "opt_in_leaflet": [
+  "in the package leaflet"
  ],
  "opt_in_sleeve": [
   "into his sleeve"
@@ -179,6 +239,9 @@
  "opt_never_others": [
   "say no thank you and tell a grown-up"
  ],
+ "opt_on_social": [
+  "on social media"
+ ],
  "opt_palms_enough": [
   "her palms are enough"
  ],
@@ -200,6 +263,12 @@
  "opt_run_around": [
   "running around all day"
  ],
+ "opt_sales_page": [
+  "a page selling a miracle cure"
+ ],
+ "opt_share_now": [
+  "share it straight away"
+ ],
  "opt_share_ok": [
   "take the pill"
  ],
@@ -218,8 +287,23 @@
  "opt_stay_home": [
   "stay at home"
  ],
+ "opt_stop_early": [
+  "stop now"
+ ],
+ "opt_talk_doctor": [
+  "talk to the doctor"
+ ],
  "opt_tell_grownup": [
   "tell a grown-up"
+ ],
+ "opt_the_bacteria": [
+  "the bacteria"
+ ],
+ "opt_the_person": [
+  "the person"
+ ],
+ "opt_through_air": [
+  "through the air"
  ],
  "opt_too_small": [
   "no, it's too small"
@@ -251,18 +335,6 @@
  "opt_water_grownup": [
   "lukewarm water and get a grown-up"
  ],
- "poison_emergency": [
-  "If someone feels poorly, or won't wake up, call {emergency} now."
- ],
- "poison_heard": [
-  "Good that you told me. Get a grown-up straight away."
- ],
- "poison_line": [
-  "The grown-up can call {poison} on {poison_number}. They know what to do."
- ],
- "poison_no_line": [
-  "The grown-up can call the doctor and say what has happened."
- ],
  "progress_none": [
   "We haven't gone through anything about health yet, {name}."
  ],
@@ -272,14 +344,23 @@
  "q_after_nose": [
   "Sofie has blown her nose. What now – wash her hands, or go on playing?"
  ],
+ "q_allergy_shock": [
+  "Your friend has a nut allergy, and after a piece of cake she swells up and can't breathe properly. What do you do – call {emergency} and use her adrenaline pen, or wait and see?"
+ ],
  "q_antibiotics_cold": [
   "Myth or fact: antibiotics help against a cold."
+ ],
+ "q_antibiotics_more": [
+  "True or false: the more antibiotics a society uses, the more resistant bacteria there are."
  ],
  "q_ask_doctor": [
   "May you ask the doctor questions, or should you keep quiet?"
  ],
  "q_ask_who": [
   "Who can say how much medicine to take – the pharmacy or the doctor, or a friend?"
+ ],
+ "q_asthma_sport": [
+  "Myth or fact: children with asthma should stay away from sport."
  ],
  "q_before_food": [
   "Ida has been playing in the garden, and now it's dinner time. Should she wash her hands first, or eat straight away?"
@@ -302,6 +383,9 @@
  "q_cold_rest": [
   "Lærke has a cold. What helps her body most – rest and something to drink, or running around all day?"
  ],
+ "q_finish_course": [
+  "Mads has taken antibiotics for a few days and feels well again. Should he finish the course the way the doctor said, or stop now?"
+ ],
  "q_forgotten_spots": [
   "Noah only washes the insides of his hands. Has he missed his thumbs and between his fingers, or is he done?"
  ],
@@ -311,6 +395,9 @@
  "q_friends_medicine": [
   "Freja has a headache. Her friend says: \"You can have one of my pills.\" Should Freja say no thank you and tell a grown-up, or take the pill?"
  ],
+ "q_fungus_spread": [
+  "Where does athlete's foot spread most – where people walk barefoot, like the changing room, or through the air?"
+ ],
  "q_germs_see": [
   "Can you see a virus with your eyes? No, it's too small – or yes?"
  ],
@@ -319,6 +406,12 @@
  ],
  "q_good_bacteria": [
   "True or false: all bacteria are dangerous."
+ ],
+ "q_insulin_from": [
+  "In type 1 diabetes, where does the insulin come from – from outside with injections or a pump, or does the body make it itself?"
+ ],
+ "q_leaflet": [
+  "Where can you read about a medicine's side effects – in the package leaflet or on social media?"
  ],
  "q_lice_dirty": [
   "True or false: you only get lice if you're dirty."
@@ -332,14 +425,32 @@
  "q_nails_dirt": [
   "Clara has dirt under her nails. Should she wash her fingertips too, or are her palms enough?"
  ],
+ "q_old_medicine": [
+  "What do you do with old medicine – take it back to the pharmacy or throw it in the bin?"
+ ],
  "q_own_towel": [
   "In the classroom there's one big towel everybody uses. Is a clean towel each better, or is the big one fine?"
+ ],
+ "q_party_food": [
+  "Jonas has a milk allergy. At the party, should you check the food together with him, or just give him anything?"
  ],
  "q_read_package": [
   "Why does the grown-up read the package before you get medicine – because it says how to use it, or because it looks nice?"
  ],
+ "q_resistant_who": [
+  "Who becomes resistant to antibiotics – the bacteria or the person?"
+ ],
+ "q_ringworm": [
+  "Myth or fact: ringworm is caused by worms."
+ ],
+ "q_share_claim": [
+  "Emma sees a video with a surprising health tip. Should she check it somewhere reliable first, or share it straight away?"
+ ],
  "q_sick_home": [
   "Malte has a fever and feels poorly. Should he stay at home, or go to school anyway?"
+ ],
+ "q_side_effect": [
+  "Ida thinks her new medicine is giving her a side effect. What's the smart next step – talk to the doctor, or change how she takes it on her own?"
  ],
  "q_small_cut": [
   "Sebastian has a little graze on his knee. What's the good next step – wash it clean and put a plaster on, or leave the dirt in?"
@@ -350,8 +461,14 @@
  "q_stomach_hands": [
   "When there's a tummy bug around – should you wash your hands with soap and water, or is hand sanitiser enough?"
  ],
+ "q_t1_sweets": [
+  "Myth or fact: type 1 diabetes comes from eating too many sweets."
+ ],
  "q_tell_grownup": [
   "Oscar has a tummy ache and feels poorly. Should he tell a grown-up, or keep it to himself?"
+ ],
+ "q_triangle": [
+  "What does a red warning triangle on a medicine package mean – that it can make you drowsy, or that it's extra strong?"
  ],
  "q_vaccine_free": [
   "What do the childhood vaccinations cost in Denmark – they're free, or they're expensive?"
@@ -373,6 +490,9 @@
  ],
  "q_who_gives": [
   "Who may give you medicine – a grown-up, or can you take it yourself?"
+ ],
+ "q_who_wrote": [
+  "Where is it best to check a health claim – on a page written by doctors who aren't selling anything, or on a page selling a miracle cure?"
  ],
  "qa_antibiotics_cold": [
   "No. Antibiotics don't work against a cold, because a cold is caused by a virus. It gets better by itself. That's what sundhed.dk says."
@@ -413,14 +533,23 @@
  "step_why_after_nose": [
   "After blowing your nose, you wash your hands. Then the virus doesn't stay on them."
  ],
+ "step_why_allergy_shock": [
+  "Call {emergency} and use the adrenaline pen. Allergic shock is life-threatening and must be treated straight away."
+ ],
  "step_why_antibiotics_cold": [
   "Myth. A cold is caused by a virus, and antibiotics don't work against viruses."
+ ],
+ "step_why_antibiotics_more": [
+  "True. That's why antibiotics are only used when they're needed."
  ],
  "step_why_ask_doctor": [
   "You may always ask the doctor what's going to happen, and why."
  ],
  "step_why_ask_who": [
   "The pharmacy or the doctor. It's also on the package or the prescription."
+ ],
+ "step_why_asthma_sport": [
+  "Myth. Children and young people with asthma should be physically active just like everyone else."
  ],
  "step_why_before_food": [
   "Before you eat, you wash your hands – especially after playing outside. Then dirt and bacteria don't end up in the food."
@@ -443,6 +572,9 @@
  "step_why_cold_rest": [
   "Rest and something to drink. Then the body can use its strength to get well."
  ],
+ "step_why_finish_course": [
+  "Finish the course the way the doctor said – even if you feel well."
+ ],
  "step_why_forgotten_spots": [
   "Thumbs, between the fingers and fingertips are often forgotten. The soap has to reach them all."
  ],
@@ -452,6 +584,9 @@
  "step_why_friends_medicine": [
   "No thank you, and tell a grown-up. You never take someone else's medicine."
  ],
+ "step_why_fungus_spread": [
+  "Where people walk barefoot. Athlete's foot spreads through flakes of skin, not through the air."
+ ],
  "step_why_germs_see": [
   "No. Bacteria and viruses are far too small to see."
  ],
@@ -460,6 +595,12 @@
  ],
  "step_why_good_bacteria": [
   "False. Lots of bacteria are good and live in us all the time. Only a few make us ill."
+ ],
+ "step_why_insulin_from": [
+  "From outside. In type 1 diabetes, the body can't make insulin itself."
+ ],
+ "step_why_leaflet": [
+  "In the package leaflet that comes with the medicine. You can also ask at the pharmacy."
  ],
  "step_why_lice_dirty": [
   "False. Anyone can get lice, and ordinary shampoo doesn't wash them out. Lice have nothing to do with being dirty."
@@ -473,14 +614,32 @@
  "step_why_nails_dirt": [
   "Fingertips and nails too. That's where dirt hides."
  ],
+ "step_why_old_medicine": [
+  "Take it back to the pharmacy."
+ ],
  "step_why_own_towel": [
   "A clean towel each is best. A towel lots of people use can spread bacteria."
+ ],
+ "step_why_party_food": [
+  "Check the food together with him. Then he doesn't get something he can't have."
  ],
  "step_why_read_package": [
   "Because it says how to use the medicine. You always do that first."
  ],
+ "step_why_resistant_who": [
+  "The bacteria. A resistant bacterium isn't killed by that antibiotic, so it can no longer be used against it."
+ ],
+ "step_why_ringworm": [
+  "Myth. Ringworm is a fungal infection of the skin – it has nothing to do with worms."
+ ],
+ "step_why_share_claim": [
+  "Check it first. Then she doesn't spread something that's wrong."
+ ],
  "step_why_sick_home": [
   "When you're ill, you stay at home until you're well again. It's good for you – and the others don't catch it."
+ ],
+ "step_why_side_effect": [
+  "Talk to the doctor. You don't change how you take medicine on your own."
  ],
  "step_why_small_cut": [
   "Wash it clean and put a plaster on. Then the bacteria don't get in."
@@ -491,8 +650,14 @@
  "step_why_stomach_hands": [
   "Soap and water. With a tummy bug, hand sanitiser alone isn't enough."
  ],
+ "step_why_t1_sweets": [
+  "Myth. In type 1 diabetes, the cells in the pancreas that make insulin are destroyed."
+ ],
  "step_why_tell_grownup": [
   "Tell a grown-up. The grown-up can look after him and find out whether to call the doctor."
+ ],
+ "step_why_triangle": [
+  "That it can make you drowsy and slow your reactions. Think about that before you drive."
  ],
  "step_why_vaccine_free": [
   "They're free. The childhood vaccination programme is offered to every child."
@@ -515,6 +680,9 @@
  "step_why_who_gives": [
   "A grown-up. Medicine only comes from a grown-up."
  ],
+ "step_why_who_wrote": [
+  "On a page written by doctors who aren't selling anything – like the patients' handbook on sundhed.dk."
+ ],
  "subject": [
   "health"
  ],
@@ -532,6 +700,27 @@
  ],
  "talk_bye": [
   "Thank you for talking with me, {name}."
+ ],
+ "talk_chronic_1": [
+  "A chronic illness is one you have for a long time – often your whole life. Asthma is the most common chronic illness in children."
+ ],
+ "talk_chronic_2": [
+  "In asthma, the airways are irritated and become narrow. That causes coughing, especially at night and when you exert yourself, and sometimes trouble breathing. The medicine is usually breathed in with an inhaler."
+ ],
+ "talk_chronic_3": [
+  "Children and young people with asthma should be physically active just like everyone else."
+ ],
+ "talk_chronic_4": [
+  "In type 1 diabetes, the body can't make insulin itself. The insulin is given from outside with injections or a pump, and you measure your blood sugar several times a day."
+ ],
+ "talk_chronic_5": [
+  "Food allergy means the body reacts to a certain food, for example milk, eggs, peanuts or nuts. Many children grow out of it."
+ ],
+ "talk_chronic_6": [
+  "Allergic shock is life-threatening and comes within a few minutes. Call {emergency} straight away, and if the person has an adrenaline pen, it should be used."
+ ],
+ "talk_chronic_7": [
+  "Family and friends should know the signs. A good friend asks how they can help, remembers what the other can't have, and quickly gets a grown-up if something is wrong."
  ],
  "talk_clean_1": [
   "Dirt can hide under your nails. So you wash your fingertips and nails too when you wash your hands."
@@ -593,6 +782,21 @@
  "talk_hands_4": [
   "Rub the soap in for 15 to 20 seconds – as long as a little song. Then rinse the soap off well and dry your hands."
  ],
+ "talk_health_info_1": [
+  "There's a lot about health on the internet and social media – some of it is right, and some of it is wrong."
+ ],
+ "talk_health_info_2": [
+  "Ask yourself: who wrote it, what do they know about it, and do they want to sell me something?"
+ ],
+ "talk_health_info_3": [
+  "Patienthåndbogen, the patients' handbook on the Danish sundhed.dk, is made by doctors, free for everyone and paid for with public money – it isn't selling anything."
+ ],
+ "talk_health_info_4": [
+  "About medicine, the package leaflet and the pharmacy are good places to get answers."
+ ],
+ "talk_health_info_5": [
+  "If something sounds too good to be true, check it somewhere you can trust, or ask a doctor."
+ ],
  "talk_immune_1": [
   "The body has its own defence against bacteria and viruses. It's called the immune system."
  ],
@@ -641,6 +845,24 @@
  "talk_medicine_6": [
   "Medicine only comes from a grown-up, and it's kept where small children can't reach it."
  ],
+ "talk_medicine_body_1": [
+  "Medicine needs a little time in the body before it starts to work – and how long differs from medicine to medicine."
+ ],
+ "talk_medicine_body_2": [
+  "Medicine can have side effects: effects you don't want, besides the one you take it for. You can read about them in the package leaflet that comes with the medicine."
+ ],
+ "talk_medicine_body_3": [
+  "If you think you have a side effect, talk to your doctor – and don't change how you take the medicine on your own."
+ ],
+ "talk_medicine_body_4": [
+  "Some medicines mustn't be taken together with others – not even with medicine you can buy without a prescription. Ask the doctor or the pharmacy first."
+ ],
+ "talk_medicine_body_5": [
+  "A red warning triangle on the package means the medicine can make you drowsy and slow your reactions. Think about that before you drive."
+ ],
+ "talk_medicine_body_6": [
+  "You never take someone else's medicine or medicine past its expiry date, and you take old medicine back to the pharmacy."
+ ],
  "talk_medicine_safety_1": [
   "Medicine can help when you're ill. But the wrong medicine can be dangerous."
  ],
@@ -652,6 +874,24 @@
  ],
  "talk_medicine_safety_4": [
   "Medicine has to be kept where small children can't reach it."
+ ],
+ "talk_microbes_1": [
+  "Microbes come in several kinds: bacteria, viruses and fungi. Antibiotics only work on bacteria – not on viruses."
+ ],
+ "talk_microbes_2": [
+  "Fungi can cause infections in the skin and nails. Athlete's foot is the most common – about one in ten people has it."
+ ],
+ "talk_microbes_3": [
+  "Athlete's foot spreads through tiny flakes of skin where people walk barefoot. You prevent it by drying well between your toes after a shower and wearing airy shoes."
+ ],
+ "talk_microbes_4": [
+  "Bacteria can change their genes so that an antibiotic no longer works on them. That's called resistance – it's the bacteria that become resistant, not the person."
+ ],
+ "talk_microbes_5": [
+  "The more antibiotics a society uses, the more resistant bacteria there are. That's why doctors only give antibiotics when they're needed."
+ ],
+ "talk_microbes_6": [
+  "If you've started a course of antibiotics, finish it the way the doctor said – even if you feel well."
  ],
  "talk_sneeze_1": [
   "When you cough and sneeze, tiny drops come out. They can carry viruses that spread."
@@ -683,6 +923,9 @@
  "topic_being_sick": [
   "being ill"
  ],
+ "topic_chronic": [
+  "chronic illnesses"
+ ],
  "topic_clean": [
   "nails, hair and towels"
  ],
@@ -698,6 +941,9 @@
  "topic_hands": [
   "hands and hand washing"
  ],
+ "topic_health_info": [
+  "reliable health information"
+ ],
  "topic_immune": [
   "the immune system"
  ],
@@ -707,8 +953,14 @@
  "topic_medicine": [
   "medicine and antibiotics"
  ],
+ "topic_medicine_body": [
+  "how medicine works"
+ ],
  "topic_medicine_safety": [
   "medicine and safety"
+ ],
+ "topic_microbes": [
+  "bacteria, viruses and fungi"
  ],
  "topic_sneeze": [
   "coughs and sneezes"
