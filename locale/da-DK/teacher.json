@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Når lægen har lukket, kan man ringe til {after_hours} på {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "Når lægen har lukket, kan man ringe til {after_hours}. Nummeret står på {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Når lægen har lukket, kan man ringe til {after_hours}."
+ ],
+ "care_checked": [
+  "Tjekket {date} · {site}"
+ ],
+ "care_doctor": [
+  "Den voksne kan ringe til jeres egen læge."
+ ],
+ "care_emergency": [
+  "Er nogen i fare lige nu, så ring {emergency}."
+ ],
+ "care_emergency_name": [
+  "Alarmnummeret"
+ ],
+ "care_intro": [
+  "Hvis du bliver syg eller kommer til skade, så sig det til en voksen."
+ ],
+ "care_poison": [
+  "Har nogen fået noget i munden, de ikke måtte, så ring til {poison} på {poison_number}."
+ ],
+ "care_title": [
+  "Her kan man ringe"
+ ],
+ "close_hands_1": [
+  "Vil du øve det? Sig »lad os vaske hænder«, så vasker jeg hænder med dig."
+ ],
+ "close_medicine_1": [
+  "Husk: medicin kun fra en voksen, og spørgsmål om medicin til apoteket eller lægen."
+ ],
+ "close_medicine_safety_1": [
+  "Hvor meget medicin man skal have, står på pakken eller recepten. Spørgsmål om medicin kan apoteket eller lægen svare på."
+ ],
+ "hint_being_sick": [
+  "Tænk på, hvad kroppen har brug for, når den skal blive rask."
+ ],
+ "hint_clean": [
+  "Tænk på, hvor bakterier kan gemme sig."
+ ],
+ "hint_doctor_vaccine": [
+  "En vaccine er med til at passe på kroppen."
+ ],
+ "hint_first_aid": [
+  "Det første er altid at hente en voksen."
+ ],
+ "hint_germs": [
+  "Bakterier og virus er meget, meget små."
+ ],
+ "hint_hands": [
+  "Tænk på, hvor snavs kan gemme sig."
+ ],
+ "hint_immune": [
+  "Kroppen har sine egne forsvarere."
+ ],
+ "hint_infections": [
+  "Tænk på, hvordan det kommer fra én til en anden."
+ ],
+ "hint_medicine": [
+  "Antibiotika virker på bakterier."
+ ],
+ "hint_medicine_safety": [
+  "Medicin får man kun af en voksen."
+ ],
+ "hint_sneeze": [
+  "Tænk på, hvad hånden rører ved bagefter."
+ ],
+ "hint_vaccines": [
+  "En vaccine lærer kroppen noget."
+ ],
+ "opt_a_friend": [
+  "en ven"
+ ],
+ "opt_a_grownup": [
+  "en voksen"
+ ],
+ "opt_all_done": [
+  "han er færdig"
+ ],
+ "opt_bacteria": [
+  "bakterie"
+ ],
+ "opt_be_quiet": [
+  "man skal være stille"
+ ],
+ "opt_broken": [
+  "immunforsvaret er gået i stykker"
+ ],
+ "opt_by_itself": [
+  "den kommer bare af sig selv"
+ ],
+ "opt_call_emergency": [
+  "ringe efter hjælp"
+ ],
+ "opt_can_see": [
+  "ja"
+ ],
+ "opt_clean_plaster": [
+  "vaske det rent og sætte plaster på"
+ ],
+ "opt_clean_towel": [
+  "et rent håndklæde hver"
+ ],
+ "opt_colour": [
+  "giver blodet farve"
+ ],
+ "opt_cough_hands": [
+  "med hoste, nys og hænder"
+ ],
+ "opt_defend": [
+  "forsvarer kroppen"
+ ],
+ "opt_eat_now": [
+  "spise med det samme"
+ ],
+ "opt_expensive": [
+  "de er dyre"
+ ],
+ "opt_fact": [
+  "fakta"
+ ],
+ "opt_false": [
+  "falsk"
+ ],
+ "opt_free": [
+  "de er gratis"
+ ],
+ "opt_get_grownup": [
+  "hente en voksen"
+ ],
+ "opt_go_anyway": [
+  "gå i skole alligevel"
+ ],
+ "opt_how_to_use": [
+  "der står, hvordan den skal bruges"
+ ],
+ "opt_in_hand": [
+  "i hånden"
+ ],
+ "opt_in_sleeve": [
+  "i ærmet"
+ ],
+ "opt_just_plaster": [
+  "bare sætte et plaster på"
+ ],
+ "opt_keep_quiet": [
+  "holde det for sig selv"
+ ],
+ "opt_leave_dirt": [
+  "lade jorden blive i"
+ ],
+ "opt_looks_nice": [
+  "den ser pæn ud"
+ ],
+ "opt_makes_sick": [
+  "for at blive syge"
+ ],
+ "opt_many_viruses": [
+  "der findes mange forskellige virus"
+ ],
+ "opt_may_ask": [
+  "man må gerne spørge"
+ ],
+ "opt_missing_spots": [
+  "han mangler tommelfingrene og mellem fingrene"
+ ],
+ "opt_myself": [
+  "jeg selv"
+ ],
+ "opt_myth": [
+  "myte"
+ ],
+ "opt_never_others": [
+  "sige nej tak og sige det til en voksen"
+ ],
+ "opt_palms_enough": [
+  "håndfladerne er nok"
+ ],
+ "opt_pharmacy_doctor": [
+  "apoteket eller lægen"
+ ],
+ "opt_play_on": [
+  "lege videre"
+ ],
+ "opt_protects": [
+  "for at blive beskyttet"
+ ],
+ "opt_quick_splash": [
+  "et kort plask"
+ ],
+ "opt_rest_drink": [
+  "hvile og noget at drikke"
+ ],
+ "opt_run_around": [
+  "løbe rundt hele dagen"
+ ],
+ "opt_share_ok": [
+  "tage pillen"
+ ],
+ "opt_shared_towel": [
+  "det store håndklæde"
+ ],
+ "opt_soap_water": [
+  "vand og sæbe"
+ ],
+ "opt_song_long": [
+  "lige så længe som en lille sang"
+ ],
+ "opt_spirit_only": [
+  "håndsprit"
+ ],
+ "opt_stay_home": [
+  "blive hjemme"
+ ],
+ "opt_tell_grownup": [
+  "sige det til en voksen"
+ ],
+ "opt_too_small": [
+  "nej, den er for lille"
+ ],
+ "opt_trains": [
+  "træner immunforsvaret"
+ ],
+ "opt_true": [
+  "sandt"
+ ],
+ "opt_try_one": [
+  "smage på en"
+ ],
+ "opt_virus": [
+  "virus"
+ ],
+ "opt_wait_see": [
+  "vente og se"
+ ],
+ "opt_wash_after": [
+  "vaske hænder"
+ ],
+ "opt_wash_first": [
+  "vaske hænder først"
+ ],
+ "opt_wash_tips": [
+  "også fingerspidserne"
+ ],
+ "opt_water_grownup": [
+  "lunkent vand og hente en voksen"
+ ],
+ "poison_emergency": [
+  "Har nogen det dårligt, eller kan de ikke vågne, så ring {emergency} nu."
+ ],
+ "poison_heard": [
+  "Godt, at du siger det. Hent en voksen med det samme."
+ ],
+ "poison_line": [
+  "Den voksne kan ringe til {poison} på {poison_number}. De ved, hvad man skal gøre."
+ ],
+ "poison_no_line": [
+  "Den voksne kan ringe til lægen og fortælle, hvad der er sket."
+ ],
+ "progress_none": [
+  "Vi har ikke gennemgået noget om sundhed endnu, {name}."
+ ],
+ "progress_talked": [
+  "{name} og jeg har gennemgået {topics}."
+ ],
+ "q_after_nose": [
+  "Sofie har pudset næse. Hvad nu – vaske hænder, eller lege videre?"
+ ],
+ "q_antibiotics_cold": [
+  "Myte eller fakta: antibiotika hjælper mod forkølelse."
+ ],
+ "q_ask_doctor": [
+  "Må man stille lægen spørgsmål, eller skal man være stille?"
+ ],
+ "q_ask_who": [
+  "Hvem kan svare på, hvor meget medicin man skal have – apoteket eller lægen, eller en ven?"
+ ],
+ "q_before_food": [
+  "Ida har leget i haven, og nu er der mad. Skal hun vaske hænder først, eller spise med det samme?"
+ ],
+ "q_big_burn": [
+  "Nogen har brændt sig slemt på en stor del af armen. Ringer man {emergency}, eller sætter man bare et plaster på?"
+ ],
+ "q_burn_water": [
+  "Asta har brændt fingeren på en varm gryde. Hvad gør man – holder fingeren under lunkent, rindende vand og henter en voksen, eller venter og ser?"
+ ],
+ "q_chickenpox_once": [
+  "Sandt eller falsk: de fleste, der har haft skoldkopper, bliver immune resten af livet."
+ ],
+ "q_cold_cause": [
+  "Bakterie eller virus: hvad giver forkølelse?"
+ ],
+ "q_cold_goes": [
+  "Sandt eller falsk: en forkølelse går som regel over af sig selv."
+ ],
+ "q_cold_rest": [
+  "Lærke er forkølet. Hvad hjælper kroppen bedst – hvile og noget at drikke, eller at løbe rundt hele dagen?"
+ ],
+ "q_forgotten_spots": [
+  "Noah vasker kun indeni hænderne. Mangler han tommelfingrene og mellem fingrene, eller er han færdig?"
+ ],
+ "q_found_pills": [
+  "Din lillebror har fundet en pakke piller på bordet. Hvad gør du – henter en voksen med det samme, eller smager på en?"
+ ],
+ "q_friends_medicine": [
+  "Freja har ondt i hovedet. Hendes veninde siger: »Du kan få en af mine piller.« Skal Freja sige nej tak og sige det til en voksen, eller tage pillen?"
+ ],
+ "q_germs_see": [
+  "Kan man se en virus med sine øjne? Nej, den er for lille – eller ja?"
+ ],
+ "q_germs_spread": [
+  "Hvordan kommer en forkølelse fra én til en anden – med hoste, nys og hænder, eller kommer den bare af sig selv?"
+ ],
+ "q_good_bacteria": [
+  "Sandt eller falsk: alle bakterier er farlige."
+ ],
+ "q_lice_dirty": [
+  "Sandt eller falsk: man får kun lus, hvis man er beskidt."
+ ],
+ "q_many_colds": [
+  "Hvorfor kan man blive forkølet igen og igen – fordi der findes mange forskellige forkølelsesvirus, eller fordi immunforsvaret er gået i stykker?"
+ ],
+ "q_memory_cells": [
+  "Sandt eller falsk: kroppen kan huske en sygdom, den har haft før."
+ ],
+ "q_nails_dirt": [
+  "Clara har snavs under neglene. Skal hun også vaske fingerspidserne, eller er håndfladerne nok?"
+ ],
+ "q_own_towel": [
+  "I klassen hænger ét stort håndklæde, som alle bruger. Er det bedre med et rent håndklæde hver, eller er det store fint?"
+ ],
+ "q_read_package": [
+  "Hvorfor læser den voksne pakken, før man får medicin – fordi der står, hvordan den skal bruges, eller fordi den ser pæn ud?"
+ ],
+ "q_sick_home": [
+  "Malte har feber og har det skidt. Skal han blive hjemme, eller gå i skole alligevel?"
+ ],
+ "q_small_cut": [
+  "Sebastian har fået en lille rift på knæet. Hvad er det gode næste skridt – vaske det rent og sætte plaster på, eller lade jorden blive i?"
+ ],
+ "q_sneeze_where": [
+  "Emil skal nyse. Skal han nyse i ærmet eller i hånden?"
+ ],
+ "q_stomach_hands": [
+  "Når der er omgangssyge – skal man vaske hænder med vand og sæbe, eller er håndsprit nok?"
+ ],
+ "q_tell_grownup": [
+  "Oscar har ondt i maven og har det skidt. Skal han sige det til en voksen, eller holde det for sig selv?"
+ ],
+ "q_vaccine_free": [
+  "Hvad koster børnevaccinationerne i Danmark – de er gratis, eller de er dyre?"
+ ],
+ "q_vaccine_others": [
+  "Sandt eller falsk: vacciner kan også beskytte små babyer, der ikke selv er vaccineret endnu."
+ ],
+ "q_vaccine_train": [
+  "Hvad gør en vaccine – træner den immunforsvaret, eller gør den en syg?"
+ ],
+ "q_vaccine_why": [
+  "Hvorfor får børn vacciner – for at blive beskyttet mod sygdomme, eller for at blive syge?"
+ ],
+ "q_wash_long": [
+  "Hvor længe skal man gnide sæben ind – lige så længe som en lille sang, eller bare et kort plask?"
+ ],
+ "q_white_cells": [
+  "Hvad gør de hvide blodlegemer – forsvarer kroppen, eller giver blodet farve?"
+ ],
+ "q_who_gives": [
+  "Hvem må give dig medicin – en voksen, eller må du selv tage den?"
+ ],
+ "qa_antibiotics_cold": [
+  "Nej. Antibiotika virker ikke mod forkølelse, for forkølelse skyldes virus. Den går over af sig selv. Det skriver sundhed.dk."
+ ],
+ "qa_bacteria_virus": [
+  "Både bakterier og virus kan gøre os syge, men mange bakterier er gode. Antibiotika virker mod bakterier, men ikke mod virus – derfor hjælper det ikke mod forkølelse. Det skriver sundhed.dk."
+ ],
+ "qa_cold_spread": [
+  "Ja. Forkølelse smitter, når man hoster, nyser og pudser næse – og meget via hænder og ting. Det skriver sundhed.dk."
+ ],
+ "qa_offer_talk": [
+  "Skal vi snakke mere om {topic}?"
+ ],
+ "qa_offer_wash": [
+  "Skal jeg vaske hænder med dig?"
+ ],
+ "qa_vaccine_how": [
+  "En vaccine træner immunforsvaret, så kroppen hurtigt kan stoppe sygdommen, hvis den kommer. Det skriver sundhed.dk."
+ ],
+ "qa_wash_long": [
+  "Sæben skal gnides ind i 15 til 20 sekunder – i håndfladerne, på håndryggen, mellem fingrene, om tommelfingrene, på fingerspidserne og om håndleddene. Så skyller og tørrer man. Det skriver Sundhedsstyrelsen."
+ ],
+ "refer_dose": [
+  "Det kan apoteket eller lægen svare på – det står også på pakken eller recepten. Vil du have nummeret?"
+ ],
+ "refer_dose_short": [
+  "Hvor meget medicin man skal have, kan apoteket eller lægen svare på – det står også på pakken eller recepten."
+ ],
+ "refer_numbers": [
+  "Her er numrene."
+ ],
+ "refer_sick": [
+  "Om nogen er syg, kan jeg ikke svare på – det kan lægen. Sig det til en voksen. Vil du have nummeret?"
+ ],
+ "refer_sick_short": [
+  "Om nogen er syg, kan jeg ikke svare på – det kan lægen. Sig det til en voksen."
+ ],
+ "step_why_after_nose": [
+  "Når man har pudset næse, vasker man hænder. Så bliver virus ikke på hænderne."
+ ],
+ "step_why_antibiotics_cold": [
+  "Myte. Forkølelse skyldes virus, og antibiotika virker ikke mod virus."
+ ],
+ "step_why_ask_doctor": [
+  "Man må altid spørge lægen, hvad der skal ske, og hvorfor."
+ ],
+ "step_why_ask_who": [
+  "Apoteket eller lægen. Det står også på pakken eller recepten."
+ ],
+ "step_why_before_food": [
+  "Før man spiser, vasker man hænder – især når man har leget ude. Så kommer snavs og bakterier ikke med i maden."
+ ],
+ "step_why_big_burn": [
+  "Man ringer {emergency}. En stor forbrænding skal en læge se på med det samme."
+ ],
+ "step_why_burn_water": [
+  "Under lunkent, rindende vand med det samme, i lang tid. Og hent en voksen."
+ ],
+ "step_why_chickenpox_once": [
+  "Sandt. De fleste får skoldkopper som små og bliver immune resten af livet."
+ ],
+ "step_why_cold_cause": [
+  "En virus. Forkølelse skyldes altid virus."
+ ],
+ "step_why_cold_goes": [
+  "Sandt. En forkølelse går over af sig selv. Der findes ingen medicin, der gør den kortere."
+ ],
+ "step_why_cold_rest": [
+  "Hvile og noget at drikke. Så kan kroppen bruge kræfterne på at blive rask."
+ ],
+ "step_why_forgotten_spots": [
+  "Tommelfingrene, mellem fingrene og fingerspidserne bliver tit glemt. Sæben skal ud til dem alle."
+ ],
+ "step_why_found_pills": [
+  "Hent en voksen med det samme. Har han spist noget af det, ringer den voksne efter hjælp."
+ ],
+ "step_why_friends_medicine": [
+  "Nej tak, og sig det til en voksen. Man tager aldrig andres medicin."
+ ],
+ "step_why_germs_see": [
+  "Nej. Bakterier og virus er alt for små til, at man kan se dem."
+ ],
+ "step_why_germs_spread": [
+  "Med hoste, nys og hænder. Forkølelse skyldes en virus, der smitter."
+ ],
+ "step_why_good_bacteria": [
+  "Falsk. Mange bakterier er gode og bor i os hele tiden. Det er kun nogle få, der gør os syge."
+ ],
+ "step_why_lice_dirty": [
+  "Falsk. Alle kan få lus, og de kan ikke vaskes væk med almindelig shampoo. Lus har intet at gøre med at være beskidt."
+ ],
+ "step_why_many_colds": [
+  "Fordi der findes mange forskellige forkølelsesvirus. Man bliver immun over for den ene, men ikke over for de andre."
+ ],
+ "step_why_memory_cells": [
+  "Sandt. Kroppen gemmer huske-celler, så den kan kæmpe hurtigere næste gang."
+ ],
+ "step_why_nails_dirt": [
+  "Fingerspidserne og neglene skal med. Det er der, snavs gemmer sig."
+ ],
+ "step_why_own_towel": [
+  "Et rent håndklæde hver er bedst. Et håndklæde, som mange bruger, kan sprede bakterier."
+ ],
+ "step_why_read_package": [
+  "Fordi der står, hvordan medicinen skal bruges. Det gør man altid først."
+ ],
+ "step_why_sick_home": [
+  "Er man syg, bliver man hjemme, til man er rask igen. Det er godt for en selv – og de andre bliver ikke smittet."
+ ],
+ "step_why_small_cut": [
+  "Vaske det rent og sætte plaster på. Så kommer bakterierne ikke ind."
+ ],
+ "step_why_sneeze_where": [
+  "I ærmet. Hånden rører ved alt muligt bagefter, og så kommer virus med."
+ ],
+ "step_why_stomach_hands": [
+  "Vand og sæbe. Ved omgangssyge er håndsprit alene ikke nok."
+ ],
+ "step_why_tell_grownup": [
+  "Sige det til en voksen. Den voksne kan passe på ham og finde ud af, om de skal ringe til lægen."
+ ],
+ "step_why_vaccine_free": [
+  "De er gratis. Børnevaccinationsprogrammet er et tilbud til alle børn."
+ ],
+ "step_why_vaccine_others": [
+  "Sandt. Når de store er vaccineret, smitter de ikke de små så let."
+ ],
+ "step_why_vaccine_train": [
+  "Den træner immunforsvaret, så kroppen kan stoppe sygdommen hurtigt."
+ ],
+ "step_why_vaccine_why": [
+  "For at blive beskyttet. Vaccinen lærer kroppen at kende sygdommen, så den kan kæmpe imod."
+ ],
+ "step_why_wash_long": [
+  "Sæben skal gnides ind i 15 til 20 sekunder. En lille sang er et godt ur."
+ ],
+ "step_why_white_cells": [
+  "De forsvarer kroppen. De hvide blodlegemer kæmper mod bakterier og virus."
+ ],
+ "step_why_who_gives": [
+  "En voksen. Medicin får man kun af en voksen."
+ ],
+ "subject": [
+  "sundhed"
+ ],
+ "talk_being_sick_1": [
+  "Når man er syg, har kroppen travlt med at blive rask. Så har den brug for hvile."
+ ],
+ "talk_being_sick_2": [
+  "Det er godt at drikke noget, for eksempel vand."
+ ],
+ "talk_being_sick_3": [
+  "Er man syg, bliver man hjemme, til man er rask, så man ikke smitter de andre."
+ ],
+ "talk_being_sick_4": [
+  "Og så skal der være en voksen, der passer på én. Sig det altid til en voksen, når du har det skidt."
+ ],
+ "talk_bye": [
+  "Tak, fordi du snakkede med mig, {name}."
+ ],
+ "talk_clean_1": [
+  "Under neglene kan snavs gemme sig. Derfor vasker man også fingerspidserne og neglene, når man vasker hænder."
+ ],
+ "talk_clean_2": [
+  "Hænderne tørrer man i et rent håndklæde. Et håndklæde, som mange bruger, kan sprede bakterier fra den ene til den anden."
+ ],
+ "talk_clean_3": [
+  "Man deler heller ikke ske, gaffel eller kop med andre."
+ ],
+ "talk_clean_4": [
+  "Lus i håret har intet at gøre med at være beskidt. Alle kan få lus. De smitter, når hoveder er tæt sammen, eller når man deler hue, børste eller kam."
+ ],
+ "talk_doctor_vaccine_1": [
+  "Hos lægen kigger og lytter lægen, og man må altid spørge om, hvad der skal ske."
+ ],
+ "talk_doctor_vaccine_2": [
+  "En vaccine er et lille stik, der lærer kroppen en sygdom at kende. Så kan kroppen kæmpe imod, hvis sygdommen kommer."
+ ],
+ "talk_doctor_vaccine_3": [
+  "I Danmark får alle børn tilbudt gratis vacciner mod flere alvorlige sygdomme. Det hedder børnevaccinationsprogrammet."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Et stik kan godt prikke lidt. Det er helt i orden at synes, det er lidt uhyggeligt – og at holde en voksen i hånden."
+ ],
+ "talk_first_aid_1": [
+  "Et lille sår renser man med rent vand og lidt mild sæbe. Så kommer der et plaster på."
+ ],
+ "talk_first_aid_2": [
+  "Plasteret holder såret rent, så bakterier ikke kommer ind."
+ ],
+ "talk_first_aid_3": [
+  "Har man brændt sig, skal det brændte sted straks under rindende, lunkent vand – længe, mindst 20 minutter. Og hent en voksen."
+ ],
+ "talk_first_aid_4": [
+  "Ved store sår eller store forbrændinger ringer man {emergency}."
+ ],
+ "talk_germs_1": [
+  "Bakterier og virus er så små, at man ikke kan se dem med øjnene."
+ ],
+ "talk_germs_2": [
+  "Mange bakterier er gode. De bor i os hele tiden, for eksempel i maven. Nogle få bakterier og virus kan gøre os syge."
+ ],
+ "talk_germs_3": [
+  "De kommer fra én til en anden, når vi hoster og nyser, og med hænderne. Derfor hjælper det at vaske hænder."
+ ],
+ "talk_germs_4": [
+  "Kroppen er god til at kæmpe imod. Tit bliver man rask af sig selv."
+ ],
+ "talk_hands_1": [
+  "Vi vasker hænder for at få snavs, bakterier og virus af, så vi ikke bliver syge – og ikke smitter andre."
+ ],
+ "talk_hands_2": [
+  "Man vasker hænder, når man har været på toilettet, før man spiser, når man har pudset næse, når man har leget ude, og når hænderne er beskidte."
+ ],
+ "talk_hands_3": [
+  "Først vand på hænderne, så sæbe. Sæben skal gnides ind overalt: i håndfladerne, på håndryggen, mellem fingrene, rundt om tommelfingrene, på fingerspidserne og om håndleddene."
+ ],
+ "talk_hands_4": [
+  "Sæben skal gnides ind i 15 til 20 sekunder – lige så længe som en lille sang. Så skyller man sæben godt af og tørrer hænderne."
+ ],
+ "talk_immune_1": [
+  "Kroppen har sit eget forsvar mod bakterier og virus. Det hedder immunforsvaret."
+ ],
+ "talk_immune_2": [
+  "Huden er som en mur, der holder bakterier ude. Derfor er det vigtigt at holde et sår rent."
+ ],
+ "talk_immune_3": [
+  "De hvide blodlegemer er kroppens forsvarere. De bliver lavet i knoglemarven og kæmper mod bakterier og virus."
+ ],
+ "talk_immune_4": [
+  "Når kroppen har kæmpet mod en sygdom, husker den den. Næste gang går forsvaret hurtigere."
+ ],
+ "talk_immune_5": [
+  "Efter en forkølelse er man immun over for netop den virus – men der findes mange andre."
+ ],
+ "talk_infections_1": [
+  "Forkølelse skyldes virus. Den smitter med hoste, nys og hænder, og den går som regel over i løbet af en uge eller to."
+ ],
+ "talk_infections_2": [
+  "Influenza skyldes også virus. Derfor hjælper antibiotika heller ikke mod influenza."
+ ],
+ "talk_infections_3": [
+  "Omgangssyge – maveonde – smitter fra opkast og diarré, via hænder, ting og mad. Det vigtigste er at drikke nok. Og at vaske hænder med vand og sæbe efter toilettet og før man spiser."
+ ],
+ "talk_infections_4": [
+  "Skoldkopper er en børnesygdom med feber og blærer på huden. Den smitter meget, men de fleste, der har haft den, er immune resten af livet."
+ ],
+ "talk_infections_5": [
+  "Man undgår meget smitte ved at vaske hænder, hoste og nyse i ærmet og blive hjemme, når man er syg."
+ ],
+ "talk_medicine_1": [
+  "Medicin kan være piller, saft eller salve. Lægen eller apoteket ved, hvad der passer."
+ ],
+ "talk_medicine_2": [
+  "Hvor meget man skal have, står på pakken eller recepten – og det er forskelligt fra barn til barn. Børn er ikke små voksne."
+ ],
+ "talk_medicine_3": [
+  "Derfor læser en voksen altid pakken og indlægssedlen først. Er man i tvivl, spørger man apoteket eller lægen."
+ ],
+ "talk_medicine_4": [
+  "Antibiotika er medicin mod bakterier. Det virker ikke mod virus – og derfor ikke mod forkølelse."
+ ],
+ "talk_medicine_5": [
+  "Bruger man antibiotika, når det ikke er nødvendigt, kan bakterierne blive modstandsdygtige. Så virker medicinen ikke længere."
+ ],
+ "talk_medicine_6": [
+  "Medicin får man kun af en voksen, og den står, hvor små børn ikke kan nå den."
+ ],
+ "talk_medicine_safety_1": [
+  "Medicin kan hjælpe, når man er syg. Men forkert medicin kan være farligt."
+ ],
+ "talk_medicine_safety_2": [
+  "Derfor får man kun medicin af en voksen – aldrig noget, man selv finder."
+ ],
+ "talk_medicine_safety_3": [
+  "Man tager aldrig andres medicin. Den er til den, lægen har givet den til."
+ ],
+ "talk_medicine_safety_4": [
+  "Medicin skal stå et sted, hvor små børn ikke kan nå den."
+ ],
+ "talk_sneeze_1": [
+  "Når man hoster og nyser, kommer der små dråber ud. I dem kan der være virus, som smitter."
+ ],
+ "talk_sneeze_2": [
+  "Derfor hoster og nyser man i ærmet – ikke i hånden. Hånden rører ved dørhåndtag og legetøj bagefter."
+ ],
+ "talk_sneeze_3": [
+  "Når man har pudset næse, vasker man hænder."
+ ],
+ "talk_sneeze_4": [
+  "Er man syg, bliver man hjemme, så man ikke smitter de andre."
+ ],
+ "talk_start": [
+  "Lad os snakke om {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "En vaccine træner immunforsvaret. Møder kroppen senere den rigtige sygdom, kan den hurtigt lave antistoffer og stoppe den, før man bliver syg."
+ ],
+ "talk_vaccines_2": [
+  "I Danmark får alle børn tilbudt gratis vacciner i børnevaccinationsprogrammet – fra man er helt lille, og til man er omkring 12 år."
+ ],
+ "talk_vaccines_3": [
+  "Programmet beskytter blandt andet mod mæslinger, fåresyge, røde hunde, kighoste, stivkrampe og polio."
+ ],
+ "talk_vaccines_4": [
+  "Vacciner beskytter ikke kun den, der bliver vaccineret. De beskytter også dem rundt om, for eksempel helt små babyer."
+ ],
+ "topic_being_sick": [
+  "når man er syg"
+ ],
+ "topic_clean": [
+  "negle, hår og håndklæder"
+ ],
+ "topic_doctor_vaccine": [
+  "lægen og vacciner"
+ ],
+ "topic_first_aid": [
+  "førstehjælp i det små"
+ ],
+ "topic_germs": [
+  "bakterier og virus"
+ ],
+ "topic_hands": [
+  "hænder og håndvask"
+ ],
+ "topic_immune": [
+  "immunforsvaret"
+ ],
+ "topic_infections": [
+  "smitte og sygdomme"
+ ],
+ "topic_medicine": [
+  "medicin og antibiotika"
+ ],
+ "topic_medicine_safety": [
+  "medicin og sikkerhed"
+ ],
+ "topic_sneeze": [
+  "host og nys"
+ ],
+ "topic_unknown": [
+  "Det emne kender jeg ikke. Jeg kan snakke om {topics}."
+ ],
+ "topic_vaccines": [
+  "sådan virker vacciner"
+ ],
+ "wash_backs": [
+  "Op på håndryggen – først den ene, så den anden."
+ ],
+ "wash_between": [
+  "Flet fingrene – vask godt imellem."
+ ],
+ "wash_done": [
+  "Sådan! Nu er dine hænder rene. Flot klaret!"
+ ],
+ "wash_dry": [
+  "Og tør dem godt i et rent håndklæde."
+ ],
+ "wash_left": [
+  "{left} sek."
+ ],
+ "wash_nails": [
+  "Fingerspidser i håndfladen – krads, krads, krads."
+ ],
+ "wash_palms": [
+  "Gnid, gnid, gnid – håndflade mod håndflade."
+ ],
+ "wash_rinse": [
+  "Skyl sæben af under vandet."
+ ],
+ "wash_soap": [
+  "Lidt sæbe på – nu går vi i gang!"
+ ],
+ "wash_start": [
+  "Kom, vi vasker hænder sammen! Syng med, hvis du har lyst."
+ ],
+ "wash_stopped": [
+  "Okay, vi stopper håndvasken."
+ ],
+ "wash_thumbs": [
+  "Tag om tommelfingeren og drej den rundt."
+ ],
+ "wash_title": [
+  "Håndvask"
+ ],
+ "wash_wet": [
+  "Hænderne i vandet – plask, plask, plask!"
+ ],
+ "wash_wrists": [
+  "Rundt om håndleddet – det glemmer mange."
+ ]
+}

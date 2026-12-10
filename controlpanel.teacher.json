@@ -1,0 +1,51 @@
+{
+ "controlpanel": 1,
+ "id": "health-teacher",
+ "title": "health.title",
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.health.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "health.intro"
+  },
+  {
+   "type": "text",
+   "text": "health.privacy"
+  },
+  {
+   "type": "text",
+   "text": "health.not_reviewed"
+  },
+  {
+   "type": "teacher-core"
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "handwash_music",
+     "label": "health.handwash_music",
+     "hint": "health.handwash_music.hint",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  }
+ ]
+}

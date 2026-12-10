@@ -1,0 +1,492 @@
+{
+ "_about": "Where every text the health teacher says about health comes from. 'texts' maps a dialog key (the same in every language) to its sources; 'checked' is the day the source was last read through. 'frames' are texts that say nothing about health (\"would you like to practise?\") and so have no source. Only sundhed.dk, Sundhedsstyrelsen and Statens Serum Institut. The numbers to call are in care.json, each with its own source.",
+ "sources": {
+  "sst_handwash_poster": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Sådan vasker du hænder (Ren Rutine, plakat)",
+   "url": "https://sundhedsstyrelsen.dk/-/media/Udgivelser/2021/Ren-Rutine/SST_A4_Hygiejne_Plakat_02.ashx",
+   "checked": "2026-12-10"
+  },
+  "sst_ren_rutine": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Ren Rutine – inspirationsmateriale til skoler (2021)",
+   "url": "https://sst.dk/-/media/Udgivelser/2021/Hygiejne/SST_inspirationsmateriale_skoler.ashx",
+   "checked": "2026-12-10"
+  },
+  "sst_hygiene_handbook": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Håndbog om hygiejne og miljø i dagtilbud (2019)",
+   "url": "https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx",
+   "checked": "2026-12-10"
+  },
+  "sst_lice": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Lus – information til forældre (2023)",
+   "url": "https://www.sst.dk/-/media/Udgivelser/2023/Smitsomme-sygdomme/Lus/Lus-april-23.ashx",
+   "checked": "2026-12-10"
+  },
+  "sundhed_lice": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Lus og kæmning (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/kloeende-lidelser/lus-og-kaemning/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_daycare_germs": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Bakterier og virus i daginstitutioner (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/bakterier-og-virus-i-daginstitutioner/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_daycare_sick": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Børnehave, syge børn (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/boernehave-syge-boern/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_immune": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Immunsystemet (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/om-infektioner/immunsystemet/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_antibiotics": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Antibiotika (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_antibiotics_children": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Antibiotika til børn, hvornår er det nødvendigt? (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/antibiotikafrie-recepter/antibiotikabrug-hos-boern-hvornaar-er-det-noedvendigt/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_antibiotics_leaflet": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Antibiotika og infektioner – patientinformation",
+   "url": "https://sundhed.dk/content/cms/65/129465_patientinformation-antibiotika-infektioner.pdf",
+   "checked": "2026-12-10"
+  },
+  "sundhed_cold": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Forkølelse (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/forkoelelse/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_gastro": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Omgangssyge (virus) (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/omgangssyge-virus/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_chickenpox": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Skoldkopper (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_kids_medicine": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Børn og medicin (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/diverse/boern-og-medicin/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_poison_plants": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Hvis dit barn har spist giftige planter (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/forgiftninger/naar-dit-barn-har-spist-giftige-planter/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_vaccination": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Vaccination – animation (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/illustrationer/animationer/vaccination/",
+   "checked": "2026-12-10"
+  },
+  "ssi_programme": {
+   "name": {
+    "da-DK": "Statens Serum Institut",
+    "en-US": "Statens Serum Institut"
+   },
+   "title": "Det danske børnevaccinationsprogram",
+   "url": "https://www.ssi.dk/vaccinationer/boernevaccination",
+   "checked": "2026-12-10"
+  },
+  "sundhed_wounds": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Snitsår og hudafskrabninger (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/saar-og-bloedninger/snitsaar-og-hudafskrabninger/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_wounds_big": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Akutte sårskader (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/saar-og-bloedninger/saarskader/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_burns": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Forbrændinger, førstehjælp (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/",
+   "checked": "2026-12-10"
+  }
+ },
+ "texts": {
+  "talk_hands_1": [
+   "sst_ren_rutine"
+  ],
+  "talk_hands_2": [
+   "sst_ren_rutine",
+   "sst_hygiene_handbook"
+  ],
+  "talk_hands_3": [
+   "sst_handwash_poster"
+  ],
+  "talk_hands_4": [
+   "sst_handwash_poster",
+   "sst_ren_rutine"
+  ],
+  "step_why_before_food": [
+   "sst_hygiene_handbook"
+  ],
+  "step_why_wash_long": [
+   "sst_handwash_poster",
+   "sst_ren_rutine"
+  ],
+  "step_why_forgotten_spots": [
+   "sst_handwash_poster"
+  ],
+  "talk_sneeze_1": [
+   "sundhed_cold"
+  ],
+  "talk_sneeze_2": [
+   "sst_ren_rutine"
+  ],
+  "talk_sneeze_3": [
+   "sst_ren_rutine"
+  ],
+  "talk_sneeze_4": [
+   "sst_ren_rutine"
+  ],
+  "step_why_sneeze_where": [
+   "sst_ren_rutine"
+  ],
+  "step_why_after_nose": [
+   "sst_ren_rutine"
+  ],
+  "step_why_sick_home": [
+   "sst_ren_rutine",
+   "sundhed_daycare_sick"
+  ],
+  "talk_clean_1": [
+   "sst_handwash_poster",
+   "sst_hygiene_handbook"
+  ],
+  "talk_clean_2": [
+   "sst_hygiene_handbook"
+  ],
+  "talk_clean_3": [
+   "sst_hygiene_handbook"
+  ],
+  "talk_clean_4": [
+   "sundhed_lice",
+   "sst_lice"
+  ],
+  "step_why_own_towel": [
+   "sst_hygiene_handbook"
+  ],
+  "step_why_lice_dirty": [
+   "sundhed_lice"
+  ],
+  "step_why_nails_dirt": [
+   "sst_handwash_poster",
+   "sst_hygiene_handbook"
+  ],
+  "talk_germs_1": [
+   "sundhed_immune"
+  ],
+  "talk_germs_2": [
+   "sundhed_antibiotics"
+  ],
+  "talk_germs_3": [
+   "sundhed_cold",
+   "sundhed_daycare_germs"
+  ],
+  "talk_germs_4": [
+   "sundhed_cold",
+   "sundhed_antibiotics_children"
+  ],
+  "step_why_germs_see": [
+   "sundhed_immune"
+  ],
+  "step_why_good_bacteria": [
+   "sundhed_antibiotics"
+  ],
+  "step_why_germs_spread": [
+   "sundhed_cold"
+  ],
+  "talk_being_sick_1": [
+   "sundhed_cold"
+  ],
+  "talk_being_sick_2": [
+   "sundhed_cold"
+  ],
+  "talk_being_sick_3": [
+   "sundhed_daycare_sick",
+   "sst_ren_rutine"
+  ],
+  "step_why_cold_rest": [
+   "sundhed_cold"
+  ],
+  "step_why_cold_goes": [
+   "sundhed_cold"
+  ],
+  "talk_medicine_safety_1": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_safety_2": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_safety_3": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_safety_4": [
+   "sundhed_kids_medicine"
+  ],
+  "close_medicine_safety_1": [
+   "sundhed_kids_medicine"
+  ],
+  "step_why_found_pills": [
+   "sundhed_kids_medicine",
+   "sundhed_poison_plants"
+  ],
+  "step_why_friends_medicine": [
+   "sundhed_kids_medicine"
+  ],
+  "step_why_who_gives": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_doctor_vaccine_2": [
+   "sundhed_vaccination"
+  ],
+  "talk_doctor_vaccine_3": [
+   "ssi_programme"
+  ],
+  "step_why_vaccine_why": [
+   "sundhed_vaccination",
+   "ssi_programme"
+  ],
+  "talk_immune_1": [
+   "sundhed_immune"
+  ],
+  "talk_immune_2": [
+   "sundhed_wounds"
+  ],
+  "talk_immune_3": [
+   "sundhed_immune",
+   "sundhed_vaccination"
+  ],
+  "talk_immune_4": [
+   "sundhed_vaccination"
+  ],
+  "talk_immune_5": [
+   "sundhed_cold"
+  ],
+  "step_why_white_cells": [
+   "sundhed_immune",
+   "sundhed_vaccination"
+  ],
+  "step_why_memory_cells": [
+   "sundhed_vaccination"
+  ],
+  "step_why_many_colds": [
+   "sundhed_cold"
+  ],
+  "talk_infections_1": [
+   "sundhed_cold"
+  ],
+  "talk_infections_2": [
+   "sundhed_antibiotics_leaflet"
+  ],
+  "talk_infections_3": [
+   "sundhed_gastro"
+  ],
+  "talk_infections_4": [
+   "sundhed_chickenpox"
+  ],
+  "talk_infections_5": [
+   "sst_ren_rutine"
+  ],
+  "step_why_cold_cause": [
+   "sundhed_cold"
+  ],
+  "step_why_stomach_hands": [
+   "sundhed_gastro"
+  ],
+  "step_why_chickenpox_once": [
+   "sundhed_chickenpox"
+  ],
+  "talk_vaccines_1": [
+   "sundhed_vaccination"
+  ],
+  "talk_vaccines_2": [
+   "ssi_programme"
+  ],
+  "talk_vaccines_3": [
+   "ssi_programme"
+  ],
+  "talk_vaccines_4": [
+   "ssi_programme"
+  ],
+  "step_why_vaccine_train": [
+   "sundhed_vaccination"
+  ],
+  "step_why_vaccine_others": [
+   "ssi_programme"
+  ],
+  "step_why_vaccine_free": [
+   "ssi_programme"
+  ],
+  "talk_medicine_1": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_2": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_3": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_medicine_4": [
+   "sundhed_antibiotics",
+   "sundhed_cold"
+  ],
+  "talk_medicine_5": [
+   "sundhed_antibiotics_children"
+  ],
+  "talk_medicine_6": [
+   "sundhed_kids_medicine"
+  ],
+  "close_medicine_1": [
+   "sundhed_kids_medicine"
+  ],
+  "step_why_antibiotics_cold": [
+   "sundhed_cold",
+   "sundhed_antibiotics"
+  ],
+  "step_why_read_package": [
+   "sundhed_kids_medicine"
+  ],
+  "step_why_ask_who": [
+   "sundhed_kids_medicine"
+  ],
+  "talk_first_aid_1": [
+   "sundhed_wounds"
+  ],
+  "talk_first_aid_2": [
+   "sundhed_wounds"
+  ],
+  "talk_first_aid_3": [
+   "sundhed_burns"
+  ],
+  "talk_first_aid_4": [
+   "sundhed_burns",
+   "sundhed_wounds_big"
+  ],
+  "step_why_small_cut": [
+   "sundhed_wounds"
+  ],
+  "step_why_burn_water": [
+   "sundhed_burns"
+  ],
+  "step_why_big_burn": [
+   "sundhed_burns"
+  ],
+  "qa_bacteria_virus": [
+   "sundhed_antibiotics"
+  ],
+  "qa_vaccine_how": [
+   "sundhed_vaccination"
+  ],
+  "qa_wash_long": [
+   "sst_handwash_poster"
+  ],
+  "qa_cold_spread": [
+   "sundhed_cold"
+  ],
+  "qa_antibiotics_cold": [
+   "sundhed_cold"
+  ],
+  "wash_start": [
+   "sst_handwash_poster",
+   "sst_ren_rutine"
+  ]
+ },
+ "frames": [
+  "close_hands_1",
+  "talk_being_sick_4",
+  "step_why_tell_grownup",
+  "talk_doctor_vaccine_1",
+  "talk_doctor_vaccine_4",
+  "step_why_ask_doctor"
+ ]
+}

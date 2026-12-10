@@ -1,0 +1,4 @@
+# hands, level 1 (about 4–8 years): every question of the topic
+- id: level_1
+  grade: p4
+  params: {questions: [before_food, wash_long, forgotten_spots]}

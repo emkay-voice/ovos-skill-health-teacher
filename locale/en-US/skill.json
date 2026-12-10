@@ -1,0 +1,31 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Health Teacher",
+ "description": "Hygiene, germs, illness and medicine: a hand washing buddy, coughs and sneezes in your sleeve, how illnesses spread, vaccines, and medicine only from a grown-up. Never doses or diagnoses, always where to call. Built on sundhed.dk, the Danish Health Authority and Statens Serum Institut. The texts are not reviewed by a health professional yet.",
+ "examples": [
+  "Let's wash our hands.",
+  "Teach me about health.",
+  "Tell me about bacteria and viruses.",
+  "Let's talk about vaccines.",
+  "Tell me about medicine.",
+  "What's the difference between bacteria and viruses?",
+  "How do vaccines work?",
+  "How long should you wash your hands?",
+  "Who do I call when I'm ill?",
+  "It's Sofie's turn"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

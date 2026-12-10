@@ -1,0 +1,4 @@
+# first_aid, level 2 (about 9–12 years): every question of the topic
+- id: level_2
+  grade: g3
+  params: {questions: [small_cut, burn_water, big_burn]}

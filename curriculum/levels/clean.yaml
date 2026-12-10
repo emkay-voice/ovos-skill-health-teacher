@@ -1,0 +1,4 @@
+# clean, level 1 (about 4–8 years): every question of the topic
+- id: level_1
+  grade: p4
+  params: {questions: [own_towel, lice_dirty, nails_dirt]}

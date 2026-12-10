@@ -1,0 +1,4 @@
+# vaccines, level 2 (about 9–12 years): every question of the topic
+- id: level_2
+  grade: g3
+  params: {questions: [vaccine_train, vaccine_others, vaccine_free]}

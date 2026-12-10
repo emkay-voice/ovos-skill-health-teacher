@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "When the doctor is closed, you can call {after_hours} on {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "When the doctor is closed, you can call {after_hours}. The number is on {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "When the doctor is closed, you can call {after_hours}."
+ ],
+ "care_checked": [
+  "Checked {date} · {site}"
+ ],
+ "care_doctor": [
+  "The grown-up can call your own doctor."
+ ],
+ "care_emergency": [
+  "If someone is in danger right now, call {emergency}."
+ ],
+ "care_emergency_name": [
+  "Emergency number"
+ ],
+ "care_intro": [
+  "If you get ill or hurt, tell a grown-up."
+ ],
+ "care_poison": [
+  "If someone has put something in their mouth they shouldn't have, call {poison} on {poison_number}."
+ ],
+ "care_title": [
+  "Who to call"
+ ],
+ "close_hands_1": [
+  "Would you like to practise? Say \"let's wash our hands\", and I'll wash my hands with you."
+ ],
+ "close_medicine_1": [
+  "Remember: medicine only from a grown-up, and questions about medicine to the pharmacy or the doctor."
+ ],
+ "close_medicine_safety_1": [
+  "How much medicine to take is on the package or the prescription. The pharmacy or the doctor can answer questions about medicine."
+ ],
+ "hint_being_sick": [
+  "Think about what the body needs to get well."
+ ],
+ "hint_clean": [
+  "Think about where bacteria can hide."
+ ],
+ "hint_doctor_vaccine": [
+  "A vaccine helps look after the body."
+ ],
+ "hint_first_aid": [
+  "The first thing is always to get a grown-up."
+ ],
+ "hint_germs": [
+  "Bacteria and viruses are very, very small."
+ ],
+ "hint_hands": [
+  "Think about where dirt can hide."
+ ],
+ "hint_immune": [
+  "The body has its own defenders."
+ ],
+ "hint_infections": [
+  "Think about how it gets from one person to another."
+ ],
+ "hint_medicine": [
+  "Antibiotics work on bacteria."
+ ],
+ "hint_medicine_safety": [
+  "Medicine only comes from a grown-up."
+ ],
+ "hint_sneeze": [
+  "Think about what your hand touches afterwards."
+ ],
+ "hint_vaccines": [
+  "A vaccine teaches the body something."
+ ],
+ "opt_a_friend": [
+  "a friend"
+ ],
+ "opt_a_grownup": [
+  "a grown-up"
+ ],
+ "opt_all_done": [
+  "he's done"
+ ],
+ "opt_bacteria": [
+  "bacteria"
+ ],
+ "opt_be_quiet": [
+  "keep quiet"
+ ],
+ "opt_broken": [
+  "the immune system is broken"
+ ],
+ "opt_by_itself": [
+  "it just comes by itself"
+ ],
+ "opt_call_emergency": [
+  "call for help"
+ ],
+ "opt_can_see": [
+  "yes"
+ ],
+ "opt_clean_plaster": [
+  "wash it clean and put a plaster on"
+ ],
+ "opt_clean_towel": [
+  "a clean towel each"
+ ],
+ "opt_colour": [
+  "give the blood its colour"
+ ],
+ "opt_cough_hands": [
+  "with coughs, sneezes and hands"
+ ],
+ "opt_defend": [
+  "defend the body"
+ ],
+ "opt_eat_now": [
+  "eat straight away"
+ ],
+ "opt_expensive": [
+  "they're expensive"
+ ],
+ "opt_fact": [
+  "fact"
+ ],
+ "opt_false": [
+  "false"
+ ],
+ "opt_free": [
+  "they're free"
+ ],
+ "opt_get_grownup": [
+  "get a grown-up"
+ ],
+ "opt_go_anyway": [
+  "go to school anyway"
+ ],
+ "opt_how_to_use": [
+  "it says how to use it"
+ ],
+ "opt_in_hand": [
+  "into his hand"
+ ],
+ "opt_in_sleeve": [
+  "into his sleeve"
+ ],
+ "opt_just_plaster": [
+  "just put a plaster on"
+ ],
+ "opt_keep_quiet": [
+  "keep it to himself"
+ ],
+ "opt_leave_dirt": [
+  "leave the dirt in"
+ ],
+ "opt_looks_nice": [
+  "it looks nice"
+ ],
+ "opt_makes_sick": [
+  "to get ill"
+ ],
+ "opt_many_viruses": [
+  "there are lots of different cold viruses"
+ ],
+ "opt_may_ask": [
+  "you may ask"
+ ],
+ "opt_missing_spots": [
+  "he has missed his thumbs and between his fingers"
+ ],
+ "opt_myself": [
+  "myself"
+ ],
+ "opt_myth": [
+  "myth"
+ ],
+ "opt_never_others": [
+  "say no thank you and tell a grown-up"
+ ],
+ "opt_palms_enough": [
+  "her palms are enough"
+ ],
+ "opt_pharmacy_doctor": [
+  "the pharmacy or the doctor"
+ ],
+ "opt_play_on": [
+  "go on playing"
+ ],
+ "opt_protects": [
+  "to be protected"
+ ],
+ "opt_quick_splash": [
+  "a quick splash"
+ ],
+ "opt_rest_drink": [
+  "rest and something to drink"
+ ],
+ "opt_run_around": [
+  "running around all day"
+ ],
+ "opt_share_ok": [
+  "take the pill"
+ ],
+ "opt_shared_towel": [
+  "the big one is fine"
+ ],
+ "opt_soap_water": [
+  "soap and water"
+ ],
+ "opt_song_long": [
+  "as long as a little song"
+ ],
+ "opt_spirit_only": [
+  "hand sanitiser"
+ ],
+ "opt_stay_home": [
+  "stay at home"
+ ],
+ "opt_tell_grownup": [
+  "tell a grown-up"
+ ],
+ "opt_too_small": [
+  "no, it's too small"
+ ],
+ "opt_trains": [
+  "train the immune system"
+ ],
+ "opt_true": [
+  "true"
+ ],
+ "opt_try_one": [
+  "taste one"
+ ],
+ "opt_virus": [
+  "a virus"
+ ],
+ "opt_wait_see": [
+  "wait and see"
+ ],
+ "opt_wash_after": [
+  "wash her hands"
+ ],
+ "opt_wash_first": [
+  "wash her hands first"
+ ],
+ "opt_wash_tips": [
+  "her fingertips too"
+ ],
+ "opt_water_grownup": [
+  "lukewarm water and get a grown-up"
+ ],
+ "poison_emergency": [
+  "If someone feels poorly, or won't wake up, call {emergency} now."
+ ],
+ "poison_heard": [
+  "Good that you told me. Get a grown-up straight away."
+ ],
+ "poison_line": [
+  "The grown-up can call {poison} on {poison_number}. They know what to do."
+ ],
+ "poison_no_line": [
+  "The grown-up can call the doctor and say what has happened."
+ ],
+ "progress_none": [
+  "We haven't gone through anything about health yet, {name}."
+ ],
+ "progress_talked": [
+  "{name} and I have gone through {topics}."
+ ],
+ "q_after_nose": [
+  "Sofie has blown her nose. What now – wash her hands, or go on playing?"
+ ],
+ "q_antibiotics_cold": [
+  "Myth or fact: antibiotics help against a cold."
+ ],
+ "q_ask_doctor": [
+  "May you ask the doctor questions, or should you keep quiet?"
+ ],
+ "q_ask_who": [
+  "Who can say how much medicine to take – the pharmacy or the doctor, or a friend?"
+ ],
+ "q_before_food": [
+  "Ida has been playing in the garden, and now it's dinner time. Should she wash her hands first, or eat straight away?"
+ ],
+ "q_big_burn": [
+  "Someone has badly burnt a large part of their arm. Do you call {emergency}, or just put a plaster on?"
+ ],
+ "q_burn_water": [
+  "Asta has burnt her finger on a hot pan. What do you do – hold the finger under lukewarm running water and get a grown-up, or wait and see?"
+ ],
+ "q_chickenpox_once": [
+  "True or false: most people who have had chickenpox are immune for the rest of their lives."
+ ],
+ "q_cold_cause": [
+  "Bacteria or virus: what causes a cold?"
+ ],
+ "q_cold_goes": [
+  "True or false: a cold usually gets better by itself."
+ ],
+ "q_cold_rest": [
+  "Lærke has a cold. What helps her body most – rest and something to drink, or running around all day?"
+ ],
+ "q_forgotten_spots": [
+  "Noah only washes the insides of his hands. Has he missed his thumbs and between his fingers, or is he done?"
+ ],
+ "q_found_pills": [
+  "Your little brother has found a packet of pills on the table. What do you do – get a grown-up straight away, or taste one?"
+ ],
+ "q_friends_medicine": [
+  "Freja has a headache. Her friend says: \"You can have one of my pills.\" Should Freja say no thank you and tell a grown-up, or take the pill?"
+ ],
+ "q_germs_see": [
+  "Can you see a virus with your eyes? No, it's too small – or yes?"
+ ],
+ "q_germs_spread": [
+  "How does a cold get from one person to another – with coughs, sneezes and hands, or does it just come by itself?"
+ ],
+ "q_good_bacteria": [
+  "True or false: all bacteria are dangerous."
+ ],
+ "q_lice_dirty": [
+  "True or false: you only get lice if you're dirty."
+ ],
+ "q_many_colds": [
+  "Why can you catch a cold again and again – because there are lots of different cold viruses, or because the immune system is broken?"
+ ],
+ "q_memory_cells": [
+  "True or false: the body can remember an illness it has had before."
+ ],
+ "q_nails_dirt": [
+  "Clara has dirt under her nails. Should she wash her fingertips too, or are her palms enough?"
+ ],
+ "q_own_towel": [
+  "In the classroom there's one big towel everybody uses. Is a clean towel each better, or is the big one fine?"
+ ],
+ "q_read_package": [
+  "Why does the grown-up read the package before you get medicine – because it says how to use it, or because it looks nice?"
+ ],
+ "q_sick_home": [
+  "Malte has a fever and feels poorly. Should he stay at home, or go to school anyway?"
+ ],
+ "q_small_cut": [
+  "Sebastian has a little graze on his knee. What's the good next step – wash it clean and put a plaster on, or leave the dirt in?"
+ ],
+ "q_sneeze_where": [
+  "Emil is about to sneeze. Should he sneeze into his sleeve or into his hand?"
+ ],
+ "q_stomach_hands": [
+  "When there's a tummy bug around – should you wash your hands with soap and water, or is hand sanitiser enough?"
+ ],
+ "q_tell_grownup": [
+  "Oscar has a tummy ache and feels poorly. Should he tell a grown-up, or keep it to himself?"
+ ],
+ "q_vaccine_free": [
+  "What do the childhood vaccinations cost in Denmark – they're free, or they're expensive?"
+ ],
+ "q_vaccine_others": [
+  "True or false: vaccines can also protect small babies who aren't vaccinated yet."
+ ],
+ "q_vaccine_train": [
+  "What does a vaccine do – train the immune system, or make you ill?"
+ ],
+ "q_vaccine_why": [
+  "Why do children get vaccines – to be protected against illnesses, or to get ill?"
+ ],
+ "q_wash_long": [
+  "How long should you rub in the soap – as long as a little song, or just a quick splash?"
+ ],
+ "q_white_cells": [
+  "What do white blood cells do – defend the body, or give the blood its colour?"
+ ],
+ "q_who_gives": [
+  "Who may give you medicine – a grown-up, or can you take it yourself?"
+ ],
+ "qa_antibiotics_cold": [
+  "No. Antibiotics don't work against a cold, because a cold is caused by a virus. It gets better by itself. That's what sundhed.dk says."
+ ],
+ "qa_bacteria_virus": [
+  "Both bacteria and viruses can make us ill, but lots of bacteria are good. Antibiotics work against bacteria, but not against viruses – so they don't help against a cold. That's what sundhed.dk says."
+ ],
+ "qa_cold_spread": [
+  "Yes. A cold spreads when you cough, sneeze and blow your nose – and a lot on hands and things. That's what sundhed.dk says."
+ ],
+ "qa_offer_talk": [
+  "Shall we talk more about {topic}?"
+ ],
+ "qa_offer_wash": [
+  "Shall I wash my hands with you?"
+ ],
+ "qa_vaccine_how": [
+  "A vaccine trains the immune system, so the body can quickly stop the illness if it comes. That's what sundhed.dk says."
+ ],
+ "qa_wash_long": [
+  "Rub the soap in for 15 to 20 seconds – your palms, the backs of your hands, between your fingers, round your thumbs, your fingertips and your wrists. Then rinse and dry. That's what the Danish Health Authority says."
+ ],
+ "refer_dose": [
+  "The pharmacy or the doctor can answer that – it's also on the package or the prescription. Would you like the number?"
+ ],
+ "refer_dose_short": [
+  "How much medicine to take is something the pharmacy or the doctor can answer – it's also on the package or the prescription."
+ ],
+ "refer_numbers": [
+  "Here are the numbers."
+ ],
+ "refer_sick": [
+  "I can't tell whether someone is ill – the doctor can. Tell a grown-up. Would you like the number?"
+ ],
+ "refer_sick_short": [
+  "I can't tell whether someone is ill – the doctor can. Tell a grown-up."
+ ],
+ "step_why_after_nose": [
+  "After blowing your nose, you wash your hands. Then the virus doesn't stay on them."
+ ],
+ "step_why_antibiotics_cold": [
+  "Myth. A cold is caused by a virus, and antibiotics don't work against viruses."
+ ],
+ "step_why_ask_doctor": [
+  "You may always ask the doctor what's going to happen, and why."
+ ],
+ "step_why_ask_who": [
+  "The pharmacy or the doctor. It's also on the package or the prescription."
+ ],
+ "step_why_before_food": [
+  "Before you eat, you wash your hands – especially after playing outside. Then dirt and bacteria don't end up in the food."
+ ],
+ "step_why_big_burn": [
+  "You call {emergency}. A big burn needs a doctor straight away."
+ ],
+ "step_why_burn_water": [
+  "Under lukewarm running water straight away, for a long time. And get a grown-up."
+ ],
+ "step_why_chickenpox_once": [
+  "True. Most people get chickenpox when they're small and are immune for the rest of their lives."
+ ],
+ "step_why_cold_cause": [
+  "A virus. A cold is always caused by a virus."
+ ],
+ "step_why_cold_goes": [
+  "True. A cold gets better by itself. There's no medicine that makes it shorter."
+ ],
+ "step_why_cold_rest": [
+  "Rest and something to drink. Then the body can use its strength to get well."
+ ],
+ "step_why_forgotten_spots": [
+  "Thumbs, between the fingers and fingertips are often forgotten. The soap has to reach them all."
+ ],
+ "step_why_found_pills": [
+  "Get a grown-up straight away. If he has eaten any, the grown-up calls for help."
+ ],
+ "step_why_friends_medicine": [
+  "No thank you, and tell a grown-up. You never take someone else's medicine."
+ ],
+ "step_why_germs_see": [
+  "No. Bacteria and viruses are far too small to see."
+ ],
+ "step_why_germs_spread": [
+  "With coughs, sneezes and hands. A cold is caused by a virus that spreads."
+ ],
+ "step_why_good_bacteria": [
+  "False. Lots of bacteria are good and live in us all the time. Only a few make us ill."
+ ],
+ "step_why_lice_dirty": [
+  "False. Anyone can get lice, and ordinary shampoo doesn't wash them out. Lice have nothing to do with being dirty."
+ ],
+ "step_why_many_colds": [
+  "Because there are lots of different cold viruses. You become immune to one, but not to the others."
+ ],
+ "step_why_memory_cells": [
+  "True. The body keeps memory cells, so it can fight faster next time."
+ ],
+ "step_why_nails_dirt": [
+  "Fingertips and nails too. That's where dirt hides."
+ ],
+ "step_why_own_towel": [
+  "A clean towel each is best. A towel lots of people use can spread bacteria."
+ ],
+ "step_why_read_package": [
+  "Because it says how to use the medicine. You always do that first."
+ ],
+ "step_why_sick_home": [
+  "When you're ill, you stay at home until you're well again. It's good for you – and the others don't catch it."
+ ],
+ "step_why_small_cut": [
+  "Wash it clean and put a plaster on. Then the bacteria don't get in."
+ ],
+ "step_why_sneeze_where": [
+  "Into his sleeve. His hand touches all sorts of things afterwards, and the virus comes along."
+ ],
+ "step_why_stomach_hands": [
+  "Soap and water. With a tummy bug, hand sanitiser alone isn't enough."
+ ],
+ "step_why_tell_grownup": [
+  "Tell a grown-up. The grown-up can look after him and find out whether to call the doctor."
+ ],
+ "step_why_vaccine_free": [
+  "They're free. The childhood vaccination programme is offered to every child."
+ ],
+ "step_why_vaccine_others": [
+  "True. When the bigger ones are vaccinated, they don't pass it on to the little ones so easily."
+ ],
+ "step_why_vaccine_train": [
+  "It trains the immune system, so the body can stop the illness quickly."
+ ],
+ "step_why_vaccine_why": [
+  "To be protected. The vaccine teaches the body to know the illness, so it can fight back."
+ ],
+ "step_why_wash_long": [
+  "Rub the soap in for 15 to 20 seconds. A little song is a good clock."
+ ],
+ "step_why_white_cells": [
+  "They defend the body. White blood cells fight bacteria and viruses."
+ ],
+ "step_why_who_gives": [
+  "A grown-up. Medicine only comes from a grown-up."
+ ],
+ "subject": [
+  "health"
+ ],
+ "talk_being_sick_1": [
+  "When you're ill, your body is busy getting well. It needs rest."
+ ],
+ "talk_being_sick_2": [
+  "It's good to drink something, water for example."
+ ],
+ "talk_being_sick_3": [
+  "When you're ill, you stay at home until you're well, so you don't pass it on."
+ ],
+ "talk_being_sick_4": [
+  "And there should be a grown-up looking after you. Always tell a grown-up when you feel poorly."
+ ],
+ "talk_bye": [
+  "Thank you for talking with me, {name}."
+ ],
+ "talk_clean_1": [
+  "Dirt can hide under your nails. So you wash your fingertips and nails too when you wash your hands."
+ ],
+ "talk_clean_2": [
+  "Dry your hands on a clean towel. A towel lots of people use can spread bacteria from one to another."
+ ],
+ "talk_clean_3": [
+  "And you don't share a spoon, a fork or a cup with others."
+ ],
+ "talk_clean_4": [
+  "Head lice have nothing to do with being dirty. Anyone can get lice. They spread when heads are close together, or when you share a hat, a brush or a comb."
+ ],
+ "talk_doctor_vaccine_1": [
+  "At the doctor's, the doctor looks and listens, and you can always ask what's going to happen."
+ ],
+ "talk_doctor_vaccine_2": [
+  "A vaccine is a little jab that teaches the body to know an illness. Then the body can fight back if the illness comes."
+ ],
+ "talk_doctor_vaccine_3": [
+  "In Denmark, every child is offered free vaccines against several serious illnesses. It's called the childhood vaccination programme."
+ ],
+ "talk_doctor_vaccine_4": [
+  "A jab can sting a little. It's quite all right to find it a bit scary – and to hold a grown-up's hand."
+ ],
+ "talk_first_aid_1": [
+  "You clean a small cut with clean water and a little mild soap. Then a plaster goes on."
+ ],
+ "talk_first_aid_2": [
+  "The plaster keeps the cut clean, so bacteria don't get in."
+ ],
+ "talk_first_aid_3": [
+  "If you burn yourself, the burnt place goes under running, lukewarm water straight away – for a long time, at least 20 minutes. And get a grown-up."
+ ],
+ "talk_first_aid_4": [
+  "For big cuts or big burns, you call {emergency}."
+ ],
+ "talk_germs_1": [
+  "Bacteria and viruses are so small that you can't see them with your eyes."
+ ],
+ "talk_germs_2": [
+  "Lots of bacteria are good. They live in us all the time, in our tummy for example. Only a few bacteria and viruses can make us ill."
+ ],
+ "talk_germs_3": [
+  "They get from one person to another when we cough and sneeze, and on our hands. That's why washing your hands helps."
+ ],
+ "talk_germs_4": [
+  "The body is good at fighting back. Often you get well by yourself."
+ ],
+ "talk_hands_1": [
+  "We wash our hands to get dirt, bacteria and viruses off, so we don't get ill – and don't pass it on to others."
+ ],
+ "talk_hands_2": [
+  "You wash your hands after the toilet, before you eat, after blowing your nose, after playing outside, and when your hands are dirty."
+ ],
+ "talk_hands_3": [
+  "First water on your hands, then soap. Rub the soap in everywhere: your palms, the backs of your hands, between your fingers, round your thumbs, your fingertips and your wrists."
+ ],
+ "talk_hands_4": [
+  "Rub the soap in for 15 to 20 seconds – as long as a little song. Then rinse the soap off well and dry your hands."
+ ],
+ "talk_immune_1": [
+  "The body has its own defence against bacteria and viruses. It's called the immune system."
+ ],
+ "talk_immune_2": [
+  "Your skin is like a wall that keeps bacteria out. That's why it matters to keep a cut clean."
+ ],
+ "talk_immune_3": [
+  "White blood cells are the body's defenders. They're made in the bone marrow and fight bacteria and viruses."
+ ],
+ "talk_immune_4": [
+  "When the body has fought an illness, it remembers it. Next time the defence is quicker."
+ ],
+ "talk_immune_5": [
+  "After a cold you're immune to that very virus – but there are lots of others."
+ ],
+ "talk_infections_1": [
+  "A cold is caused by a virus. It spreads with coughs, sneezes and hands, and it usually gets better within a week or two."
+ ],
+ "talk_infections_2": [
+  "Flu is caused by a virus too. So antibiotics don't help against flu either."
+ ],
+ "talk_infections_3": [
+  "A tummy bug spreads from sick and diarrhoea, on hands, things and food. The most important thing is to drink enough. And to wash your hands with soap and water after the toilet and before you eat."
+ ],
+ "talk_infections_4": [
+  "Chickenpox is a childhood illness with a fever and blisters on the skin. It spreads very easily, but most people who have had it are immune for the rest of their lives."
+ ],
+ "talk_infections_5": [
+  "You avoid a lot of spreading by washing your hands, coughing and sneezing into your sleeve, and staying at home when you're ill."
+ ],
+ "talk_medicine_1": [
+  "Medicine can be pills, liquid medicine or cream. The doctor or the pharmacy knows which is right."
+ ],
+ "talk_medicine_2": [
+  "How much to take is on the package or the prescription – and it's different from child to child. Children aren't small grown-ups."
+ ],
+ "talk_medicine_3": [
+  "So a grown-up always reads the package and the leaflet first. If in doubt, you ask the pharmacy or the doctor."
+ ],
+ "talk_medicine_4": [
+  "Antibiotics are medicine against bacteria. They don't work against viruses – so not against a cold."
+ ],
+ "talk_medicine_5": [
+  "If you use antibiotics when you don't need them, bacteria can become resistant. Then the medicine stops working."
+ ],
+ "talk_medicine_6": [
+  "Medicine only comes from a grown-up, and it's kept where small children can't reach it."
+ ],
+ "talk_medicine_safety_1": [
+  "Medicine can help when you're ill. But the wrong medicine can be dangerous."
+ ],
+ "talk_medicine_safety_2": [
+  "So you only get medicine from a grown-up – never something you find yourself."
+ ],
+ "talk_medicine_safety_3": [
+  "You never take someone else's medicine. It's for the person the doctor gave it to."
+ ],
+ "talk_medicine_safety_4": [
+  "Medicine has to be kept where small children can't reach it."
+ ],
+ "talk_sneeze_1": [
+  "When you cough and sneeze, tiny drops come out. They can carry viruses that spread."
+ ],
+ "talk_sneeze_2": [
+  "So you cough and sneeze into your sleeve – not your hand. Your hand touches door handles and toys afterwards."
+ ],
+ "talk_sneeze_3": [
+  "After blowing your nose, you wash your hands."
+ ],
+ "talk_sneeze_4": [
+  "When you're ill, you stay at home, so you don't pass it on to the others."
+ ],
+ "talk_start": [
+  "Let's talk about {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "A vaccine trains the immune system. If the body later meets the real illness, it can quickly make antibodies and stop it before you get ill."
+ ],
+ "talk_vaccines_2": [
+  "In Denmark, every child is offered free vaccines in the childhood vaccination programme – from when you're very small until you're about 12."
+ ],
+ "talk_vaccines_3": [
+  "The programme protects against measles, mumps, rubella, whooping cough, tetanus and polio, among others."
+ ],
+ "talk_vaccines_4": [
+  "Vaccines don't only protect the person who gets them. They protect the people around them too, such as very young babies."
+ ],
+ "topic_being_sick": [
+  "being ill"
+ ],
+ "topic_clean": [
+  "nails, hair and towels"
+ ],
+ "topic_doctor_vaccine": [
+  "the doctor and vaccines"
+ ],
+ "topic_first_aid": [
+  "small first aid"
+ ],
+ "topic_germs": [
+  "bacteria and viruses"
+ ],
+ "topic_hands": [
+  "hands and hand washing"
+ ],
+ "topic_immune": [
+  "the immune system"
+ ],
+ "topic_infections": [
+  "how illnesses spread"
+ ],
+ "topic_medicine": [
+  "medicine and antibiotics"
+ ],
+ "topic_medicine_safety": [
+  "medicine and safety"
+ ],
+ "topic_sneeze": [
+  "coughs and sneezes"
+ ],
+ "topic_unknown": [
+  "I don't know that topic. I can talk about {topics}."
+ ],
+ "topic_vaccines": [
+  "how vaccines work"
+ ],
+ "wash_backs": [
+  "Over the back of your hand – one, then the other."
+ ],
+ "wash_between": [
+  "Lace your fingers – wash in between."
+ ],
+ "wash_done": [
+  "There! Your hands are clean now. Well done!"
+ ],
+ "wash_dry": [
+  "And dry them well on a clean towel."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Fingertips in your palm – scritch, scratch, scritch."
+ ],
+ "wash_palms": [
+  "Rub, rub, rub – palm to palm."
+ ],
+ "wash_rinse": [
+  "Rinse the soap off under the water."
+ ],
+ "wash_soap": [
+  "A little soap – and off we go!"
+ ],
+ "wash_start": [
+  "Come on, let's wash our hands together! Sing along if you like."
+ ],
+ "wash_stopped": [
+  "All right, we'll stop washing."
+ ],
+ "wash_thumbs": [
+  "Hold your thumb and twist it round."
+ ],
+ "wash_title": [
+  "Hand washing"
+ ],
+ "wash_wet": [
+  "Hands in the water – splish, splash, splosh!"
+ ],
+ "wash_wrists": [
+  "Round your wrist – lots of people forget."
+ ]
+}

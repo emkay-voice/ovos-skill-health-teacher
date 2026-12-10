@@ -1,0 +1,4 @@
+# being_sick, level 1 (about 4–8 years): every question of the topic
+- id: level_1
+  grade: p4
+  params: {questions: [cold_rest, cold_goes, tell_grownup]}

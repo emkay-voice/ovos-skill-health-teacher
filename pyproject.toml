@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-health-teacher"
+version = "0.1.0a1"
+description = "Alpha, not yet reviewed by a health professional. Hygiene, germs, illness and medicine by voice: a hand washing buddy, coughs and sneezes, how illnesses spread, vaccines, medicine only from a grown-up – never doses or diagnoses, always where to call. Made for Emkay, works on any OpenVoiceOS."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "education", "teacher", "kids", "health", "hygiene", "hand washing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-teacher-core[skill]>=0.1.0a41",
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-health-teacher"
+Issues = "https://github.com/emkay-voice/ovos-skill-health-teacher/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-health-teacher.emkay-voice" = "ovos_skill_health_teacher:HealthTeacherSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_health_teacher", "ovos_skill_health_teacher.engines"]
+
+[tool.setuptools.package-dir]
+ovos_skill_health_teacher = ""
+"ovos_skill_health_teacher.engines" = "engines"
+
+[tool.setuptools.package-data]
+ovos_skill_health_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "*.json", "*.png", "*.svg"]

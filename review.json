@@ -1,0 +1,4153 @@
+{
+ "_about": "Every text the health teacher says, shows or listens for, and whether a health professional has read it through. A text is reviewed when it has a reviewer ('by'), their profession ('role': one of '_roles' – a doctor, nurse, health visitor (sundhedsplejerske) or pharmacist) and a date. Languages other than da-DK and en-US are machine translated. Releases other than alphas are blocked until every text in every language is reviewed (the workflow's 'reviewed' job, tools/review.py --check).",
+ "_roles": [
+  "doctor",
+  "nurse",
+  "health_visitor",
+  "pharmacist"
+ ],
+ "da-DK": {
+  "ask_care.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ask_dose.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ask_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "care_numbers.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "handwash.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "health_poison.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "medicine_question.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_a_friend.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_a_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_all_done.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_bacteria.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_be_quiet.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_broken.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_by_itself.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_call_emergency.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_can_see.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_clean_plaster.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_clean_towel.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_colour.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_cough_hands.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_defend.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_eat_now.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_expensive.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_fact.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_free.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_get_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_go_anyway.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_how_to_use.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_in_hand.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_in_sleeve.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_just_plaster.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_keep_quiet.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_leave_dirt.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_looks_nice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_makes_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_many_viruses.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_may_ask.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_missing_spots.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_myself.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_myth.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_never_others.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_palms_enough.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_pharmacy_doctor.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_play_on.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_protects.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_quick_splash.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_rest_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_run_around.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_share_ok.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_shared_towel.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_soap_water.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_song_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_spirit_only.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_stay_home.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_tell_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_too_small.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_trains.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_try_one.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_virus.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wait_see.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_after.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_first.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_tips.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_water_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_antibiotics_cold.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_bacteria_virus.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_cold_spread.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_vaccine_how.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_wash_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "sick_question.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours_find": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours_noline": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_checked": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_emergency_name": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_intro": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_poison": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_title": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_hands_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_medicine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_medicine_safety_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_being_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_clean": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_doctor_vaccine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_first_aid": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_germs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_immune": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_infections": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_medicine_safety": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_sneeze": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_vaccines": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_a_friend": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_a_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_all_done": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_be_quiet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_broken": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_by_itself": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_call_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_can_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_clean_plaster": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_clean_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_colour": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_cough_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_defend": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_eat_now": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_expensive": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_fact": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_false": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_get_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_go_anyway": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_how_to_use": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_in_hand": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_in_sleeve": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_just_plaster": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_keep_quiet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_leave_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_looks_nice": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_makes_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_many_viruses": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_may_ask": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_missing_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_myself": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_myth": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_never_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_palms_enough": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_pharmacy_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_play_on": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_protects": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_quick_splash": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_rest_drink": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_run_around": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_share_ok": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_shared_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_soap_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_song_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_spirit_only": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_stay_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_too_small": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_trains": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_true": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_try_one": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_virus": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wait_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_after": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_first": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_tips": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_water_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_heard": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_line": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_no_line": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:progress_none": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:progress_talked": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_after_nose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_ask_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_ask_who": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_before_food": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_big_burn": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_burn_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_chickenpox_once": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_cause": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_goes": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_rest": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_forgotten_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_found_pills": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_friends_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_germs_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_germs_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_good_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_lice_dirty": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_many_colds": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_memory_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_nails_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_own_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_read_package": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_sick_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_small_cut": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_sneeze_where": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_stomach_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_train": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_why": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_white_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_who_gives": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_bacteria_virus": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_cold_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_offer_talk": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_offer_wash": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_vaccine_how": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_dose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_dose_short": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_numbers": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_sick_short": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_after_nose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_ask_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_ask_who": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_before_food": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_big_burn": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_burn_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_chickenpox_once": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_cause": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_goes": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_rest": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_forgotten_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_found_pills": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_friends_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_germs_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_germs_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_good_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_lice_dirty": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_many_colds": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_memory_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_nails_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_own_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_read_package": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_sick_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_small_cut": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_sneeze_where": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_stomach_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_train": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_why": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_white_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_who_gives": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:subject": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_bye": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_6": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_start": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_being_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_clean": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_doctor_vaccine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_first_aid": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_germs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_immune": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_infections": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_medicine_safety": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_sneeze": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_unknown": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_vaccines": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_backs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_between": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_done": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_dry": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_left": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_nails": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_palms": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_rinse": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_soap": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_start": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_stopped": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_thumbs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_title": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_wet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_wrists": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_being_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_clean.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_doctor_vaccine.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_first_aid.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_germs.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_hands.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_immune.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_infections.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_medicine.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_medicine_safety.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_sneeze.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_vaccines.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  }
+ },
+ "en-US": {
+  "ask_care.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ask_dose.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ask_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "care_numbers.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "handwash.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "health_poison.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "medicine_question.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_a_friend.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_a_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_all_done.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_bacteria.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_be_quiet.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_broken.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_by_itself.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_call_emergency.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_can_see.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_clean_plaster.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_clean_towel.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_colour.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_cough_hands.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_defend.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_eat_now.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_expensive.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_fact.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_free.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_get_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_go_anyway.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_how_to_use.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_in_hand.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_in_sleeve.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_just_plaster.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_keep_quiet.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_leave_dirt.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_looks_nice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_makes_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_many_viruses.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_may_ask.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_missing_spots.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_myself.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_myth.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_never_others.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_palms_enough.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_pharmacy_doctor.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_play_on.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_protects.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_quick_splash.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_rest_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_run_around.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_share_ok.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_shared_towel.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_soap_water.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_song_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_spirit_only.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_stay_home.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_tell_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_too_small.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_trains.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_try_one.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_virus.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wait_see.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_after.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_first.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_wash_tips.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "opt_water_grownup.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_antibiotics_cold.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_bacteria_virus.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_cold_spread.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_vaccine_how.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_wash_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "sick_question.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours_find": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_after_hours_noline": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_checked": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_emergency_name": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_intro": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_poison": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:care_title": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_hands_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_medicine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:close_medicine_safety_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_being_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_clean": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_doctor_vaccine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_first_aid": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_germs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_immune": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_infections": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_medicine_safety": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_sneeze": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:hint_vaccines": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_a_friend": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_a_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_all_done": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_be_quiet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_broken": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_by_itself": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_call_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_can_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_clean_plaster": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_clean_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_colour": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_cough_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_defend": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_eat_now": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_expensive": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_fact": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_false": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_get_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_go_anyway": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_how_to_use": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_in_hand": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_in_sleeve": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_just_plaster": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_keep_quiet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_leave_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_looks_nice": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_makes_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_many_viruses": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_may_ask": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_missing_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_myself": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_myth": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_never_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_palms_enough": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_pharmacy_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_play_on": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_protects": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_quick_splash": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_rest_drink": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_run_around": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_share_ok": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_shared_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_soap_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_song_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_spirit_only": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_stay_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_too_small": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_trains": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_true": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_try_one": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_virus": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wait_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_after": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_first": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_wash_tips": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:opt_water_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_emergency": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_heard": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_line": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:poison_no_line": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:progress_none": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:progress_talked": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_after_nose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_ask_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_ask_who": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_before_food": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_big_burn": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_burn_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_chickenpox_once": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_cause": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_goes": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_cold_rest": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_forgotten_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_found_pills": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_friends_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_germs_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_germs_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_good_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_lice_dirty": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_many_colds": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_memory_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_nails_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_own_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_read_package": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_sick_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_small_cut": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_sneeze_where": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_stomach_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_train": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_vaccine_why": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_white_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:q_who_gives": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_bacteria_virus": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_cold_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_offer_talk": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_offer_wash": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_vaccine_how": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:qa_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_dose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_dose_short": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_numbers": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:refer_sick_short": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_after_nose": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_antibiotics_cold": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_ask_doctor": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_ask_who": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_before_food": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_big_burn": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_burn_water": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_chickenpox_once": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_cause": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_goes": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_cold_rest": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_forgotten_spots": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_found_pills": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_friends_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_germs_see": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_germs_spread": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_good_bacteria": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_lice_dirty": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_many_colds": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_memory_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_nails_dirt": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_own_towel": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_read_package": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_sick_home": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_small_cut": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_sneeze_where": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_stomach_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_tell_grownup": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_free": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_others": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_train": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_vaccine_why": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_wash_long": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_white_cells": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:step_why_who_gives": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:subject": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_being_sick_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_bye": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_clean_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_doctor_vaccine_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_first_aid_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_germs_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_hands_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_immune_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_infections_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_5": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_6": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_medicine_safety_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_sneeze_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_start": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_1": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_2": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_3": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:talk_vaccines_4": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_being_sick": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_clean": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_doctor_vaccine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_first_aid": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_germs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_hands": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_immune": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_infections": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_medicine": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_medicine_safety": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_sneeze": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_unknown": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:topic_vaccines": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_backs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_between": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_done": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_dry": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_left": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_nails": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_palms": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_rinse": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_soap": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_start": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_stopped": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_thumbs": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_title": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_wet": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "teacher.json:wash_wrists": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_being_sick.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_clean.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_doctor_vaccine.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_first_aid.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_germs.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_hands.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_immune.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_infections.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_medicine.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_medicine_safety.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_sneeze.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "topic_vaccines.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  }
+ }
+}

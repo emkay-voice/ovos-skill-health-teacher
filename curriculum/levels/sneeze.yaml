@@ -1,0 +1,4 @@
+# sneeze, level 1 (about 4–8 years): every question of the topic
+- id: level_1
+  grade: p4
+  params: {questions: [sneeze_where, after_nose, sick_home]}
