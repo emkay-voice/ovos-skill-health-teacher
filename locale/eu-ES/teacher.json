@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Lehenengoa beti heldu baten bila joatea da."
  ],
+ "hint_germ_sort": [
+  "Antibiotikoek bietako baten aurka bakarrik egiten dute."
+ ],
  "hint_germs": [
   "Bakterioak eta birusak oso-oso txikiak dira."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Pentsatu nola pasatzen den pertsona batetik bestera."
+ ],
+ "hint_kitchen": [
+  "Pentsatu nola iristen diren bakterioak janarira."
  ],
  "hint_medicine": [
   "Antibiotikoek bakterioen aurka egiten dute."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "berehala jan"
  ],
+ "opt_eat_unrinsed": [
+  "horrela jan"
+ ],
  "opt_expensive": [
   "garestiak dira"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "zaborrontzira bota"
  ],
+ "opt_in_fridge": [
+  "hozkailuan"
+ ],
  "opt_in_hand": [
   "eskuan"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "tirita bat bakarrik jarri"
+ ],
+ "opt_just_start": [
+  "berehala hasi"
  ],
  "opt_keep_quiet": [
   "beretzat gorde"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "ez eskerrik asko esan eta heldu bati kontatu"
  ],
+ "opt_on_counter": [
+  "sukaldeko mahaigainean"
+ ],
  "opt_on_social": [
   "sare sozialetan"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "atseden hartu eta zerbait edan"
+ ],
+ "opt_rinse_it": [
+  "garbitu"
  ],
  "opt_run_around": [
   "egun osoan korrika ibili"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "ur epela eta heldu baten bila joan"
  ],
+ "pack_read_here": [
+  "Irakurri hemen"
+ ],
  "progress_none": [
   "Oraindik ez dugu osasunari buruz ezer ikusi, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "1 motako diabetesean, nondik dator intsulina – kanpotik, injekzioekin edo ponpa batekin, ala gorputzak berak egiten du?"
  ],
+ "q_kitchen_meat": [
+  "Mikkelek oilaskoa moztu du eta orain pepino bat moztu behar du. Zer egiten du lehenengo – eskuak garbitu, ala berehala hasi?"
+ ],
  "q_leaflet": [
   "Non irakur daitezke botika baten bigarren mailako ondorioak – prospektuan ala sare sozialetan?"
+ ],
+ "q_leftovers": [
+  "Non egon behar dute afariko hondarrek gauean – hozkailuan ala sukaldeko mahaigainean?"
  ],
  "q_lice_dirty": [
   "Egia ala gezurra: zikina bazaude bakarrik harrapatzen dira zorriak."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Zergatik irakurtzen du helduak kutxa botika bat eman aurretik – nola erabili esaten duelako, ala polita delako?"
  ],
+ "q_reheat": [
+  "Egia ala gezurra: denbora gehiegi epel egon den janaria beti ona bihurtzen da berriro berotzean."
+ ],
  "q_resistant_who": [
   "Nor bihurtzen da antibiotikoekiko erresistente – bakterioak ala pertsona?"
  ],
  "q_ringworm": [
   "Mitoa ala egia: zizare batzuek eragiten dute tinea."
+ ],
+ "q_rinse_fruit": [
+  "Sagarra garbitu behar da jan aurretik, ala horrela jan daiteke?"
  ],
  "q_share_claim": [
   "Emmak osasun-aholku harrigarri bat duen bideo bat ikusi du. Lehenengo leku fidagarri batean egiaztatu behar du, ala berehala partekatu?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emilek doministiku egin behar du. Mahukan egin behar du, ala eskuan?"
+ ],
+ "q_sort_bladder": [
+  "Bakterioa ala birusa: zerk eragiten du zistitisa?"
+ ],
+ "q_sort_chickenpox": [
+  "Bakterioa ala birusa: zerk eragiten du barizela?"
+ ],
+ "q_sort_flu": [
+  "Bakterioa ala birusa: zerk eragiten du gripea?"
+ ],
+ "q_sort_impetigo": [
+  "Bakterioa ala birusa: zerk eragiten du impetigoa?"
  ],
  "q_stomach_hands": [
   "Gastroenteritisa dabilenean – eskuak urez eta xaboiz garbitu behar dira, ala nahikoa da gel hidroalkoholikoa?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Kanpotik. 1 motako diabetesean, gorputzak ezin du berez intsulinarik egin."
  ],
+ "step_why_kitchen_meat": [
+  "Lehenengo eskuak garbitu. Haragi gordina ukitu baduzu, garbitu eskuak jarraitu aurretik."
+ ],
  "step_why_leaflet": [
   "Botikarekin datorren prospektuan. Farmazian ere galde daiteke."
+ ],
+ "step_why_leftovers": [
+  "Hozkailuan. Hondarrak hotzean gordetzen dira, bakterioak hazi ez daitezen."
  ],
  "step_why_lice_dirty": [
   "Gezurra. Edonork izan ditzake zorriak, eta xanpu arruntak ez ditu kentzen. Zorriek ez dute zerikusirik zikinkeriarekin."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Botika nola erabili esaten duelako. Hori beti egiten da lehenengo."
  ],
+ "step_why_reheat": [
+  "Gezurra. Bakterioek toxinak egin badituzte, berotzeak ez du balio."
+ ],
  "step_why_resistant_who": [
   "Bakterioak. Bakterio erresistente bat ez du antibiotiko horrek hiltzen, eta beraz ez du haren aurka balio."
  ],
  "step_why_ringworm": [
   "Mitoa. Tinea azaleko onddo-infekzio bat da – ez du zerikusirik zizareekin."
+ ],
+ "step_why_rinse_fruit": [
+  "Garbitu. Frutak eta barazkiak ondo garbitzen dira jan aurretik."
  ],
  "step_why_share_claim": [
   "Lehenengo egiaztatu. Horrela ez du oker dagoen ezer zabaltzen."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "Mahukan. Eskuak gero dena ukitzen du, eta birusa berarekin doa."
+ ],
+ "step_why_sort_bladder": [
+  "Bakterioek. Zistitisa maskuriko bakterio-infekzio bat da."
+ ],
+ "step_why_sort_chickenpox": [
+  "Birus batek. Barizela birus batek eragiten du."
+ ],
+ "step_why_sort_flu": [
+  "Birus batek. Gripea gripe-birusek eragiten dute."
+ ],
+ "step_why_sort_impetigo": [
+  "Bakterioek. Impetigoa azaleko bakterio-infekzio bat da – horregatik bakoitzak bere eskuoihala du."
  ],
  "step_why_stomach_hands": [
   "Ura eta xaboia. Gastroenteritisarekin, gela bakarrik ez da nahikoa."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Zauri handiekin edo erredura handiekin {emergency} zenbakira deitzen da."
  ],
+ "talk_germ_sort_1": [
+  "Gaixotasun batzuk bakterioek eragiten dituzte, eta beste batzuk birusek. Garrantzitsua da, antibiotikoek bakterioen aurka bakarrik egiten dutelako."
+ ],
+ "talk_germ_sort_2": [
+  "Hotzeria, gripea eta barizela birusek eragiten dituzte."
+ ],
+ "talk_germ_sort_3": [
+  "Impetigoa eta zistitisa bakterioek eragiten dituzte."
+ ],
+ "talk_germ_sort_4": [
+  "Gaixotasun bat bakterioek ala birus batek eragiten duen ezin duzu zeuk ikusi – medikuak jakingo du."
+ ],
  "talk_germs_1": [
   "Bakterioak eta birusak hain txikiak dira, ezin baitira begiekin ikusi."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Kutsatze asko saihesten dira eskuak garbituz, mahukan eztul eta doministiku eginez eta gaixo zaudenean etxean geratuz."
+ ],
+ "talk_kitchen_1": [
+  "Bakterioak janarian hazi eta gaixotzeko arrazoi ohikoena sukaldeko higiene txarra da."
+ ],
+ "talk_kitchen_2": [
+  "Eskuak garbitzen dira sukaldatu aurretik, eta jan aurretik eta ondoren."
+ ],
+ "talk_kitchen_3": [
+  "Haragi gordina ukitu baduzu, garbitu eskuak, adibidez, barazkiekin jarraitu aurretik."
+ ],
+ "talk_kitchen_4": [
+  "Frutak eta barazkiak ondo garbitzen dira jan aurretik."
+ ],
+ "talk_kitchen_5": [
+  "Hozkailuan gehienez 5 gradu egon behar dira. Hotzak bakterioak haztea eragozten du."
+ ],
+ "talk_kitchen_6": [
+  "Hondarrak azkar sartzen dira hozkailuan. Janaria denbora luzez epel badago, bakterioek toxinak egin ditzakete – eta orduan berriro berotzeak ez du balio."
  ],
  "talk_medicine_1": [
   "Botikak pilulak, xarabea edo krema izan daitezke. Medikuak edo farmaziak badakite zein den egokia."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "lehen sorospen pixka bat"
  ],
+ "topic_germ_sort": [
+  "bakterioa ala birusa?"
+ ],
  "topic_germs": [
   "bakterioak eta birusak"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "kutsatzea eta gaixotasunak"
+ ],
+ "topic_kitchen": [
+  "sukaldeko higienea"
  ],
  "topic_medicine": [
   "botikak eta antibiotikoak"

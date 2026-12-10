@@ -256,14 +256,47 @@
 "step_why_insulin_from": "De l'extérieur. Dans le diabète de type 1, le corps ne peut pas fabriquer d'insuline lui-même.",
 "q_party_food": "Jonas est allergique au lait. À la fête, faut-il vérifier la nourriture avec lui, ou lui donner n'importe quoi ?",
 "step_why_party_food": "Vérifier la nourriture avec lui. Comme ça, il ne reçoit rien qu'il ne supporte pas.",
-"hint_chronic": "Pense à ce qui aide ton ami."
+"hint_chronic": "Pense à ce qui aide ton ami.",
+"topic_kitchen": "l'hygiène dans la cuisine",
+"topic_germ_sort": "bactérie ou virus ?",
+"pack_read_here": "Lire ici",
+"talk_kitchen_1": "La raison la plus fréquente pour laquelle des bactéries poussent dans la nourriture et nous rendent malades, c'est une mauvaise hygiène dans la cuisine.",
+"talk_kitchen_2": "On se lave les mains avant de cuisiner, et avant et après le repas.",
+"talk_kitchen_3": "Si on a touché de la viande crue, on se lave les mains avant de passer, par exemple, aux légumes.",
+"talk_kitchen_4": "On rince bien les fruits et les légumes avant de les manger.",
+"talk_kitchen_5": "Dans le réfrigérateur, il doit faire au plus 5 degrés. Le froid empêche les bactéries de pousser.",
+"talk_kitchen_6": "Les restes vont vite au réfrigérateur. Si la nourriture reste tiède longtemps, les bactéries peuvent fabriquer des toxines – et alors la réchauffer ne sert à rien.",
+"q_kitchen_meat": "Mikkel a coupé du poulet et doit maintenant couper un concombre. Que fait-il d'abord – se laver les mains, ou commencer tout de suite ?",
+"step_why_kitchen_meat": "Se laver les mains d'abord. Si on a touché de la viande crue, on se lave les mains avant de continuer.",
+"q_leftovers": "Où doivent rester les restes du dîner pendant la nuit – au réfrigérateur ou sur le plan de travail ?",
+"step_why_leftovers": "Au réfrigérateur. On garde les restes au froid pour que les bactéries ne poussent pas.",
+"q_reheat": "Vrai ou faux : un plat resté tiède trop longtemps redevient toujours bon quand on le réchauffe.",
+"step_why_reheat": "Faux. Si les bactéries ont fabriqué des toxines, réchauffer ne sert à rien.",
+"q_rinse_fruit": "Faut-il rincer la pomme avant de la manger, ou peut-on juste la manger ?",
+"step_why_rinse_fruit": "La rincer. On rince bien les fruits et les légumes avant de les manger.",
+"hint_kitchen": "Pense à comment les bactéries arrivent dans la nourriture.",
+"talk_germ_sort_1": "Certaines maladies viennent des bactéries, d'autres des virus. C'est important, car les antibiotiques n'agissent que sur les bactéries.",
+"talk_germ_sort_2": "Le rhume, la grippe et la varicelle viennent des virus.",
+"talk_germ_sort_3": "L'impétigo et la cystite viennent des bactéries.",
+"talk_germ_sort_4": "On ne peut pas voir soi-même si une maladie vient d'une bactérie ou d'un virus – c'est le médecin qui le découvre.",
+"q_sort_flu": "Bactérie ou virus : qu'est-ce qui donne la grippe ?",
+"step_why_sort_flu": "Un virus. La grippe vient des virus de la grippe.",
+"q_sort_chickenpox": "Bactérie ou virus : qu'est-ce qui donne la varicelle ?",
+"step_why_sort_chickenpox": "Un virus. La varicelle vient d'un virus.",
+"q_sort_impetigo": "Bactérie ou virus : qu'est-ce qui donne l'impétigo ?",
+"step_why_sort_impetigo": "Des bactéries. L'impétigo est une infection de la peau par des bactéries – c'est pour ça que chacun a sa serviette.",
+"q_sort_bladder": "Bactérie ou virus : qu'est-ce qui donne une cystite ?",
+"step_why_sort_bladder": "Des bactéries. Une cystite est une infection de la vessie par des bactéries.",
+"hint_germ_sort": "Les antibiotiques n'agissent que sur l'une des deux sortes."
 },
 "O": {
 "wash_first": [
 "se laver les mains d'abord",
 "se laver les mains",
 "laver",
-"d'abord se laver"
+"d'abord se laver",
+"il se lave les mains",
+"laver les mains"
 ],
 "eat_now": [
 "manger tout de suite",
@@ -684,6 +717,33 @@
 "lui donner n'importe quoi",
 "n'importe quoi",
 "donner n'importe quoi"
+],
+"just_start": [
+"commencer tout de suite",
+"commencer",
+"y aller"
+],
+"in_fridge": [
+"au réfrigérateur",
+"réfrigérateur",
+"au frigo",
+"frigo"
+],
+"on_counter": [
+"sur le plan de travail",
+"plan de travail",
+"sur la table"
+],
+"rinse_it": [
+"la rincer",
+"rincer",
+"la laver",
+"laver"
+],
+"eat_unrinsed": [
+"juste la manger",
+"la manger",
+"manger"
 ]
 },
 "V": {
@@ -883,6 +943,19 @@
 "diabète de type 1",
 "allergie alimentaire",
 "allergie"
+],
+"topic_kitchen.voc": [
+"l'hygiène dans la cuisine",
+"la cuisine",
+"hygiène alimentaire",
+"viande crue",
+"les restes",
+"le réfrigérateur"
+],
+"topic_germ_sort.voc": [
+"bactérie ou virus",
+"bactéries ou virus",
+"trier bactéries et virus"
 ]
 },
 "SKILL": {

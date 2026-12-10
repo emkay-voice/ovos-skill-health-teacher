@@ -256,14 +256,47 @@
 "step_why_insulin_from": "Kanpotik. 1 motako diabetesean, gorputzak ezin du berez intsulinarik egin.",
 "q_party_food": "Jonasek esnearekiko alergia du. Festan, janaria berarekin batera begiratu behar da, ala edozer eman?",
 "step_why_party_food": "Janaria berarekin batera begiratu. Horrela ez diozu jasaten ez duen ezer ematen.",
-"hint_chronic": "Pentsatu zerk laguntzen dion zure lagunari."
+"hint_chronic": "Pentsatu zerk laguntzen dion zure lagunari.",
+"topic_kitchen": "sukaldeko higienea",
+"topic_germ_sort": "bakterioa ala birusa?",
+"pack_read_here": "Irakurri hemen",
+"talk_kitchen_1": "Bakterioak janarian hazi eta gaixotzeko arrazoi ohikoena sukaldeko higiene txarra da.",
+"talk_kitchen_2": "Eskuak garbitzen dira sukaldatu aurretik, eta jan aurretik eta ondoren.",
+"talk_kitchen_3": "Haragi gordina ukitu baduzu, garbitu eskuak, adibidez, barazkiekin jarraitu aurretik.",
+"talk_kitchen_4": "Frutak eta barazkiak ondo garbitzen dira jan aurretik.",
+"talk_kitchen_5": "Hozkailuan gehienez 5 gradu egon behar dira. Hotzak bakterioak haztea eragozten du.",
+"talk_kitchen_6": "Hondarrak azkar sartzen dira hozkailuan. Janaria denbora luzez epel badago, bakterioek toxinak egin ditzakete – eta orduan berriro berotzeak ez du balio.",
+"q_kitchen_meat": "Mikkelek oilaskoa moztu du eta orain pepino bat moztu behar du. Zer egiten du lehenengo – eskuak garbitu, ala berehala hasi?",
+"step_why_kitchen_meat": "Lehenengo eskuak garbitu. Haragi gordina ukitu baduzu, garbitu eskuak jarraitu aurretik.",
+"q_leftovers": "Non egon behar dute afariko hondarrek gauean – hozkailuan ala sukaldeko mahaigainean?",
+"step_why_leftovers": "Hozkailuan. Hondarrak hotzean gordetzen dira, bakterioak hazi ez daitezen.",
+"q_reheat": "Egia ala gezurra: denbora gehiegi epel egon den janaria beti ona bihurtzen da berriro berotzean.",
+"step_why_reheat": "Gezurra. Bakterioek toxinak egin badituzte, berotzeak ez du balio.",
+"q_rinse_fruit": "Sagarra garbitu behar da jan aurretik, ala horrela jan daiteke?",
+"step_why_rinse_fruit": "Garbitu. Frutak eta barazkiak ondo garbitzen dira jan aurretik.",
+"hint_kitchen": "Pentsatu nola iristen diren bakterioak janarira.",
+"talk_germ_sort_1": "Gaixotasun batzuk bakterioek eragiten dituzte, eta beste batzuk birusek. Garrantzitsua da, antibiotikoek bakterioen aurka bakarrik egiten dutelako.",
+"talk_germ_sort_2": "Hotzeria, gripea eta barizela birusek eragiten dituzte.",
+"talk_germ_sort_3": "Impetigoa eta zistitisa bakterioek eragiten dituzte.",
+"talk_germ_sort_4": "Gaixotasun bat bakterioek ala birus batek eragiten duen ezin duzu zeuk ikusi – medikuak jakingo du.",
+"q_sort_flu": "Bakterioa ala birusa: zerk eragiten du gripea?",
+"step_why_sort_flu": "Birus batek. Gripea gripe-birusek eragiten dute.",
+"q_sort_chickenpox": "Bakterioa ala birusa: zerk eragiten du barizela?",
+"step_why_sort_chickenpox": "Birus batek. Barizela birus batek eragiten du.",
+"q_sort_impetigo": "Bakterioa ala birusa: zerk eragiten du impetigoa?",
+"step_why_sort_impetigo": "Bakterioek. Impetigoa azaleko bakterio-infekzio bat da – horregatik bakoitzak bere eskuoihala du.",
+"q_sort_bladder": "Bakterioa ala birusa: zerk eragiten du zistitisa?",
+"step_why_sort_bladder": "Bakterioek. Zistitisa maskuriko bakterio-infekzio bat da.",
+"hint_germ_sort": "Antibiotikoek bietako baten aurka bakarrik egiten dute."
 },
 "O": {
 "wash_first": [
 "lehenengo eskuak garbitu",
 "eskuak garbitu",
 "garbitu",
-"lehenengo garbitu"
+"lehenengo garbitu",
+"eskuak garbitzen ditu",
+"lehenengo eskuak garbitzen ditu"
 ],
 "eat_now": [
 "berehala jan",
@@ -683,6 +716,31 @@
 "edozer eman",
 "edozer",
 "zerbait eman"
+],
+"just_start": [
+"berehala hasi",
+"hasi",
+"zuzenean hasi"
+],
+"in_fridge": [
+"hozkailuan",
+"hozkailua",
+"hozkailura"
+],
+"on_counter": [
+"sukaldeko mahaigainean",
+"mahaigainean",
+"mahai gainean"
+],
+"rinse_it": [
+"garbitu",
+"sagarra garbitu",
+"urez garbitu"
+],
+"eat_unrinsed": [
+"horrela jan",
+"jan",
+"zuzenean jan"
 ]
 },
 "V": {
@@ -883,6 +941,19 @@
 "1 motako diabetesa",
 "elikagai-alergia",
 "alergia"
+],
+"topic_kitchen.voc": [
+"sukaldeko higienea",
+"sukaldea",
+"higienea sukaldean",
+"haragi gordina",
+"hondarrak",
+"hozkailua"
+],
+"topic_germ_sort.voc": [
+"bakterioa ala birusa",
+"bakterioak ala birusak",
+"bakterioak eta birusak sailkatu"
 ]
 },
 "SKILL": {

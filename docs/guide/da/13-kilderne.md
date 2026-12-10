@@ -20,7 +20,7 @@ Sundhedsstyrelsen – <https://sst.dk/-/media/Udgivelser/2021/Hygiejne/SST_inspi
 
 Sundhedsstyrelsen – <https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx> – tjekket 2026-12-10
 
-<small>Bruges i: `talk_hands_2`, `step_why_before_food`, `talk_clean_1`, `talk_clean_2`, `talk_clean_3`, `step_why_own_towel`, `step_why_nails_dirt`</small>
+<small>Bruges i: `talk_hands_2`, `step_why_before_food`, `talk_clean_1`, `talk_clean_2`, `talk_clean_3`, `step_why_own_towel`, `step_why_nails_dirt`, `talk_kitchen_2`, `talk_kitchen_3`, `talk_kitchen_5`, `step_why_kitchen_meat`</small>
 
 ## Lus – information til forældre (2023)
 
@@ -56,13 +56,13 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/om-i
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/> – tjekket 2026-12-10
 
-<small>Bruges i: `talk_germs_2`, `step_why_good_bacteria`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_bacteria_virus`, `talk_microbes_1`, `talk_microbes_4`, `talk_microbes_5`, `talk_microbes_6`, `step_why_resistant_who`, `step_why_antibiotics_more`, `step_why_finish_course`</small>
+<small>Bruges i: `talk_germs_2`, `step_why_good_bacteria`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_bacteria_virus`, `talk_germ_sort_1`, `talk_microbes_1`, `talk_microbes_4`, `talk_microbes_5`, `talk_microbes_6`, `step_why_resistant_who`, `step_why_antibiotics_more`, `step_why_finish_course`</small>
 
 ## Antibiotika til børn, hvornår er det nødvendigt? (Patienthåndbogen)
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/antibiotikafrie-recepter/antibiotikabrug-hos-boern-hvornaar-er-det-noedvendigt/> – tjekket 2026-12-10
 
-<small>Bruges i: `talk_germs_4`, `talk_medicine_5`</small>
+<small>Bruges i: `talk_germs_4`, `talk_medicine_5`, `talk_germ_sort_4`</small>
 
 ## Antibiotika og infektioner – patientinformation
 
@@ -74,7 +74,7 @@ sundhed.dk – <https://sundhed.dk/content/cms/65/129465_patientinformation-anti
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/forkoelelse/> – tjekket 2026-12-10
 
-<small>Bruges i: `talk_sneeze_1`, `talk_germs_3`, `talk_germs_4`, `step_why_germs_spread`, `talk_being_sick_1`, `talk_being_sick_2`, `step_why_cold_rest`, `step_why_cold_goes`, `talk_immune_5`, `step_why_many_colds`, `talk_infections_1`, `step_why_cold_cause`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_cold_spread`, `qa_antibiotics_cold`</small>
+<small>Bruges i: `talk_sneeze_1`, `talk_germs_3`, `talk_germs_4`, `step_why_germs_spread`, `talk_being_sick_1`, `talk_being_sick_2`, `step_why_cold_rest`, `step_why_cold_goes`, `talk_immune_5`, `step_why_many_colds`, `talk_infections_1`, `step_why_cold_cause`, `talk_medicine_4`, `step_why_antibiotics_cold`, `qa_cold_spread`, `qa_antibiotics_cold`, `talk_germ_sort_2`</small>
 
 ## Omgangssyge (virus) (Patienthåndbogen)
 
@@ -86,7 +86,7 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygd
 
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/> – tjekket 2026-12-10
 
-<small>Bruges i: `talk_infections_4`, `step_why_chickenpox_once`</small>
+<small>Bruges i: `talk_infections_4`, `step_why_chickenpox_once`, `talk_germ_sort_2`, `step_why_sort_chickenpox`</small>
 
 ## Børn og medicin (Patienthåndbogen)
 
@@ -129,6 +129,30 @@ sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/
 sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/> – tjekket 2026-12-10
 
 <small>Bruges i: `talk_first_aid_3`, `talk_first_aid_4`, `step_why_burn_water`, `step_why_big_burn`</small>
+
+## Madforgiftning (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/> – tjekket 2026-12-10
+
+<small>Bruges i: `talk_kitchen_1`, `talk_kitchen_4`, `talk_kitchen_6`, `step_why_leftovers`, `step_why_reheat`, `step_why_rinse_fruit`</small>
+
+## Influenzavaccination (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/> – tjekket 2026-12-10
+
+<small>Bruges i: `talk_germ_sort_2`, `step_why_sort_flu`</small>
+
+## Børnesår (impetigo) (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/> – tjekket 2026-12-10
+
+<small>Bruges i: `talk_germ_sort_3`, `step_why_sort_impetigo`</small>
+
+## Urinvejsinfektion hos børn (Patienthåndbogen)
+
+sundhed.dk – <https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/> – tjekket 2026-12-10
+
+<small>Bruges i: `talk_germ_sort_3`, `step_why_sort_bladder`</small>
 
 ## Svampeinfektioner (Patienthåndbogen)
 

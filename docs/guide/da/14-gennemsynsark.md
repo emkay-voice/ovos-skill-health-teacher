@@ -25,11 +25,13 @@
 | `hint_clean` | Tænk på, hvor bakterier kan gemme sig. |  | ikke endnu | |
 | `hint_doctor_vaccine` | En vaccine er med til at passe på kroppen. |  | ikke endnu | |
 | `hint_first_aid` | Det første er altid at hente en voksen. |  | ikke endnu | |
+| `hint_germ_sort` | Antibiotika virker kun mod den ene slags. |  | ikke endnu | |
 | `hint_germs` | Bakterier og virus er meget, meget små. |  | ikke endnu | |
 | `hint_hands` | Tænk på, hvor snavs kan gemme sig. |  | ikke endnu | |
 | `hint_health_info` | Tænk på, hvem der har skrevet det. |  | ikke endnu | |
 | `hint_immune` | Kroppen har sine egne forsvarere. |  | ikke endnu | |
 | `hint_infections` | Tænk på, hvordan det kommer fra én til en anden. |  | ikke endnu | |
+| `hint_kitchen` | Tænk på, hvordan bakterierne kommer i maden. |  | ikke endnu | |
 | `hint_medicine` | Antibiotika virker på bakterier. |  | ikke endnu | |
 | `hint_medicine_body` | Når man er i tvivl om medicin, spørger man lægen eller apoteket. |  | ikke endnu | |
 | `hint_medicine_safety` | Medicin får man kun af en voksen. |  | ikke endnu | |
@@ -60,6 +62,7 @@
 | `opt_doctors_page` | en side skrevet af læger |  | ikke endnu | |
 | `opt_drowsy` | at den kan gøre én døsig |  | ikke endnu | |
 | `opt_eat_now` | spise med det samme |  | ikke endnu | |
+| `opt_eat_unrinsed` | bare spise det |  | ikke endnu | |
 | `opt_expensive` | de er dyre |  | ikke endnu | |
 | `opt_extra_strong` | at den er ekstra stærk |  | ikke endnu | |
 | `opt_fact` | fakta |  | ikke endnu | |
@@ -72,10 +75,12 @@
 | `opt_go_anyway` | gå i skole alligevel |  | ikke endnu | |
 | `opt_how_to_use` | der står, hvordan den skal bruges |  | ikke endnu | |
 | `opt_in_bin` | smide den i skraldespanden |  | ikke endnu | |
+| `opt_in_fridge` | i køleskabet |  | ikke endnu | |
 | `opt_in_hand` | i hånden |  | ikke endnu | |
 | `opt_in_leaflet` | i indlægssedlen |  | ikke endnu | |
 | `opt_in_sleeve` | i ærmet |  | ikke endnu | |
 | `opt_just_plaster` | bare sætte et plaster på |  | ikke endnu | |
+| `opt_just_start` | går bare i gang |  | ikke endnu | |
 | `opt_keep_quiet` | holde det for sig selv |  | ikke endnu | |
 | `opt_leave_dirt` | lade jorden blive i |  | ikke endnu | |
 | `opt_looks_nice` | den ser pæn ud |  | ikke endnu | |
@@ -86,6 +91,7 @@
 | `opt_myself` | jeg selv |  | ikke endnu | |
 | `opt_myth` | myte |  | ikke endnu | |
 | `opt_never_others` | sige nej tak og sige det til en voksen |  | ikke endnu | |
+| `opt_on_counter` | på køkkenbordet |  | ikke endnu | |
 | `opt_on_social` | på de sociale medier |  | ikke endnu | |
 | `opt_palms_enough` | håndfladerne er nok |  | ikke endnu | |
 | `opt_pharmacy_doctor` | apoteket eller lægen |  | ikke endnu | |
@@ -93,6 +99,7 @@
 | `opt_protects` | for at blive beskyttet |  | ikke endnu | |
 | `opt_quick_splash` | et kort plask |  | ikke endnu | |
 | `opt_rest_drink` | hvile og noget at drikke |  | ikke endnu | |
+| `opt_rinse_it` | skylle det |  | ikke endnu | |
 | `opt_run_around` | løbe rundt hele dagen |  | ikke endnu | |
 | `opt_sales_page` | en side, der sælger en mirakelkur |  | ikke endnu | |
 | `opt_share_now` | dele det med det samme |  | ikke endnu | |
@@ -118,6 +125,7 @@
 | `opt_wash_first` | vaske hænder først |  | ikke endnu | |
 | `opt_wash_tips` | også fingerspidserne |  | ikke endnu | |
 | `opt_water_grownup` | lunkent vand og hente en voksen |  | ikke endnu | |
+| `pack_read_here` | Læs her |  | ikke endnu | |
 | `progress_none` | Vi har ikke gennemgået noget om sundhed endnu, Sofie. |  | ikke endnu | |
 | `progress_talked` | Sofie og jeg har gennemgået {topics}. |  | ikke endnu | |
 | `q_after_nose` | Sofie har pudset næse. Hvad nu – vaske hænder, eller lege videre? |  | ikke endnu | |
@@ -143,7 +151,9 @@
 | `q_germs_spread` | Hvordan kommer en forkølelse fra én til en anden – med hoste, nys og hænder, eller kommer den bare af sig selv? |  | ikke endnu | |
 | `q_good_bacteria` | Sandt eller falsk: alle bakterier er farlige. |  | ikke endnu | |
 | `q_insulin_from` | Ved type 1-diabetes – hvor kommer insulinen fra: udefra med indsprøjtninger eller en pumpe, eller laver kroppen den selv? |  | ikke endnu | |
+| `q_kitchen_meat` | Mikkel har skåret kylling og skal nu skære agurk. Hvad gør han først – vasker hænder, eller går bare i gang? |  | ikke endnu | |
 | `q_leaflet` | Hvor kan man læse om en medicins bivirkninger – i indlægssedlen eller på de sociale medier? |  | ikke endnu | |
+| `q_leftovers` | Hvor skal resterne fra aftensmaden stå natten over – i køleskabet eller på køkkenbordet? |  | ikke endnu | |
 | `q_lice_dirty` | Sandt eller falsk: man får kun lus, hvis man er beskidt. |  | ikke endnu | |
 | `q_many_colds` | Hvorfor kan man blive forkølet igen og igen – fordi der findes mange forskellige forkølelsesvirus, eller fordi immunforsvaret er gået i stykker? |  | ikke endnu | |
 | `q_memory_cells` | Sandt eller falsk: kroppen kan huske en sygdom, den har haft før. |  | ikke endnu | |
@@ -152,13 +162,19 @@
 | `q_own_towel` | I klassen hænger ét stort håndklæde, som alle bruger. Er det bedre med et rent håndklæde hver, eller er det store fint? |  | ikke endnu | |
 | `q_party_food` | Jonas har mælkeallergi. Til festen – skal man tjekke maden sammen med ham eller bare give ham hvad som helst? |  | ikke endnu | |
 | `q_read_package` | Hvorfor læser den voksne pakken, før man får medicin – fordi der står, hvordan den skal bruges, eller fordi den ser pæn ud? |  | ikke endnu | |
+| `q_reheat` | Sandt eller falsk: mad, der har stået lunken for længe, bliver altid god igen, når man varmer den op. |  | ikke endnu | |
 | `q_resistant_who` | Hvem bliver resistent over for antibiotika – bakterierne eller mennesket? |  | ikke endnu | |
 | `q_ringworm` | Myte eller fakta: ringorm skyldes orme. |  | ikke endnu | |
+| `q_rinse_fruit` | Skal man skylle æblet, før man spiser det, eller kan man bare spise det? |  | ikke endnu | |
 | `q_share_claim` | Emma ser en video med et overraskende sundhedsråd. Skal hun tjekke det et pålideligt sted først eller dele det med det samme? |  | ikke endnu | |
 | `q_sick_home` | Malte har feber og har det skidt. Skal han blive hjemme, eller gå i skole alligevel? |  | ikke endnu | |
 | `q_side_effect` | Ida tror, at hendes nye medicin giver hende en bivirkning. Hvad er det kloge næste skridt – tale med lægen eller selv lave om på, hvordan hun tager den? |  | ikke endnu | |
 | `q_small_cut` | Sebastian har fået en lille rift på knæet. Hvad er det gode næste skridt – vaske det rent og sætte plaster på, eller lade jorden blive i? |  | ikke endnu | |
 | `q_sneeze_where` | Emil skal nyse. Skal han nyse i ærmet eller i hånden? |  | ikke endnu | |
+| `q_sort_bladder` | Bakterie eller virus: hvad giver blærebetændelse? |  | ikke endnu | |
+| `q_sort_chickenpox` | Bakterie eller virus: hvad giver skoldkopper? |  | ikke endnu | |
+| `q_sort_flu` | Bakterie eller virus: hvad giver influenza? |  | ikke endnu | |
+| `q_sort_impetigo` | Bakterie eller virus: hvad giver børnesår? |  | ikke endnu | |
 | `q_stomach_hands` | Når der er omgangssyge – skal man vaske hænder med vand og sæbe, eller er håndsprit nok? |  | ikke endnu | |
 | `q_t1_sweets` | Myte eller fakta: type 1-diabetes kommer af at spise for meget slik. |  | ikke endnu | |
 | `q_tell_grownup` | Oscar har ondt i maven og har det skidt. Skal han sige det til en voksen, eller holde det for sig selv? |  | ikke endnu | |
@@ -206,7 +222,9 @@
 | `step_why_germs_spread` | Med hoste, nys og hænder. Forkølelse skyldes en virus, der smitter. | sundhed_cold | ikke endnu | |
 | `step_why_good_bacteria` | Falsk. Mange bakterier er gode og bor i os hele tiden. Det er kun nogle få, der gør os syge. | sundhed_antibiotics | ikke endnu | |
 | `step_why_insulin_from` | Udefra. Ved type 1-diabetes kan kroppen ikke selv lave insulin. | sundhed_t1, sundhed_insulin | ikke endnu | |
+| `step_why_kitchen_meat` | Vasker hænder først. Har man rørt ved råt kød, vasker man hænder, før man går videre. | sst_hygiene_handbook | ikke endnu | |
 | `step_why_leaflet` | I indlægssedlen, der følger med medicinen. Man kan også spørge på apoteket. | sundhed_medicine_advice | ikke endnu | |
+| `step_why_leftovers` | I køleskabet. Madrester skal opbevares koldt, så bakterierne ikke vokser. | sundhed_food_poisoning | ikke endnu | |
 | `step_why_lice_dirty` | Falsk. Alle kan få lus, og de kan ikke vaskes væk med almindelig shampoo. Lus har intet at gøre med at være beskidt. | sundhed_lice | ikke endnu | |
 | `step_why_many_colds` | Fordi der findes mange forskellige forkølelsesvirus. Man bliver immun over for den ene, men ikke over for de andre. | sundhed_cold | ikke endnu | |
 | `step_why_memory_cells` | Sandt. Kroppen gemmer huske-celler, så den kan kæmpe hurtigere næste gang. | sundhed_vaccination | ikke endnu | |
@@ -215,13 +233,19 @@
 | `step_why_own_towel` | Et rent håndklæde hver er bedst. Et håndklæde, som mange bruger, kan sprede bakterier. | sst_hygiene_handbook | ikke endnu | |
 | `step_why_party_food` | Tjekke maden sammen med ham. Så får han ikke noget, han ikke tåler. | sundhed_food_allergy_checklist | ikke endnu | |
 | `step_why_read_package` | Fordi der står, hvordan medicinen skal bruges. Det gør man altid først. | sundhed_kids_medicine | ikke endnu | |
+| `step_why_reheat` | Falsk. Har bakterierne lavet giftstoffer, hjælper det ikke at varme maden op igen. | sundhed_food_poisoning | ikke endnu | |
 | `step_why_resistant_who` | Bakterierne. En resistent bakterie bliver ikke slået ihjel af det antibiotikum, så det kan ikke længere bruges mod den. | sundhed_antibiotics | ikke endnu | |
 | `step_why_ringworm` | Myte. Ringorm er en svampeinfektion i huden – det har intet med orme at gøre. | sundhed_fungus | ikke endnu | |
+| `step_why_rinse_fruit` | Skylle det. Frugt og grønt skylles godt, før man spiser det. | sundhed_food_poisoning | ikke endnu | |
 | `step_why_share_claim` | Tjekke det først. Så spreder hun ikke noget, der er forkert. |  | ikke endnu | |
 | `step_why_sick_home` | Er man syg, bliver man hjemme, til man er rask igen. Det er godt for en selv – og de andre bliver ikke smittet. | sst_ren_rutine, sundhed_daycare_sick | ikke endnu | |
 | `step_why_side_effect` | Tale med lægen. Man laver ikke selv om på, hvordan man tager medicinen. | sundhed_medicine_advice | ikke endnu | |
 | `step_why_small_cut` | Vaske det rent og sætte plaster på. Så kommer bakterierne ikke ind. | sundhed_wounds | ikke endnu | |
 | `step_why_sneeze_where` | I ærmet. Hånden rører ved alt muligt bagefter, og så kommer virus med. | sst_ren_rutine | ikke endnu | |
+| `step_why_sort_bladder` | Bakterier. Blærebetændelse er en infektion med bakterier i blæren. | sundhed_uti_kids | ikke endnu | |
+| `step_why_sort_chickenpox` | Virus. Skoldkopper skyldes et virus. | sundhed_chickenpox | ikke endnu | |
+| `step_why_sort_flu` | Virus. Influenza skyldes influenzavirus. | sundhed_flu | ikke endnu | |
+| `step_why_sort_impetigo` | Bakterier. Børnesår er en infektion med bakterier i huden – derfor har man hver sit håndklæde. | sundhed_impetigo | ikke endnu | |
 | `step_why_stomach_hands` | Vand og sæbe. Ved omgangssyge er håndsprit alene ikke nok. | sundhed_gastro | ikke endnu | |
 | `step_why_t1_sweets` | Myte. Ved type 1-diabetes bliver de celler i bugspytkirtlen, der laver insulin, ødelagt. | sundhed_t1 | ikke endnu | |
 | `step_why_tell_grownup` | Sige det til en voksen. Den voksne kan passe på ham og finde ud af, om de skal ringe til lægen. |  | ikke endnu | |
@@ -259,6 +283,10 @@
 | `talk_first_aid_2` | Plasteret holder såret rent, så bakterier ikke kommer ind. | sundhed_wounds | ikke endnu | |
 | `talk_first_aid_3` | Har man brændt sig, skal det brændte sted straks under rindende, lunkent vand – længe, mindst 20 minutter. Og hent en voksen. | sundhed_burns | ikke endnu | |
 | `talk_first_aid_4` | Ved store sår eller store forbrændinger ringer man 112. | sundhed_burns, sundhed_wounds_big | ikke endnu | |
+| `talk_germ_sort_1` | Nogle sygdomme skyldes bakterier, andre skyldes virus. Det betyder noget, for antibiotika virker kun mod bakterier. | sundhed_antibiotics | ikke endnu | |
+| `talk_germ_sort_2` | Forkølelse, influenza og skoldkopper skyldes virus. | sundhed_cold, sundhed_flu, sundhed_chickenpox | ikke endnu | |
+| `talk_germ_sort_3` | Børnesår og blærebetændelse skyldes bakterier. | sundhed_impetigo, sundhed_uti_kids | ikke endnu | |
+| `talk_germ_sort_4` | Om en sygdom skyldes bakterier eller virus, kan man ikke selv se – det finder lægen ud af. | sundhed_antibiotics_children | ikke endnu | |
 | `talk_germs_1` | Bakterier og virus er så små, at man ikke kan se dem med øjnene. | sundhed_immune | ikke endnu | |
 | `talk_germs_2` | Mange bakterier er gode. De bor i os hele tiden, for eksempel i maven. Nogle få bakterier og virus kan gøre os syge. | sundhed_antibiotics | ikke endnu | |
 | `talk_germs_3` | De kommer fra én til en anden, når vi hoster og nyser, og med hænderne. Derfor hjælper det at vaske hænder. | sundhed_cold, sundhed_daycare_germs | ikke endnu | |
@@ -282,6 +310,12 @@
 | `talk_infections_3` | Omgangssyge – maveonde – smitter fra opkast og diarré, via hænder, ting og mad. Det vigtigste er at drikke nok. Og at vaske hænder med vand og sæbe efter toilettet og før man spiser. | sundhed_gastro | ikke endnu | |
 | `talk_infections_4` | Skoldkopper er en børnesygdom med feber og blærer på huden. Den smitter meget, men de fleste, der har haft den, er immune resten af livet. | sundhed_chickenpox | ikke endnu | |
 | `talk_infections_5` | Man undgår meget smitte ved at vaske hænder, hoste og nyse i ærmet og blive hjemme, når man er syg. | sst_ren_rutine | ikke endnu | |
+| `talk_kitchen_1` | Den hyppigste grund til, at bakterier vokser i maden og gør os syge, er dårlig hygiejne i køkkenet. | sundhed_food_poisoning | ikke endnu | |
+| `talk_kitchen_2` | Man vasker hænder, før man laver mad, og før og efter man spiser. | sst_hygiene_handbook | ikke endnu | |
+| `talk_kitchen_3` | Har man rørt ved råt kød, vasker man hænder, før man går videre med fx grøntsagerne. | sst_hygiene_handbook | ikke endnu | |
+| `talk_kitchen_4` | Frugt og grønt skylles godt, før man spiser det. | sundhed_food_poisoning | ikke endnu | |
+| `talk_kitchen_5` | I køleskabet må der højst være 5 grader. Kulden holder bakterierne fra at vokse. | sst_hygiene_handbook | ikke endnu | |
+| `talk_kitchen_6` | Madrester skal hurtigt i køleskabet. Står maden lunken længe, kan bakterierne lave giftstoffer – og så hjælper det ikke at varme maden op igen. | sundhed_food_poisoning | ikke endnu | |
 | `talk_medicine_1` | Medicin kan være piller, saft eller salve. Lægen eller apoteket ved, hvad der passer. | sundhed_kids_medicine | ikke endnu | |
 | `talk_medicine_2` | Hvor meget man skal have, står på pakken eller recepten – og det er forskelligt fra barn til barn. Børn er ikke små voksne. | sundhed_kids_medicine | ikke endnu | |
 | `talk_medicine_3` | Derfor læser en voksen altid pakken og indlægssedlen først. Er man i tvivl, spørger man apoteket eller lægen. | sundhed_kids_medicine | ikke endnu | |
@@ -318,11 +352,13 @@
 | `topic_clean` | negle, hår og håndklæder |  | ikke endnu | |
 | `topic_doctor_vaccine` | lægen og vacciner |  | ikke endnu | |
 | `topic_first_aid` | førstehjælp i det små |  | ikke endnu | |
+| `topic_germ_sort` | bakterie eller virus? |  | ikke endnu | |
 | `topic_germs` | bakterier og virus |  | ikke endnu | |
 | `topic_hands` | hænder og håndvask |  | ikke endnu | |
 | `topic_health_info` | pålidelig sundhedsviden |  | ikke endnu | |
 | `topic_immune` | immunforsvaret |  | ikke endnu | |
 | `topic_infections` | smitte og sygdomme |  | ikke endnu | |
+| `topic_kitchen` | køkkenhygiejne |  | ikke endnu | |
 | `topic_medicine` | medicin og antibiotika |  | ikke endnu | |
 | `topic_medicine_body` | sådan virker medicin |  | ikke endnu | |
 | `topic_medicine_safety` | medicin og sikkerhed |  | ikke endnu | |

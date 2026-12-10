@@ -256,14 +256,48 @@
 "step_why_insulin_from": "Utenfra. Ved diabetes type 1 kan ikke kroppen lage insulin selv.",
 "q_party_food": "Jonas har melkeallergi. På festen – skal man sjekke maten sammen med ham, eller bare gi ham hva som helst?",
 "step_why_party_food": "Sjekke maten sammen med ham. Da får han ikke noe han ikke tåler.",
-"hint_chronic": "Tenk på hva som hjelper vennen din."
+"hint_chronic": "Tenk på hva som hjelper vennen din.",
+"topic_kitchen": "kjøkkenhygiene",
+"topic_germ_sort": "bakterie eller virus?",
+"pack_read_here": "Les her",
+"talk_kitchen_1": "Den vanligste grunnen til at bakterier vokser i maten og gjør oss syke, er dårlig hygiene på kjøkkenet.",
+"talk_kitchen_2": "Man vasker hendene før man lager mat, og før og etter man spiser.",
+"talk_kitchen_3": "Har man tatt på rått kjøtt, vasker man hendene før man går videre med for eksempel grønnsakene.",
+"talk_kitchen_4": "Frukt og grønt skylles godt før man spiser det.",
+"talk_kitchen_5": "I kjøleskapet skal det være høyst 5 grader. Kulden hindrer bakteriene i å vokse.",
+"talk_kitchen_6": "Matrester skal raskt i kjøleskapet. Står maten lunken lenge, kan bakteriene lage giftstoffer – og da hjelper det ikke å varme maten opp igjen.",
+"q_kitchen_meat": "Mikkel har skåret kylling og skal nå skjære agurk. Hva gjør han først – vasker hendene, eller bare setter i gang?",
+"step_why_kitchen_meat": "Vasker hendene først. Har man tatt på rått kjøtt, vasker man hendene før man går videre.",
+"q_leftovers": "Hvor skal restene fra middagen stå over natten – i kjøleskapet eller på kjøkkenbenken?",
+"step_why_leftovers": "I kjøleskapet. Matrester oppbevares kaldt så bakteriene ikke vokser.",
+"q_reheat": "Sant eller usant: mat som har stått lunken for lenge, blir alltid god igjen når man varmer den opp.",
+"step_why_reheat": "Usant. Har bakteriene laget giftstoffer, hjelper det ikke å varme maten opp igjen.",
+"q_rinse_fruit": "Skal man skylle eplet før man spiser det, eller kan man bare spise det?",
+"step_why_rinse_fruit": "Skylle det. Frukt og grønt skylles godt før man spiser det.",
+"hint_kitchen": "Tenk på hvordan bakteriene kommer inn i maten.",
+"talk_germ_sort_1": "Noen sykdommer skyldes bakterier, andre skyldes virus. Det betyr noe, for antibiotika virker bare mot bakterier.",
+"talk_germ_sort_2": "Forkjølelse, influensa og vannkopper skyldes virus.",
+"talk_germ_sort_3": "Brennkopper og urinveisinfeksjon skyldes bakterier.",
+"talk_germ_sort_4": "Om en sykdom skyldes bakterier eller virus, kan man ikke se selv – det finner legen ut av.",
+"q_sort_flu": "Bakterie eller virus: hva gir influensa?",
+"step_why_sort_flu": "Virus. Influensa skyldes influensavirus.",
+"q_sort_chickenpox": "Bakterie eller virus: hva gir vannkopper?",
+"step_why_sort_chickenpox": "Virus. Vannkopper skyldes et virus.",
+"q_sort_impetigo": "Bakterie eller virus: hva gir brennkopper?",
+"step_why_sort_impetigo": "Bakterier. Brennkopper er en infeksjon med bakterier i huden – derfor har man hvert sitt håndkle.",
+"q_sort_bladder": "Bakterie eller virus: hva gir urinveisinfeksjon?",
+"step_why_sort_bladder": "Bakterier. Urinveisinfeksjon er en infeksjon med bakterier i urinblæren.",
+"hint_germ_sort": "Antibiotika virker bare mot den ene typen."
 },
 "O": {
 "wash_first": [
 "vaske hendene først",
 "vaske hendene",
 "vaske",
-"først vaske"
+"først vaske",
+"vasker hendene",
+"vasker hendene først",
+"han vasker hendene"
 ],
 "eat_now": [
 "spise med en gang",
@@ -683,6 +717,33 @@
 "gi ham hva som helst",
 "hva som helst",
 "bare gi ham"
+],
+"just_start": [
+"bare setter i gang",
+"setter i gang",
+"bare begynne",
+"begynne"
+],
+"in_fridge": [
+"i kjøleskapet",
+"kjøleskapet",
+"kjøleskap"
+],
+"on_counter": [
+"på kjøkkenbenken",
+"kjøkkenbenken",
+"på benken"
+],
+"rinse_it": [
+"skylle det",
+"skylle",
+"vaske det",
+"skylle eplet"
+],
+"eat_unrinsed": [
+"bare spise det",
+"spise det",
+"bare spise"
 ]
 },
 "V": {
@@ -882,6 +943,19 @@
 "diabetes type 1",
 "matallergi",
 "allergi"
+],
+"topic_kitchen.voc": [
+"kjøkkenhygiene",
+"kjøkkenet",
+"hygiene på kjøkkenet",
+"rått kjøtt",
+"matrester",
+"kjøleskapet"
+],
+"topic_germ_sort.voc": [
+"bakterie eller virus",
+"bakterier eller virus",
+"sortere bakterier og virus"
 ]
 },
 "SKILL": {

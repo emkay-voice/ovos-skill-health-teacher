@@ -25,11 +25,13 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `hint_clean` | Think about where bacteria can hide. |  | not yet | |
 | `hint_doctor_vaccine` | A vaccine helps look after the body. |  | not yet | |
 | `hint_first_aid` | The first thing is always to get a grown-up. |  | not yet | |
+| `hint_germ_sort` | Antibiotics only work on one of them. |  | not yet | |
 | `hint_germs` | Bacteria and viruses are very, very small. |  | not yet | |
 | `hint_hands` | Think about where dirt can hide. |  | not yet | |
 | `hint_health_info` | Think about who wrote it. |  | not yet | |
 | `hint_immune` | The body has its own defenders. |  | not yet | |
 | `hint_infections` | Think about how it gets from one person to another. |  | not yet | |
+| `hint_kitchen` | Think about how bacteria get into food. |  | not yet | |
 | `hint_medicine` | Antibiotics work on bacteria. |  | not yet | |
 | `hint_medicine_body` | When in doubt about medicine, ask the doctor or the pharmacy. |  | not yet | |
 | `hint_medicine_safety` | Medicine only comes from a grown-up. |  | not yet | |
@@ -60,6 +62,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_doctors_page` | a page written by doctors |  | not yet | |
 | `opt_drowsy` | it can make you drowsy |  | not yet | |
 | `opt_eat_now` | eat straight away |  | not yet | |
+| `opt_eat_unrinsed` | just eat it |  | not yet | |
 | `opt_expensive` | they're expensive |  | not yet | |
 | `opt_extra_strong` | it's extra strong |  | not yet | |
 | `opt_fact` | fact |  | not yet | |
@@ -72,10 +75,12 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_go_anyway` | go to school anyway |  | not yet | |
 | `opt_how_to_use` | it says how to use it |  | not yet | |
 | `opt_in_bin` | throw it in the bin |  | not yet | |
+| `opt_in_fridge` | in the fridge |  | not yet | |
 | `opt_in_hand` | into his hand |  | not yet | |
 | `opt_in_leaflet` | in the package leaflet |  | not yet | |
 | `opt_in_sleeve` | into his sleeve |  | not yet | |
 | `opt_just_plaster` | just put a plaster on |  | not yet | |
+| `opt_just_start` | just get started |  | not yet | |
 | `opt_keep_quiet` | keep it to himself |  | not yet | |
 | `opt_leave_dirt` | leave the dirt in |  | not yet | |
 | `opt_looks_nice` | it looks nice |  | not yet | |
@@ -86,6 +91,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_myself` | myself |  | not yet | |
 | `opt_myth` | myth |  | not yet | |
 | `opt_never_others` | say no thank you and tell a grown-up |  | not yet | |
+| `opt_on_counter` | on the kitchen counter |  | not yet | |
 | `opt_on_social` | on social media |  | not yet | |
 | `opt_palms_enough` | her palms are enough |  | not yet | |
 | `opt_pharmacy_doctor` | the pharmacy or the doctor |  | not yet | |
@@ -93,6 +99,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_protects` | to be protected |  | not yet | |
 | `opt_quick_splash` | a quick splash |  | not yet | |
 | `opt_rest_drink` | rest and something to drink |  | not yet | |
+| `opt_rinse_it` | rinse it |  | not yet | |
 | `opt_run_around` | running around all day |  | not yet | |
 | `opt_sales_page` | a page selling a miracle cure |  | not yet | |
 | `opt_share_now` | share it straight away |  | not yet | |
@@ -118,6 +125,7 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `opt_wash_first` | wash her hands first |  | not yet | |
 | `opt_wash_tips` | her fingertips too |  | not yet | |
 | `opt_water_grownup` | lukewarm water and get a grown-up |  | not yet | |
+| `pack_read_here` | Read here |  | not yet | |
 | `progress_none` | We haven't gone through anything about health yet, Sofie. |  | not yet | |
 | `progress_talked` | Sofie and I have gone through {topics}. |  | not yet | |
 | `q_after_nose` | Sofie has blown her nose. What now – wash her hands, or go on playing? |  | not yet | |
@@ -143,7 +151,9 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `q_germs_spread` | How does a cold get from one person to another – with coughs, sneezes and hands, or does it just come by itself? |  | not yet | |
 | `q_good_bacteria` | True or false: all bacteria are dangerous. |  | not yet | |
 | `q_insulin_from` | In type 1 diabetes, where does the insulin come from – from outside with injections or a pump, or does the body make it itself? |  | not yet | |
+| `q_kitchen_meat` | Mikkel has cut up chicken and now has to cut a cucumber. What does he do first – wash his hands, or just get started? |  | not yet | |
 | `q_leaflet` | Where can you read about a medicine's side effects – in the package leaflet or on social media? |  | not yet | |
+| `q_leftovers` | Where should the leftovers from dinner be overnight – in the fridge or on the kitchen counter? |  | not yet | |
 | `q_lice_dirty` | True or false: you only get lice if you're dirty. |  | not yet | |
 | `q_many_colds` | Why can you catch a cold again and again – because there are lots of different cold viruses, or because the immune system is broken? |  | not yet | |
 | `q_memory_cells` | True or false: the body can remember an illness it has had before. |  | not yet | |
@@ -152,13 +162,19 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `q_own_towel` | In the classroom there's one big towel everybody uses. Is a clean towel each better, or is the big one fine? |  | not yet | |
 | `q_party_food` | Jonas has a milk allergy. At the party, should you check the food together with him, or just give him anything? |  | not yet | |
 | `q_read_package` | Why does the grown-up read the package before you get medicine – because it says how to use it, or because it looks nice? |  | not yet | |
+| `q_reheat` | True or false: food that has been lukewarm for too long always becomes fine again when you heat it up. |  | not yet | |
 | `q_resistant_who` | Who becomes resistant to antibiotics – the bacteria or the person? |  | not yet | |
 | `q_ringworm` | Myth or fact: ringworm is caused by worms. |  | not yet | |
+| `q_rinse_fruit` | Should you rinse the apple before you eat it, or can you just eat it? |  | not yet | |
 | `q_share_claim` | Emma sees a video with a surprising health tip. Should she check it somewhere reliable first, or share it straight away? |  | not yet | |
 | `q_sick_home` | Malte has a fever and feels poorly. Should he stay at home, or go to school anyway? |  | not yet | |
 | `q_side_effect` | Ida thinks her new medicine is giving her a side effect. What's the smart next step – talk to the doctor, or change how she takes it on her own? |  | not yet | |
 | `q_small_cut` | Sebastian has a little graze on his knee. What's the good next step – wash it clean and put a plaster on, or leave the dirt in? |  | not yet | |
 | `q_sneeze_where` | Emil is about to sneeze. Should he sneeze into his sleeve or into his hand? |  | not yet | |
+| `q_sort_bladder` | Bacteria or virus: what causes a bladder infection? |  | not yet | |
+| `q_sort_chickenpox` | Bacteria or virus: what causes chickenpox? |  | not yet | |
+| `q_sort_flu` | Bacteria or virus: what causes flu? |  | not yet | |
+| `q_sort_impetigo` | Bacteria or virus: what causes impetigo? |  | not yet | |
 | `q_stomach_hands` | When there's a tummy bug around – should you wash your hands with soap and water, or is hand sanitiser enough? |  | not yet | |
 | `q_t1_sweets` | Myth or fact: type 1 diabetes comes from eating too many sweets. |  | not yet | |
 | `q_tell_grownup` | Oscar has a tummy ache and feels poorly. Should he tell a grown-up, or keep it to himself? |  | not yet | |
@@ -206,7 +222,9 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `step_why_germs_spread` | With coughs, sneezes and hands. A cold is caused by a virus that spreads. | sundhed_cold | not yet | |
 | `step_why_good_bacteria` | False. Lots of bacteria are good and live in us all the time. Only a few make us ill. | sundhed_antibiotics | not yet | |
 | `step_why_insulin_from` | From outside. In type 1 diabetes, the body can't make insulin itself. | sundhed_t1, sundhed_insulin | not yet | |
+| `step_why_kitchen_meat` | Wash his hands first. If you've touched raw meat, you wash your hands before you go on. | sst_hygiene_handbook | not yet | |
 | `step_why_leaflet` | In the package leaflet that comes with the medicine. You can also ask at the pharmacy. | sundhed_medicine_advice | not yet | |
+| `step_why_leftovers` | In the fridge. Leftovers are kept cold so bacteria don't grow. | sundhed_food_poisoning | not yet | |
 | `step_why_lice_dirty` | False. Anyone can get lice, and ordinary shampoo doesn't wash them out. Lice have nothing to do with being dirty. | sundhed_lice | not yet | |
 | `step_why_many_colds` | Because there are lots of different cold viruses. You become immune to one, but not to the others. | sundhed_cold | not yet | |
 | `step_why_memory_cells` | True. The body keeps memory cells, so it can fight faster next time. | sundhed_vaccination | not yet | |
@@ -215,13 +233,19 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `step_why_own_towel` | A clean towel each is best. A towel lots of people use can spread bacteria. | sst_hygiene_handbook | not yet | |
 | `step_why_party_food` | Check the food together with him. Then he doesn't get something he can't have. | sundhed_food_allergy_checklist | not yet | |
 | `step_why_read_package` | Because it says how to use the medicine. You always do that first. | sundhed_kids_medicine | not yet | |
+| `step_why_reheat` | False. If bacteria have made toxins, heating the food up again doesn't help. | sundhed_food_poisoning | not yet | |
 | `step_why_resistant_who` | The bacteria. A resistant bacterium isn't killed by that antibiotic, so it can no longer be used against it. | sundhed_antibiotics | not yet | |
 | `step_why_ringworm` | Myth. Ringworm is a fungal infection of the skin – it has nothing to do with worms. | sundhed_fungus | not yet | |
+| `step_why_rinse_fruit` | Rinse it. Fruit and vegetables are rinsed well before you eat them. | sundhed_food_poisoning | not yet | |
 | `step_why_share_claim` | Check it first. Then she doesn't spread something that's wrong. |  | not yet | |
 | `step_why_sick_home` | When you're ill, you stay at home until you're well again. It's good for you – and the others don't catch it. | sst_ren_rutine, sundhed_daycare_sick | not yet | |
 | `step_why_side_effect` | Talk to the doctor. You don't change how you take medicine on your own. | sundhed_medicine_advice | not yet | |
 | `step_why_small_cut` | Wash it clean and put a plaster on. Then the bacteria don't get in. | sundhed_wounds | not yet | |
 | `step_why_sneeze_where` | Into his sleeve. His hand touches all sorts of things afterwards, and the virus comes along. | sst_ren_rutine | not yet | |
+| `step_why_sort_bladder` | Bacteria. A bladder infection is an infection of the bladder with bacteria. | sundhed_uti_kids | not yet | |
+| `step_why_sort_chickenpox` | A virus. Chickenpox is caused by a virus. | sundhed_chickenpox | not yet | |
+| `step_why_sort_flu` | A virus. Flu is caused by influenza viruses. | sundhed_flu | not yet | |
+| `step_why_sort_impetigo` | Bacteria. Impetigo is an infection of the skin with bacteria – that's why everyone has their own towel. | sundhed_impetigo | not yet | |
 | `step_why_stomach_hands` | Soap and water. With a tummy bug, hand sanitiser alone isn't enough. | sundhed_gastro | not yet | |
 | `step_why_t1_sweets` | Myth. In type 1 diabetes, the cells in the pancreas that make insulin are destroyed. | sundhed_t1 | not yet | |
 | `step_why_tell_grownup` | Tell a grown-up. The grown-up can look after him and find out whether to call the doctor. |  | not yet | |
@@ -259,6 +283,10 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `talk_first_aid_2` | The plaster keeps the cut clean, so bacteria don't get in. | sundhed_wounds | not yet | |
 | `talk_first_aid_3` | If you burn yourself, the burnt place goes under running, lukewarm water straight away – for a long time, at least 20 minutes. And get a grown-up. | sundhed_burns | not yet | |
 | `talk_first_aid_4` | For big cuts or big burns, you call 999. | sundhed_burns, sundhed_wounds_big | not yet | |
+| `talk_germ_sort_1` | Some illnesses are caused by bacteria, others by viruses. It matters, because antibiotics only work on bacteria. | sundhed_antibiotics | not yet | |
+| `talk_germ_sort_2` | Colds, flu and chickenpox are caused by viruses. | sundhed_cold, sundhed_flu, sundhed_chickenpox | not yet | |
+| `talk_germ_sort_3` | Impetigo and bladder infections are caused by bacteria. | sundhed_impetigo, sundhed_uti_kids | not yet | |
+| `talk_germ_sort_4` | Whether an illness is caused by bacteria or a virus is not something you can see yourself – the doctor finds out. | sundhed_antibiotics_children | not yet | |
 | `talk_germs_1` | Bacteria and viruses are so small that you can't see them with your eyes. | sundhed_immune | not yet | |
 | `talk_germs_2` | Lots of bacteria are good. They live in us all the time, in our tummy for example. Only a few bacteria and viruses can make us ill. | sundhed_antibiotics | not yet | |
 | `talk_germs_3` | They get from one person to another when we cough and sneeze, and on our hands. That's why washing your hands helps. | sundhed_cold, sundhed_daycare_germs | not yet | |
@@ -282,6 +310,12 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `talk_infections_3` | A tummy bug spreads from sick and diarrhoea, on hands, things and food. The most important thing is to drink enough. And to wash your hands with soap and water after the toilet and before you eat. | sundhed_gastro | not yet | |
 | `talk_infections_4` | Chickenpox is a childhood illness with a fever and blisters on the skin. It spreads very easily, but most people who have had it are immune for the rest of their lives. | sundhed_chickenpox | not yet | |
 | `talk_infections_5` | You avoid a lot of spreading by washing your hands, coughing and sneezing into your sleeve, and staying at home when you're ill. | sst_ren_rutine | not yet | |
+| `talk_kitchen_1` | The most common reason bacteria grow in food and make us ill is poor hygiene in the kitchen. | sundhed_food_poisoning | not yet | |
+| `talk_kitchen_2` | You wash your hands before you cook, and before and after you eat. | sst_hygiene_handbook | not yet | |
+| `talk_kitchen_3` | If you've touched raw meat, you wash your hands before you go on to, say, the vegetables. | sst_hygiene_handbook | not yet | |
+| `talk_kitchen_4` | Fruit and vegetables are rinsed well before you eat them. | sundhed_food_poisoning | not yet | |
+| `talk_kitchen_5` | The fridge must be no warmer than 5 degrees. The cold stops bacteria from growing. | sst_hygiene_handbook | not yet | |
+| `talk_kitchen_6` | Leftovers go in the fridge quickly. If food stays lukewarm for a long time, bacteria can make toxins – and then heating the food up again doesn't help. | sundhed_food_poisoning | not yet | |
 | `talk_medicine_1` | Medicine can be pills, liquid medicine or cream. The doctor or the pharmacy knows which is right. | sundhed_kids_medicine | not yet | |
 | `talk_medicine_2` | How much to take is on the package or the prescription – and it's different from child to child. Children aren't small grown-ups. | sundhed_kids_medicine | not yet | |
 | `talk_medicine_3` | So a grown-up always reads the package and the leaflet first. If in doubt, you ask the pharmacy or the doctor. | sundhed_kids_medicine | not yet | |
@@ -318,11 +352,13 @@ One line per text. A text is reviewed when it has a health professional as revie
 | `topic_clean` | nails, hair and towels |  | not yet | |
 | `topic_doctor_vaccine` | the doctor and vaccines |  | not yet | |
 | `topic_first_aid` | small first aid |  | not yet | |
+| `topic_germ_sort` | bacteria or virus? |  | not yet | |
 | `topic_germs` | bacteria and viruses |  | not yet | |
 | `topic_hands` | hands and hand washing |  | not yet | |
 | `topic_health_info` | reliable health information |  | not yet | |
 | `topic_immune` | the immune system |  | not yet | |
 | `topic_infections` | how illnesses spread |  | not yet | |
+| `topic_kitchen` | kitchen hygiene |  | not yet | |
 | `topic_medicine` | medicine and antibiotics |  | not yet | |
 | `topic_medicine_body` | how medicine works |  | not yet | |
 | `topic_medicine_safety` | medicine and safety |  | not yet | |

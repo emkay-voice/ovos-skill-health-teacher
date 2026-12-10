@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Het eerste is altijd: een volwassene halen."
  ],
+ "hint_germ_sort": [
+  "Antibiotica werken alleen tegen één van de twee."
+ ],
  "hint_germs": [
   "Bacteriën en virussen zijn heel, heel klein."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Denk aan hoe het van de een naar de ander gaat."
+ ],
+ "hint_kitchen": [
+  "Denk aan hoe bacteriën in het eten komen."
  ],
  "hint_medicine": [
   "Antibiotica werken tegen bacteriën."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "meteen eten"
  ],
+ "opt_eat_unrinsed": [
+  "gewoon eten"
+ ],
  "opt_expensive": [
   "ze zijn duur"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "in de vuilnisbak gooien"
  ],
+ "opt_in_fridge": [
+  "in de koelkast"
+ ],
  "opt_in_hand": [
   "in zijn hand"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "alleen een pleister erop"
+ ],
+ "opt_just_start": [
+  "gewoon beginnen"
  ],
  "opt_keep_quiet": [
   "voor zichzelf houden"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "nee dank je zeggen en het tegen een volwassene zeggen"
  ],
+ "opt_on_counter": [
+  "op het aanrecht"
+ ],
  "opt_on_social": [
   "op sociale media"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "rust en iets drinken"
+ ],
+ "opt_rinse_it": [
+  "afspoelen"
  ],
  "opt_run_around": [
   "de hele dag rondrennen"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "lauw water en een volwassene halen"
  ],
+ "pack_read_here": [
+  "Lees hier"
+ ],
  "progress_none": [
   "We hebben nog niets over gezondheid besproken, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Bij diabetes type 1 – waar komt de insuline vandaan: van buitenaf met spuiten of een pomp, of maakt het lichaam het zelf?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel heeft kip gesneden en moet nu een komkommer snijden. Wat doet hij eerst – zijn handen wassen, of gewoon beginnen?"
+ ],
  "q_leaflet": [
   "Waar kun je lezen over de bijwerkingen van een medicijn – in de bijsluiter of op sociale media?"
+ ],
+ "q_leftovers": [
+  "Waar moeten de restjes van het avondeten 's nachts staan – in de koelkast of op het aanrecht?"
  ],
  "q_lice_dirty": [
   "Waar of niet waar: je krijgt alleen luizen als je vies bent."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Waarom leest de volwassene de verpakking voordat je een medicijn krijgt – omdat erop staat hoe je het gebruikt, of omdat hij er mooi uitziet?"
  ],
+ "q_reheat": [
+  "Waar of niet waar: eten dat te lang lauw heeft gestaan, wordt altijd weer goed als je het opwarmt."
+ ],
  "q_resistant_who": [
   "Wie wordt resistent tegen antibiotica – de bacteriën of de mens?"
  ],
  "q_ringworm": [
   "Fabel of feit: ringworm komt door wormen."
+ ],
+ "q_rinse_fruit": [
+  "Moet je de appel afspoelen voordat je hem eet, of kun je hem gewoon eten?"
  ],
  "q_share_claim": [
   "Emma ziet een video met een verrassende gezondheidstip. Moet ze die eerst op een betrouwbare plek checken, of meteen delen?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil moet niezen. Moet hij in zijn mouw of in zijn hand niezen?"
+ ],
+ "q_sort_bladder": [
+  "Bacterie of virus: waar komt blaasontsteking door?"
+ ],
+ "q_sort_chickenpox": [
+  "Bacterie of virus: waar komen waterpokken door?"
+ ],
+ "q_sort_flu": [
+  "Bacterie of virus: waar komt griep door?"
+ ],
+ "q_sort_impetigo": [
+  "Bacterie of virus: waar komt krentenbaard door?"
  ],
  "q_stomach_hands": [
   "Als de buikgriep rondgaat – moet je je handen wassen met zeep en water, of is handgel genoeg?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Van buitenaf. Bij diabetes type 1 kan het lichaam zelf geen insuline maken."
  ],
+ "step_why_kitchen_meat": [
+  "Eerst zijn handen wassen. Heb je rauw vlees aangeraakt, dan was je je handen voordat je verdergaat."
+ ],
  "step_why_leaflet": [
   "In de bijsluiter die bij het medicijn zit. Je kunt het ook vragen bij de apotheek."
+ ],
+ "step_why_leftovers": [
+  "In de koelkast. Restjes bewaar je koud, zodat bacteriën niet groeien."
  ],
  "step_why_lice_dirty": [
   "Niet waar. Iedereen kan luizen krijgen, en gewone shampoo wast ze niet weg. Luizen hebben niets met vuil te maken."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Omdat erop staat hoe je het medicijn gebruikt. Dat doe je altijd eerst."
  ],
+ "step_why_reheat": [
+  "Niet waar. Hebben bacteriën gifstoffen gemaakt, dan helpt opwarmen niet."
+ ],
  "step_why_resistant_who": [
   "De bacteriën. Een resistente bacterie wordt niet gedood door dat antibioticum, dus het werkt er niet meer tegen."
  ],
  "step_why_ringworm": [
   "Fabel. Ringworm is een schimmelinfectie van de huid – het heeft niets met wormen te maken."
+ ],
+ "step_why_rinse_fruit": [
+  "Afspoelen. Fruit en groente spoel je goed af voordat je het eet."
  ],
  "step_why_share_claim": [
   "Eerst checken. Dan verspreidt ze niets wat niet klopt."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "In je mouw. Je hand raakt daarna van alles aan, en dan gaat het virus mee."
+ ],
+ "step_why_sort_bladder": [
+  "Bacteriën. Blaasontsteking is een infectie van de blaas met bacteriën."
+ ],
+ "step_why_sort_chickenpox": [
+  "Een virus. Waterpokken komen door een virus."
+ ],
+ "step_why_sort_flu": [
+  "Een virus. Griep komt door het influenzavirus."
+ ],
+ "step_why_sort_impetigo": [
+  "Bacteriën. Krentenbaard is een infectie van de huid met bacteriën – daarom heeft iedereen een eigen handdoek."
  ],
  "step_why_stomach_hands": [
   "Zeep en water. Bij buikgriep is handgel alleen niet genoeg."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Bij grote wonden of grote brandwonden bel je {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Sommige ziektes komen door bacteriën, andere door virussen. Dat maakt uit, want antibiotica werken alleen tegen bacteriën."
+ ],
+ "talk_germ_sort_2": [
+  "Verkoudheid, griep en waterpokken komen door virussen."
+ ],
+ "talk_germ_sort_3": [
+  "Krentenbaard en blaasontsteking komen door bacteriën."
+ ],
+ "talk_germ_sort_4": [
+  "Of een ziekte door bacteriën of een virus komt, kun je niet zelf zien – dat zoekt de dokter uit."
+ ],
  "talk_germs_1": [
   "Bacteriën en virussen zijn zo klein dat je ze niet met je ogen kunt zien."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Je voorkomt veel besmetting door je handen te wassen, in je mouw te hoesten en niezen, en thuis te blijven als je ziek bent."
+ ],
+ "talk_kitchen_1": [
+  "De meest voorkomende reden dat bacteriën in eten groeien en ons ziek maken, is slechte hygiëne in de keuken."
+ ],
+ "talk_kitchen_2": [
+  "Je wast je handen voordat je kookt, en voor en na het eten."
+ ],
+ "talk_kitchen_3": [
+  "Heb je rauw vlees aangeraakt, dan was je je handen voordat je verdergaat met bijvoorbeeld de groente."
+ ],
+ "talk_kitchen_4": [
+  "Fruit en groente spoel je goed af voordat je het eet."
+ ],
+ "talk_kitchen_5": [
+  "In de koelkast mag het hoogstens 5 graden zijn. De kou houdt bacteriën tegen."
+ ],
+ "talk_kitchen_6": [
+  "Restjes gaan snel de koelkast in. Staat eten lang lauw, dan kunnen bacteriën gifstoffen maken – en dan helpt opwarmen niet meer."
  ],
  "talk_medicine_1": [
   "Medicijnen kunnen pillen, drankjes of zalf zijn. De dokter of de apotheek weet wat past."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "een beetje eerste hulp"
  ],
+ "topic_germ_sort": [
+  "bacterie of virus?"
+ ],
  "topic_germs": [
   "bacteriën en virussen"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "besmetting en ziektes"
+ ],
+ "topic_kitchen": [
+  "hygiëne in de keuken"
  ],
  "topic_medicine": [
   "medicijnen en antibiotica"

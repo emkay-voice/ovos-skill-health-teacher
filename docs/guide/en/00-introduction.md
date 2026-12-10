@@ -11,9 +11,9 @@ Most of this guide is **made from the teacher itself** by `tools/make_guide.py`:
 ## What it is
 
 - **Talks, and a buddy at the sink.** Each talk is a few short sentences, some small questions with two answers and a close. The hand washing buddy takes one small step at a time.
-- **A source with every sentence.** Everything about health rests on official Danish sources: sundhed.dk, the Danish Health Authority (Sundhedsstyrelsen) and Statens Serum Institut. The source is written under the sentence on the screen while it is said.
+- **A source with every sentence.** Everything about health rests on official Danish sources: sundhed.dk, the Danish Health Authority (Sundhedsstyrelsen) and Statens Serum Institut. The source is written under the sentence on the screen while it is said, and next to it there is a small drawing – friendly germs, the body's defenders, or a medicine pack that shows where to read.
 - **Always where to call.** Every talk in part B ends with where to call: your own doctor, the out-of-hours service and the emergency number – from the country set in Emkay's location, each number with its source and the day it was checked.
-- **Three levels.** Level 1 for about 4–8 years (hygiene and the first part of B), level 2 for about 8–12 and level 3 for about 13 and up – grown-ups too.
+- **Three levels.** Level 1 for about 4–8 years (hygiene and the first part of B), level 2 for about 8–12 (with hygiene in the kitchen and the game "bacteria or virus?") and level 3 for about 13 and up – grown-ups too.
 - **In 14 languages.** Danish and English are written by hand. The others are machine translated and, for now, rest on the Danish sources.
 - **On the device.** Everything runs on the device. Only *topic gone through* is kept – nothing about health.
 

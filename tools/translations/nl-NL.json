@@ -256,14 +256,47 @@
 "step_why_insulin_from": "Van buitenaf. Bij diabetes type 1 kan het lichaam zelf geen insuline maken.",
 "q_party_food": "Jonas heeft een melkallergie. Op het feest – moet je het eten samen met hem checken, of hem gewoon van alles geven?",
 "step_why_party_food": "Het eten samen met hem checken. Dan krijgt hij niets wat hij niet verdraagt.",
-"hint_chronic": "Denk aan wat je vriend helpt."
+"hint_chronic": "Denk aan wat je vriend helpt.",
+"topic_kitchen": "hygiëne in de keuken",
+"topic_germ_sort": "bacterie of virus?",
+"pack_read_here": "Lees hier",
+"talk_kitchen_1": "De meest voorkomende reden dat bacteriën in eten groeien en ons ziek maken, is slechte hygiëne in de keuken.",
+"talk_kitchen_2": "Je wast je handen voordat je kookt, en voor en na het eten.",
+"talk_kitchen_3": "Heb je rauw vlees aangeraakt, dan was je je handen voordat je verdergaat met bijvoorbeeld de groente.",
+"talk_kitchen_4": "Fruit en groente spoel je goed af voordat je het eet.",
+"talk_kitchen_5": "In de koelkast mag het hoogstens 5 graden zijn. De kou houdt bacteriën tegen.",
+"talk_kitchen_6": "Restjes gaan snel de koelkast in. Staat eten lang lauw, dan kunnen bacteriën gifstoffen maken – en dan helpt opwarmen niet meer.",
+"q_kitchen_meat": "Mikkel heeft kip gesneden en moet nu een komkommer snijden. Wat doet hij eerst – zijn handen wassen, of gewoon beginnen?",
+"step_why_kitchen_meat": "Eerst zijn handen wassen. Heb je rauw vlees aangeraakt, dan was je je handen voordat je verdergaat.",
+"q_leftovers": "Waar moeten de restjes van het avondeten 's nachts staan – in de koelkast of op het aanrecht?",
+"step_why_leftovers": "In de koelkast. Restjes bewaar je koud, zodat bacteriën niet groeien.",
+"q_reheat": "Waar of niet waar: eten dat te lang lauw heeft gestaan, wordt altijd weer goed als je het opwarmt.",
+"step_why_reheat": "Niet waar. Hebben bacteriën gifstoffen gemaakt, dan helpt opwarmen niet.",
+"q_rinse_fruit": "Moet je de appel afspoelen voordat je hem eet, of kun je hem gewoon eten?",
+"step_why_rinse_fruit": "Afspoelen. Fruit en groente spoel je goed af voordat je het eet.",
+"hint_kitchen": "Denk aan hoe bacteriën in het eten komen.",
+"talk_germ_sort_1": "Sommige ziektes komen door bacteriën, andere door virussen. Dat maakt uit, want antibiotica werken alleen tegen bacteriën.",
+"talk_germ_sort_2": "Verkoudheid, griep en waterpokken komen door virussen.",
+"talk_germ_sort_3": "Krentenbaard en blaasontsteking komen door bacteriën.",
+"talk_germ_sort_4": "Of een ziekte door bacteriën of een virus komt, kun je niet zelf zien – dat zoekt de dokter uit.",
+"q_sort_flu": "Bacterie of virus: waar komt griep door?",
+"step_why_sort_flu": "Een virus. Griep komt door het influenzavirus.",
+"q_sort_chickenpox": "Bacterie of virus: waar komen waterpokken door?",
+"step_why_sort_chickenpox": "Een virus. Waterpokken komen door een virus.",
+"q_sort_impetigo": "Bacterie of virus: waar komt krentenbaard door?",
+"step_why_sort_impetigo": "Bacteriën. Krentenbaard is een infectie van de huid met bacteriën – daarom heeft iedereen een eigen handdoek.",
+"q_sort_bladder": "Bacterie of virus: waar komt blaasontsteking door?",
+"step_why_sort_bladder": "Bacteriën. Blaasontsteking is een infectie van de blaas met bacteriën.",
+"hint_germ_sort": "Antibiotica werken alleen tegen één van de twee."
 },
 "O": {
 "wash_first": [
 "eerst haar handen wassen",
 "handen wassen",
 "wassen",
-"eerst wassen"
+"eerst wassen",
+"zijn handen wassen",
+"eerst zijn handen wassen"
 ],
 "eat_now": [
 "meteen eten",
@@ -683,6 +716,32 @@
 "hem gewoon van alles geven",
 "van alles",
 "gewoon geven"
+],
+"just_start": [
+"gewoon beginnen",
+"beginnen",
+"meteen beginnen"
+],
+"in_fridge": [
+"in de koelkast",
+"koelkast",
+"de koelkast"
+],
+"on_counter": [
+"op het aanrecht",
+"aanrecht",
+"het aanrecht"
+],
+"rinse_it": [
+"afspoelen",
+"hem afspoelen",
+"wassen",
+"de appel wassen"
+],
+"eat_unrinsed": [
+"gewoon eten",
+"eten",
+"hem gewoon eten"
 ]
 },
 "V": {
@@ -883,6 +942,19 @@
 "diabetes type 1",
 "voedselallergie",
 "allergie"
+],
+"topic_kitchen.voc": [
+"hygiëne in de keuken",
+"de keuken",
+"keukenhygiëne",
+"rauw vlees",
+"restjes",
+"de koelkast"
+],
+"topic_germ_sort.voc": [
+"bacterie of virus",
+"bacteriën of virussen",
+"bacteriën en virussen sorteren"
 ]
 },
 "SKILL": {

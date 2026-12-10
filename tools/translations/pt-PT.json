@@ -256,14 +256,47 @@
 "step_why_insulin_from": "De fora. Na diabetes tipo 1, o corpo não consegue fazer insulina sozinho.",
 "q_party_food": "O Jonas tem alergia ao leite. Na festa, deve-se ver a comida com ele, ou dar-lhe qualquer coisa?",
 "step_why_party_food": "Ver a comida com ele. Assim não lhe dão nada que ele não tolere.",
-"hint_chronic": "Pensa no que ajuda o teu amigo."
+"hint_chronic": "Pensa no que ajuda o teu amigo.",
+"topic_kitchen": "higiene na cozinha",
+"topic_germ_sort": "bactéria ou vírus?",
+"pack_read_here": "Lê aqui",
+"talk_kitchen_1": "A razão mais frequente para as bactérias crescerem na comida e nos porem doentes é a má higiene na cozinha.",
+"talk_kitchen_2": "Lavam-se as mãos antes de cozinhar, e antes e depois de comer.",
+"talk_kitchen_3": "Se se tocou em carne crua, lavam-se as mãos antes de passar, por exemplo, aos legumes.",
+"talk_kitchen_4": "A fruta e os legumes lavam-se bem antes de se comerem.",
+"talk_kitchen_5": "No frigorífico podem estar no máximo 5 graus. O frio impede as bactérias de crescer.",
+"talk_kitchen_6": "Os restos vão depressa para o frigorífico. Se a comida fica morna muito tempo, as bactérias podem fazer toxinas – e aí aquecê-la outra vez não ajuda.",
+"q_kitchen_meat": "O Mikkel cortou frango e agora vai cortar um pepino. O que faz primeiro – lava as mãos, ou começa logo?",
+"step_why_kitchen_meat": "Lava as mãos primeiro. Se se tocou em carne crua, lavam-se as mãos antes de continuar.",
+"q_leftovers": "Onde devem ficar os restos do jantar durante a noite – no frigorífico ou na bancada?",
+"step_why_leftovers": "No frigorífico. Os restos guardam-se no frio para as bactérias não crescerem.",
+"q_reheat": "Verdadeiro ou falso: comida que esteve morna tempo demais fica sempre boa outra vez quando se aquece.",
+"step_why_reheat": "Falso. Se as bactérias fizeram toxinas, aquecer não ajuda.",
+"q_rinse_fruit": "Deve-se lavar a maçã antes de a comer, ou pode-se comê-la assim?",
+"step_why_rinse_fruit": "Lavá-la. A fruta e os legumes lavam-se bem antes de se comerem.",
+"hint_kitchen": "Pensa em como as bactérias chegam à comida.",
+"talk_germ_sort_1": "Algumas doenças são causadas por bactérias, outras por vírus. Isso importa, porque os antibióticos só funcionam contra as bactérias.",
+"talk_germ_sort_2": "A constipação, a gripe e a varicela são causadas por vírus.",
+"talk_germ_sort_3": "O impetigo e a cistite são causados por bactérias.",
+"talk_germ_sort_4": "Se uma doença vem de bactérias ou de um vírus não se consegue ver sozinho – é o médico que descobre.",
+"q_sort_flu": "Bactéria ou vírus: o que causa a gripe?",
+"step_why_sort_flu": "Um vírus. A gripe é causada pelos vírus da gripe.",
+"q_sort_chickenpox": "Bactéria ou vírus: o que causa a varicela?",
+"step_why_sort_chickenpox": "Um vírus. A varicela é causada por um vírus.",
+"q_sort_impetigo": "Bactéria ou vírus: o que causa o impetigo?",
+"step_why_sort_impetigo": "Bactérias. O impetigo é uma infeção da pele por bactérias – por isso cada um tem a sua toalha.",
+"q_sort_bladder": "Bactéria ou vírus: o que causa a cistite?",
+"step_why_sort_bladder": "Bactérias. A cistite é uma infeção da bexiga por bactérias.",
+"hint_germ_sort": "Os antibióticos só funcionam contra um dos dois."
 },
 "O": {
 "wash_first": [
 "lavar as mãos primeiro",
 "lavar as mãos",
 "lavar",
-"primeiro lavar"
+"primeiro lavar",
+"lava as mãos",
+"lava as mãos primeiro"
 ],
 "eat_now": [
 "comer já",
@@ -685,6 +718,32 @@
 "dar-lhe qualquer coisa",
 "qualquer coisa",
 "dar-lhe algo"
+],
+"just_start": [
+"começa logo",
+"começar",
+"começar já"
+],
+"in_fridge": [
+"no frigorífico",
+"frigorífico",
+"o frigorífico"
+],
+"on_counter": [
+"na bancada",
+"bancada",
+"na mesa"
+],
+"rinse_it": [
+"lavá-la",
+"lavar",
+"lavar a maçã",
+"passar por água"
+],
+"eat_unrinsed": [
+"comê-la assim",
+"comê-la",
+"comer"
 ]
 },
 "V": {
@@ -886,6 +945,19 @@
 "diabetes tipo 1",
 "alergia alimentar",
 "alergia"
+],
+"topic_kitchen.voc": [
+"higiene na cozinha",
+"a cozinha",
+"higiene alimentar",
+"carne crua",
+"os restos",
+"o frigorífico"
+],
+"topic_germ_sort.voc": [
+"bactéria ou vírus",
+"bactérias ou vírus",
+"separar bactérias e vírus"
 ]
 },
 "SKILL": {

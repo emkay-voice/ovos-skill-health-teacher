@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "El primer és sempre anar a buscar un adult."
  ],
+ "hint_germ_sort": [
+  "Els antibiòtics només funcionen contra un dels dos."
+ ],
  "hint_germs": [
   "Els bacteris i els virus són molt, molt petits."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Pensa en com passa d'una persona a una altra."
+ ],
+ "hint_kitchen": [
+  "Pensa en com arriben els bacteris al menjar."
  ],
  "hint_medicine": [
   "Els antibiòtics funcionen contra els bacteris."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "menjar de seguida"
  ],
+ "opt_eat_unrinsed": [
+  "menjar-la així"
+ ],
  "opt_expensive": [
   "són cares"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "llençar-los a les escombraries"
  ],
+ "opt_in_fridge": [
+  "a la nevera"
+ ],
  "opt_in_hand": [
   "a la mà"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "només posar una tireta"
+ ],
+ "opt_just_start": [
+  "comença directament"
  ],
  "opt_keep_quiet": [
   "guardar-s'ho"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "dir no gràcies i explicar-ho a un adult"
  ],
+ "opt_on_counter": [
+  "al marbre de la cuina"
+ ],
  "opt_on_social": [
   "a les xarxes socials"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "descansar i beure alguna cosa"
+ ],
+ "opt_rinse_it": [
+  "rentar-la"
  ],
  "opt_run_around": [
   "córrer tot el dia"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "aigua tèbia i buscar un adult"
  ],
+ "pack_read_here": [
+  "Llegeix aquí"
+ ],
  "progress_none": [
   "Encara no hem vist res sobre salut, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "En la diabetis tipus 1, d'on ve la insulina: de fora, amb injeccions o una bomba, o la fa el cos tot sol?"
  ],
+ "q_kitchen_meat": [
+  "En Mikkel ha tallat pollastre i ara ha de tallar un cogombre. Què fa primer: es renta les mans, o comença directament?"
+ ],
  "q_leaflet": [
   "On es poden llegir els efectes secundaris d'un medicament: al prospecte o a les xarxes socials?"
+ ],
+ "q_leftovers": [
+  "On han d'estar les sobres del sopar durant la nit: a la nevera o al marbre de la cuina?"
  ],
  "q_lice_dirty": [
   "Vertader o fals: només et surten polls si vas brut."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Per què l'adult llegeix la capsa abans de donar-te un medicament – perquè diu com s'ha de fer servir, o perquè és bonica?"
  ],
+ "q_reheat": [
+  "Vertader o fals: el menjar que ha estat tebi massa estona sempre torna a estar bé si l'escalfes."
+ ],
  "q_resistant_who": [
   "Qui es torna resistent als antibiòtics: els bacteris o la persona?"
  ],
  "q_ringworm": [
   "Mite o realitat: la tinya la causen cucs."
+ ],
+ "q_rinse_fruit": [
+  "Cal rentar la poma abans de menjar-la, o es pot menjar així?"
  ],
  "q_share_claim": [
   "L'Emma veu un vídeo amb un consell de salut sorprenent. L'ha de comprovar primer en un lloc fiable, o compartir-lo de seguida?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "L'Emil ha d'esternudar. Ha d'esternudar a la màniga o a la mà?"
+ ],
+ "q_sort_bladder": [
+  "Bacteri o virus: què causa la cistitis?"
+ ],
+ "q_sort_chickenpox": [
+  "Bacteri o virus: què causa la varicel·la?"
+ ],
+ "q_sort_flu": [
+  "Bacteri o virus: què causa la grip?"
+ ],
+ "q_sort_impetigo": [
+  "Bacteri o virus: què causa l'impetigen?"
  ],
  "q_stomach_hands": [
   "Quan corre la gastroenteritis – cal rentar-se les mans amb aigua i sabó, o n'hi ha prou amb gel hidroalcohòlic?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "De fora. En la diabetis tipus 1, el cos no pot fer insulina tot sol."
  ],
+ "step_why_kitchen_meat": [
+  "Es renta les mans primer. Si has tocat carn crua, et rentes les mans abans de continuar."
+ ],
  "step_why_leaflet": [
   "Al prospecte que ve amb el medicament. També es pot preguntar a la farmàcia."
+ ],
+ "step_why_leftovers": [
+  "A la nevera. Les sobres es guarden en fred perquè no creixin els bacteris."
  ],
  "step_why_lice_dirty": [
   "Fals. Tothom pot tenir polls, i el xampú normal no els treu. Els polls no tenen res a veure amb la brutícia."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Perquè diu com s'ha de fer servir el medicament. Això es fa sempre primer."
  ],
+ "step_why_reheat": [
+  "Fals. Si els bacteris han fet toxines, escalfar no serveix."
+ ],
  "step_why_resistant_who": [
   "Els bacteris. Un bacteri resistent no mor amb aquell antibiòtic, i per això ja no serveix contra ell."
  ],
  "step_why_ringworm": [
   "Mite. La tinya és una infecció de la pell per fongs; no té res a veure amb cucs."
+ ],
+ "step_why_rinse_fruit": [
+  "Rentar-la. La fruita i la verdura es renten bé abans de menjar-les."
  ],
  "step_why_share_claim": [
   "Comprovar-lo primer. Així no escampa una cosa que és falsa."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "A la màniga. La mà després ho toca tot, i el virus se'n va amb ella."
+ ],
+ "step_why_sort_bladder": [
+  "Bacteris. La cistitis és una infecció de la bufeta per bacteris."
+ ],
+ "step_why_sort_chickenpox": [
+  "Un virus. La varicel·la la causa un virus."
+ ],
+ "step_why_sort_flu": [
+  "Un virus. La grip la causen els virus de la grip."
+ ],
+ "step_why_sort_impetigo": [
+  "Bacteris. L'impetigen és una infecció de la pell per bacteris; per això cadascú té la seva tovallola."
  ],
  "step_why_stomach_hands": [
   "Aigua i sabó. Amb la gastroenteritis, el gel sol no n'hi ha prou."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Amb ferides grans o cremades grans es truca al {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Algunes malalties les causen bacteris i d'altres virus. Importa, perquè els antibiòtics només funcionen contra els bacteris."
+ ],
+ "talk_germ_sort_2": [
+  "El refredat, la grip i la varicel·la els causen virus."
+ ],
+ "talk_germ_sort_3": [
+  "L'impetigen i la cistitis els causen bacteris."
+ ],
+ "talk_germ_sort_4": [
+  "Si una malaltia la causa un bacteri o un virus no ho pots veure tu; ho esbrina el metge."
+ ],
  "talk_germs_1": [
   "Els bacteris i els virus són tan petits que no es poden veure amb els ulls."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "S'eviten molts contagis rentant-se les mans, tossint i esternudant a la màniga i quedant-se a casa quan estàs malalt."
+ ],
+ "talk_kitchen_1": [
+  "El motiu més freqüent perquè els bacteris creixin al menjar i ens posin malalts és la mala higiene a la cuina."
+ ],
+ "talk_kitchen_2": [
+  "Et rentes les mans abans de cuinar, i abans i després de menjar."
+ ],
+ "talk_kitchen_3": [
+  "Si has tocat carn crua, et rentes les mans abans de continuar amb, per exemple, les verdures."
+ ],
+ "talk_kitchen_4": [
+  "La fruita i la verdura es renten bé abans de menjar-les."
+ ],
+ "talk_kitchen_5": [
+  "A la nevera hi ha d'haver com a màxim 5 graus. El fred impedeix que els bacteris creixin."
+ ],
+ "talk_kitchen_6": [
+  "Les sobres van ràpid a la nevera. Si el menjar està tebi molta estona, els bacteris poden fer toxines, i llavors escalfar-lo no serveix."
  ],
  "talk_medicine_1": [
   "Els medicaments poden ser pastilles, xarop o crema. El metge o la farmàcia saben quin convé."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "una mica de primers auxilis"
  ],
+ "topic_germ_sort": [
+  "bacteri o virus?"
+ ],
  "topic_germs": [
   "bacteris i virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "contagis i malalties"
+ ],
+ "topic_kitchen": [
+  "la higiene a la cuina"
  ],
  "topic_medicine": [
   "medicaments i antibiòtics"

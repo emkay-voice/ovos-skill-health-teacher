@@ -256,14 +256,47 @@
 "step_why_insulin_from": "Dall'esterno. Nel diabete di tipo 1 il corpo non riesce a produrre insulina da solo.",
 "q_party_food": "Jonas è allergico al latte. Alla festa, bisogna controllare il cibo insieme a lui, o dargli qualsiasi cosa?",
 "step_why_party_food": "Controllare il cibo insieme a lui. Così non riceve niente che non tollera.",
-"hint_chronic": "Pensa a cosa aiuta il tuo amico."
+"hint_chronic": "Pensa a cosa aiuta il tuo amico.",
+"topic_kitchen": "l'igiene in cucina",
+"topic_germ_sort": "batterio o virus?",
+"pack_read_here": "Leggi qui",
+"talk_kitchen_1": "Il motivo più frequente per cui i batteri crescono nel cibo e ci fanno ammalare è la scarsa igiene in cucina.",
+"talk_kitchen_2": "Ci si lava le mani prima di cucinare, e prima e dopo aver mangiato.",
+"talk_kitchen_3": "Se si è toccata carne cruda, ci si lava le mani prima di passare, per esempio, alle verdure.",
+"talk_kitchen_4": "Frutta e verdura si sciacquano bene prima di mangiarle.",
+"talk_kitchen_5": "Nel frigorifero ci devono essere al massimo 5 gradi. Il freddo impedisce ai batteri di crescere.",
+"talk_kitchen_6": "Gli avanzi vanno subito in frigorifero. Se il cibo resta tiepido a lungo, i batteri possono produrre tossine, e allora riscaldarlo non serve.",
+"q_kitchen_meat": "Mikkel ha tagliato il pollo e ora deve tagliare un cetriolo. Cosa fa prima: si lava le mani, o comincia subito?",
+"step_why_kitchen_meat": "Si lava prima le mani. Se si è toccata carne cruda, ci si lava le mani prima di continuare.",
+"q_leftovers": "Dove devono stare gli avanzi della cena durante la notte: in frigorifero o sul piano di lavoro?",
+"step_why_leftovers": "In frigorifero. Gli avanzi si conservano al freddo, così i batteri non crescono.",
+"q_reheat": "Vero o falso: il cibo rimasto tiepido troppo a lungo torna sempre buono se lo si riscalda.",
+"step_why_reheat": "Falso. Se i batteri hanno prodotto tossine, riscaldare non serve.",
+"q_rinse_fruit": "Bisogna sciacquare la mela prima di mangiarla, o si può mangiarla così?",
+"step_why_rinse_fruit": "Sciacquarla. Frutta e verdura si sciacquano bene prima di mangiarle.",
+"hint_kitchen": "Pensa a come i batteri arrivano nel cibo.",
+"talk_germ_sort_1": "Alcune malattie sono causate dai batteri, altre dai virus. È importante, perché gli antibiotici funzionano solo contro i batteri.",
+"talk_germ_sort_2": "Raffreddore, influenza e varicella sono causati da virus.",
+"talk_germ_sort_3": "L'impetigine e la cistite sono causate da batteri.",
+"talk_germ_sort_4": "Se una malattia viene da batteri o da un virus non si vede da soli: lo scopre il medico.",
+"q_sort_flu": "Batterio o virus: cosa causa l'influenza?",
+"step_why_sort_flu": "Un virus. L'influenza è causata dai virus influenzali.",
+"q_sort_chickenpox": "Batterio o virus: cosa causa la varicella?",
+"step_why_sort_chickenpox": "Un virus. La varicella è causata da un virus.",
+"q_sort_impetigo": "Batterio o virus: cosa causa l'impetigine?",
+"step_why_sort_impetigo": "Batteri. L'impetigine è un'infezione della pelle da batteri: per questo ognuno ha il suo asciugamano.",
+"q_sort_bladder": "Batterio o virus: cosa causa la cistite?",
+"step_why_sort_bladder": "Batteri. La cistite è un'infezione della vescica da batteri.",
+"hint_germ_sort": "Gli antibiotici funzionano solo contro uno dei due."
 },
 "O": {
 "wash_first": [
 "lavarsi prima le mani",
 "lavarsi le mani",
 "lavarsi",
-"prima lavarsi"
+"prima lavarsi",
+"si lava le mani",
+"lavare le mani"
 ],
 "eat_now": [
 "mangiare subito",
@@ -686,6 +719,32 @@
 "dargli qualsiasi cosa",
 "qualsiasi cosa",
 "dargli qualcosa"
+],
+"just_start": [
+"comincia subito",
+"cominciare",
+"iniziare subito"
+],
+"in_fridge": [
+"in frigorifero",
+"frigorifero",
+"frigo"
+],
+"on_counter": [
+"sul piano di lavoro",
+"piano di lavoro",
+"sul tavolo"
+],
+"rinse_it": [
+"sciacquarla",
+"sciacquare",
+"lavarla",
+"lavare la mela"
+],
+"eat_unrinsed": [
+"mangiarla così",
+"mangiarla",
+"mangiare"
 ]
 },
 "V": {
@@ -886,6 +945,19 @@
 "diabete di tipo 1",
 "allergia alimentare",
 "allergia"
+],
+"topic_kitchen.voc": [
+"l'igiene in cucina",
+"la cucina",
+"igiene in cucina",
+"carne cruda",
+"gli avanzi",
+"il frigorifero"
+],
+"topic_germ_sort.voc": [
+"batterio o virus",
+"batteri o virus",
+"distinguere batteri e virus"
 ]
 },
 "SKILL": {

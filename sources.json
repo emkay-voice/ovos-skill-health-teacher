@@ -190,6 +190,42 @@
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/sygdomme/brandskader/forbraendinger-foerstehjaelp/",
    "checked": "2026-12-10"
   },
+  "sundhed_food_poisoning": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Madforgiftning (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_flu": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Influenzavaccination (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_impetigo": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Børnesår (impetigo) (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_uti_kids": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Urinvejsinfektion hos børn (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/",
+   "checked": "2026-12-10"
+  },
   "sundhed_fungus": {
    "name": {
     "da-DK": "sundhed.dk",
@@ -601,6 +637,63 @@
   ],
   "qa_antibiotics_cold": [
    "sundhed_cold"
+  ],
+  "talk_kitchen_1": [
+   "sundhed_food_poisoning"
+  ],
+  "talk_kitchen_2": [
+   "sst_hygiene_handbook"
+  ],
+  "talk_kitchen_3": [
+   "sst_hygiene_handbook"
+  ],
+  "talk_kitchen_4": [
+   "sundhed_food_poisoning"
+  ],
+  "talk_kitchen_5": [
+   "sst_hygiene_handbook"
+  ],
+  "talk_kitchen_6": [
+   "sundhed_food_poisoning"
+  ],
+  "step_why_kitchen_meat": [
+   "sst_hygiene_handbook"
+  ],
+  "step_why_leftovers": [
+   "sundhed_food_poisoning"
+  ],
+  "step_why_reheat": [
+   "sundhed_food_poisoning"
+  ],
+  "step_why_rinse_fruit": [
+   "sundhed_food_poisoning"
+  ],
+  "talk_germ_sort_1": [
+   "sundhed_antibiotics"
+  ],
+  "talk_germ_sort_2": [
+   "sundhed_cold",
+   "sundhed_flu",
+   "sundhed_chickenpox"
+  ],
+  "talk_germ_sort_3": [
+   "sundhed_impetigo",
+   "sundhed_uti_kids"
+  ],
+  "talk_germ_sort_4": [
+   "sundhed_antibiotics_children"
+  ],
+  "step_why_sort_flu": [
+   "sundhed_flu"
+  ],
+  "step_why_sort_chickenpox": [
+   "sundhed_chickenpox"
+  ],
+  "step_why_sort_impetigo": [
+   "sundhed_impetigo"
+  ],
+  "step_why_sort_bladder": [
+   "sundhed_uti_kids"
   ],
   "talk_microbes_1": [
    "sundhed_antibiotics",

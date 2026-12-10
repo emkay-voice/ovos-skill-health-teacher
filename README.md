@@ -46,12 +46,14 @@ the shared library behind Emkay's teachers, with its safety layer.
 | A · Hygiene | 1 | Hands and hand washing | Why; when (toilet, food, nose, outside, dirty hands); how; 15–20 seconds of soap |
 | | 1 | Coughing and sneezing | Small drops with viruses; into your sleeve; wash after blowing your nose; stay home when ill |
 | | 1 | Nails, hair and towels | Dirt under the nails; a clean towel each; no sharing spoons or cups; head lice have nothing to do with dirt |
+| | 2 | Hygiene in the kitchen | Wash hands before cooking and after raw meat; rinse fruit and vegetables; at most 5 degrees in the fridge; leftovers in the fridge quickly – heating doesn't fix food that stood lukewarm too long |
 | B · Illness and medicine | 1 | Germs | Too small to see; many bacteria are good; how they spread; the body fights back |
 | | 1 | Being ill | Rest, something to drink, stay home, tell a grown-up |
 | | 1 | Medicine and safety | Medicine only from a grown-up; never someone else's; kept out of reach |
 | | 1 | The doctor and vaccines | You may always ask; a vaccine teaches the body; the free Danish childhood programme |
 | | 2 | The immune system | Skin as a wall; white blood cells; the body remembers |
 | | 2 | How illnesses spread | Colds and flu are viruses; stomach bugs; chickenpox; how to avoid catching things |
+| | 2 | Bacteria or virus? | A sorting game: flu and chickenpox are viruses, impetigo and bladder infection are bacteria; only the doctor can tell which you have |
 | | 2 | How vaccines work | Training the immune system; the programme's diseases; protecting others |
 | | 2 | Medicine and antibiotics | How much is on the package or prescription; antibiotics don't work on viruses; resistance |
 | | 2 | A little first aid | Small cuts and plasters; burns under lukewarm running water; big wounds and burns: call for help |
@@ -61,6 +63,10 @@ the shared library behind Emkay's teachers, with its safety layer.
 | | 3 | Chronic illnesses | Asthma, and being active like everyone; type 1 diabetes and insulin; food allergy; allergic shock: call for help and use the adrenaline pen; being a good friend |
 
 Level 1 is for about 4–8 years, level 2 for about 8–12 (from 3rd grade), level 3 for about 13 and up (from 7th grade, grown-ups too).
+
+On a screen the talk is on the left and a small drawing on the right – friendly germs, the body's defenders, or a medicine pack that shows where to read.
+
+Bathing and clean clothes are left out on purpose: there is no official Danish recommendation to build them on. Sources from other countries are planned in [#1](https://github.com/emkay-voice/ovos-skill-health-teacher/issues/1).
 
 ## The ground rules
 

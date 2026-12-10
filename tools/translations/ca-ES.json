@@ -256,14 +256,47 @@
 "step_why_insulin_from": "De fora. En la diabetis tipus 1, el cos no pot fer insulina tot sol.",
 "q_party_food": "En Jonas té al·lèrgia a la llet. A la festa, cal revisar el menjar amb ell, o donar-li qualsevol cosa?",
 "step_why_party_food": "Revisar el menjar amb ell. Així no li donem res que no toleri.",
-"hint_chronic": "Pensa en què ajuda el teu amic."
+"hint_chronic": "Pensa en què ajuda el teu amic.",
+"topic_kitchen": "la higiene a la cuina",
+"topic_germ_sort": "bacteri o virus?",
+"pack_read_here": "Llegeix aquí",
+"talk_kitchen_1": "El motiu més freqüent perquè els bacteris creixin al menjar i ens posin malalts és la mala higiene a la cuina.",
+"talk_kitchen_2": "Et rentes les mans abans de cuinar, i abans i després de menjar.",
+"talk_kitchen_3": "Si has tocat carn crua, et rentes les mans abans de continuar amb, per exemple, les verdures.",
+"talk_kitchen_4": "La fruita i la verdura es renten bé abans de menjar-les.",
+"talk_kitchen_5": "A la nevera hi ha d'haver com a màxim 5 graus. El fred impedeix que els bacteris creixin.",
+"talk_kitchen_6": "Les sobres van ràpid a la nevera. Si el menjar està tebi molta estona, els bacteris poden fer toxines, i llavors escalfar-lo no serveix.",
+"q_kitchen_meat": "En Mikkel ha tallat pollastre i ara ha de tallar un cogombre. Què fa primer: es renta les mans, o comença directament?",
+"step_why_kitchen_meat": "Es renta les mans primer. Si has tocat carn crua, et rentes les mans abans de continuar.",
+"q_leftovers": "On han d'estar les sobres del sopar durant la nit: a la nevera o al marbre de la cuina?",
+"step_why_leftovers": "A la nevera. Les sobres es guarden en fred perquè no creixin els bacteris.",
+"q_reheat": "Vertader o fals: el menjar que ha estat tebi massa estona sempre torna a estar bé si l'escalfes.",
+"step_why_reheat": "Fals. Si els bacteris han fet toxines, escalfar no serveix.",
+"q_rinse_fruit": "Cal rentar la poma abans de menjar-la, o es pot menjar així?",
+"step_why_rinse_fruit": "Rentar-la. La fruita i la verdura es renten bé abans de menjar-les.",
+"hint_kitchen": "Pensa en com arriben els bacteris al menjar.",
+"talk_germ_sort_1": "Algunes malalties les causen bacteris i d'altres virus. Importa, perquè els antibiòtics només funcionen contra els bacteris.",
+"talk_germ_sort_2": "El refredat, la grip i la varicel·la els causen virus.",
+"talk_germ_sort_3": "L'impetigen i la cistitis els causen bacteris.",
+"talk_germ_sort_4": "Si una malaltia la causa un bacteri o un virus no ho pots veure tu; ho esbrina el metge.",
+"q_sort_flu": "Bacteri o virus: què causa la grip?",
+"step_why_sort_flu": "Un virus. La grip la causen els virus de la grip.",
+"q_sort_chickenpox": "Bacteri o virus: què causa la varicel·la?",
+"step_why_sort_chickenpox": "Un virus. La varicel·la la causa un virus.",
+"q_sort_impetigo": "Bacteri o virus: què causa l'impetigen?",
+"step_why_sort_impetigo": "Bacteris. L'impetigen és una infecció de la pell per bacteris; per això cadascú té la seva tovallola.",
+"q_sort_bladder": "Bacteri o virus: què causa la cistitis?",
+"step_why_sort_bladder": "Bacteris. La cistitis és una infecció de la bufeta per bacteris.",
+"hint_germ_sort": "Els antibiòtics només funcionen contra un dels dos."
 },
 "O": {
 "wash_first": [
 "rentar-se les mans primer",
 "rentar-se les mans",
 "rentar-se",
-"primer rentar-se"
+"primer rentar-se",
+"es renta les mans",
+"rentar les mans"
 ],
 "eat_now": [
 "menjar de seguida",
@@ -685,6 +718,31 @@
 "donar-li qualsevol cosa",
 "qualsevol cosa",
 "donar-li alguna cosa"
+],
+"just_start": [
+"comença directament",
+"començar",
+"començar ja"
+],
+"in_fridge": [
+"a la nevera",
+"nevera",
+"la nevera"
+],
+"on_counter": [
+"al marbre de la cuina",
+"marbre",
+"a la taula"
+],
+"rinse_it": [
+"rentar-la",
+"rentar",
+"rentar la poma"
+],
+"eat_unrinsed": [
+"menjar-la així",
+"menjar-la",
+"menjar"
 ]
 },
 "V": {
@@ -886,6 +944,19 @@
 "diabetis tipus 1",
 "al·lèrgia alimentària",
 "al·lèrgia"
+],
+"topic_kitchen.voc": [
+"la higiene a la cuina",
+"la cuina",
+"higiene a la cuina",
+"carn crua",
+"les sobres",
+"la nevera"
+],
+"topic_germ_sort.voc": [
+"bacteri o virus",
+"bacteris o virus",
+"classificar bacteris i virus"
 ]
 },
 "SKILL": {

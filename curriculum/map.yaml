@@ -20,10 +20,14 @@ p4:
   - goal: doctor_vaccine
     practise: [doctor_vaccine/level_1]
 g3:
+  - goal: kitchen
+    practise: [kitchen/level_2]
   - goal: immune
     practise: [immune/level_2]
   - goal: infections
     practise: [infections/level_2]
+  - goal: germ_sort
+    practise: [germ_sort/level_2]
   - goal: vaccines
     practise: [vaccines/level_2]
   - goal: medicine

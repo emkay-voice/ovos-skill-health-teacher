@@ -189,9 +189,88 @@ Læreren forklarer:
 *Hvis barnet beder om et hint:* Tænk på, hvor bakterier kan gemme sig.
 
 
+## Del A · Hygiejne, niveau 2 (ca. 8–12 år)
+
+### 4. Køkkenhygiejne
+
+*Niveau 2*
+
+#### Læreren fortæller
+
+> Den hyppigste grund til, at bakterier vokser i maden og gør os syge, er dårlig hygiejne i køkkenet.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+> Man vasker hænder, før man laver mad, og før og efter man spiser.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> Har man rørt ved råt kød, vasker man hænder, før man går videre med fx grøntsagerne.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> Frugt og grønt skylles godt, før man spiser det.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+> I køleskabet må der højst være 5 grader. Kulden holder bakterierne fra at vokse.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> Madrester skal hurtigt i køleskabet. Står maden lunken længe, kan bakterierne lave giftstoffer – og så hjælper det ikke at varme maden op igen.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Mikkel har skåret kylling og skal nu skære agurk. Hvad gør han først – vasker hænder, eller går bare i gang?**
+
+- Valgmuligheder: *vaske hænder først* (det rigtige) · *går bare i gang*
+
+Læreren forklarer:
+
+> Vasker hænder først. Har man rørt ved råt kød, vasker man hænder, før man går videre.
+>
+> <small>*Kilde: Sundhedsstyrelsen: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+**2. Hvor skal resterne fra aftensmaden stå natten over – i køleskabet eller på køkkenbordet?**
+
+- Valgmuligheder: *i køleskabet* (det rigtige) · *på køkkenbordet*
+
+Læreren forklarer:
+
+> I køleskabet. Madrester skal opbevares koldt, så bakterierne ikke vokser.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+**3. Sandt eller falsk: mad, der har stået lunken for længe, bliver altid god igen, når man varmer den op.**
+
+- Valgmuligheder: *falsk* (det rigtige) · *sandt*
+
+Læreren forklarer:
+
+> Falsk. Har bakterierne lavet giftstoffer, hjælper det ikke at varme maden op igen.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+**4. Skal man skylle æblet, før man spiser det, eller kan man bare spise det?**
+
+- Valgmuligheder: *skylle det* (det rigtige) · *bare spise det*
+
+Læreren forklarer:
+
+> Skylle det. Frugt og grønt skylles godt, før man spiser det.
+>
+> <small>*Kilde: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+*Hvis barnet beder om et hint:* Tænk på, hvordan bakterierne kommer i maden.
+
+
 ## Del B · Sygdom og medicin, niveau 1 (ca. 4–8 år)
 
-### 4. Bakterier og virus
+### 5. Bakterier og virus
 
 *Niveau 1*
 
@@ -262,7 +341,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 5. Når man er syg
+### 6. Når man er syg
 
 *Niveau 1*
 
@@ -333,7 +412,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 6. Medicin og sikkerhed
+### 7. Medicin og sikkerhed
 
 *Niveau 1*
 
@@ -410,7 +489,7 @@ Læreren forklarer:
 > Har nogen fået noget i munden, de ikke måtte, så ring til Giftlinjen på 82 12 12 12.
 
 
-### 7. Lægen og vacciner
+### 8. Lægen og vacciner
 
 *Niveau 1*
 
@@ -473,7 +552,7 @@ Læreren forklarer:
 
 ## Del B · Sygdom og medicin, niveau 2 (ca. 8–12 år)
 
-### 8. Immunforsvaret
+### 9. Immunforsvaret
 
 *Niveau 2*
 
@@ -548,7 +627,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 9. Smitte og sygdomme
+### 10. Smitte og sygdomme
 
 *Niveau 2*
 
@@ -623,7 +702,88 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 10. Sådan virker vacciner
+### 11. Bakterie eller virus?
+
+*Niveau 2*
+
+#### Læreren fortæller
+
+> Nogle sygdomme skyldes bakterier, andre skyldes virus. Det betyder noget, for antibiotika virker kun mod bakterier.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> Forkølelse, influenza og skoldkopper skyldes virus.
+>
+> <small>*Kilde: sundhed.dk: [Forkølelse (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/forkoelelse/); sundhed.dk: [Influenzavaccination (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/); sundhed.dk: [Skoldkopper (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/)*</small>
+
+> Børnesår og blærebetændelse skyldes bakterier.
+>
+> <small>*Kilde: sundhed.dk: [Børnesår (impetigo) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/); sundhed.dk: [Urinvejsinfektion hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/)*</small>
+
+> Om en sygdom skyldes bakterier eller virus, kan man ikke selv se – det finder lægen ud af.
+>
+> <small>*Kilde: sundhed.dk: [Antibiotika til børn, hvornår er det nødvendigt? (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/antibiotikafrie-recepter/antibiotikabrug-hos-boern-hvornaar-er-det-noedvendigt/)*</small>
+
+#### Spørgsmålene
+
+Spørgsmålene handler om andre børn og om sundhed i almindelighed – aldrig om barnets egne sygdomme.
+
+**1. Bakterie eller virus: hvad giver influenza?**
+
+- Valgmuligheder: *virus* (det rigtige) · *bakterie*
+
+Læreren forklarer:
+
+> Virus. Influenza skyldes influenzavirus.
+>
+> <small>*Kilde: sundhed.dk: [Influenzavaccination (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/)*</small>
+
+**2. Bakterie eller virus: hvad giver skoldkopper?**
+
+- Valgmuligheder: *virus* (det rigtige) · *bakterie*
+
+Læreren forklarer:
+
+> Virus. Skoldkopper skyldes et virus.
+>
+> <small>*Kilde: sundhed.dk: [Skoldkopper (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/)*</small>
+
+**3. Bakterie eller virus: hvad giver børnesår?**
+
+- Valgmuligheder: *bakterie* (det rigtige) · *virus*
+
+Læreren forklarer:
+
+> Bakterier. Børnesår er en infektion med bakterier i huden – derfor har man hver sit håndklæde.
+>
+> <small>*Kilde: sundhed.dk: [Børnesår (impetigo) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/)*</small>
+
+**4. Bakterie eller virus: hvad giver blærebetændelse?**
+
+- Valgmuligheder: *bakterie* (det rigtige) · *virus*
+
+Læreren forklarer:
+
+> Bakterier. Blærebetændelse er en infektion med bakterier i blæren.
+>
+> <small>*Kilde: sundhed.dk: [Urinvejsinfektion hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/)*</small>
+
+*Hvis barnet beder om et hint:* Antibiotika virker kun mod den ene slags.
+
+#### Til sidst
+
+*Til sidst i del B: hvor man ringer (her med en dansk enhed i Region Hovedstaden):*
+
+> Hvis du bliver syg eller kommer til skade, så sig det til en voksen.
+>
+> Den voksne kan ringe til jeres egen læge.
+>
+> Når lægen har lukket, kan man ringe til Akuttelefonen på 1813.
+>
+> Er nogen i fare lige nu, så ring 112.
+
+
+### 12. Sådan virker vacciner
 
 *Niveau 2*
 
@@ -694,7 +854,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 11. Medicin og antibiotika
+### 13. Medicin og antibiotika
 
 *Niveau 2*
 
@@ -779,7 +939,7 @@ Læreren forklarer:
 > Har nogen fået noget i munden, de ikke måtte, så ring til Giftlinjen på 82 12 12 12.
 
 
-### 12. Førstehjælp i det små
+### 14. Førstehjælp i det små
 
 *Niveau 2*
 
@@ -852,7 +1012,7 @@ Læreren forklarer:
 
 ## Del B · Sygdom og medicin, niveau 3 (ca. 13 år og op, også voksne)
 
-### 13. Bakterier, virus og svampe
+### 15. Bakterier, virus og svampe
 
 *Niveau 3*
 
@@ -941,7 +1101,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 14. Sådan virker medicin
+### 16. Sådan virker medicin
 
 *Niveau 3*
 
@@ -1036,7 +1196,7 @@ Læreren forklarer:
 > Har nogen fået noget i munden, de ikke måtte, så ring til Giftlinjen på 82 12 12 12.
 
 
-### 15. Pålidelig sundhedsviden
+### 17. Pålidelig sundhedsviden
 
 *Niveau 3*
 
@@ -1121,7 +1281,7 @@ Læreren forklarer:
 > Er nogen i fare lige nu, så ring 112.
 
 
-### 16. Kroniske sygdomme
+### 18. Kroniske sygdomme
 
 *Niveau 3*
 

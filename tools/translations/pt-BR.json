@@ -256,14 +256,47 @@
 "step_why_insulin_from": "De fora. No diabetes tipo 1, o corpo não consegue fazer insulina sozinho.",
 "q_party_food": "O Jonas tem alergia a leite. Na festa, é melhor conferir a comida junto com ele, ou dar qualquer coisa para ele?",
 "step_why_party_food": "Conferir a comida junto com ele. Assim ele não recebe nada que não pode comer.",
-"hint_chronic": "Pense no que ajuda o seu amigo."
+"hint_chronic": "Pense no que ajuda o seu amigo.",
+"topic_kitchen": "higiene na cozinha",
+"topic_germ_sort": "bactéria ou vírus?",
+"pack_read_here": "Leia aqui",
+"talk_kitchen_1": "O motivo mais comum para bactérias crescerem na comida e deixarem a gente doente é a falta de higiene na cozinha.",
+"talk_kitchen_2": "A gente lava as mãos antes de cozinhar, e antes e depois de comer.",
+"talk_kitchen_3": "Se você mexeu em carne crua, lave as mãos antes de passar, por exemplo, para os legumes.",
+"talk_kitchen_4": "Frutas e verduras são lavadas bem antes de comer.",
+"talk_kitchen_5": "Na geladeira pode ter no máximo 5 graus. O frio impede as bactérias de crescer.",
+"talk_kitchen_6": "Sobras vão logo para a geladeira. Se a comida fica morna por muito tempo, as bactérias podem fazer toxinas – e aí esquentar de novo não adianta.",
+"q_kitchen_meat": "O Mikkel cortou frango e agora vai cortar um pepino. O que ele faz primeiro – lava as mãos, ou já começa?",
+"step_why_kitchen_meat": "Lava as mãos primeiro. Se você mexeu em carne crua, lave as mãos antes de continuar.",
+"q_leftovers": "Onde as sobras do jantar devem ficar durante a noite – na geladeira ou na pia?",
+"step_why_leftovers": "Na geladeira. Sobras ficam no frio para as bactérias não crescerem.",
+"q_reheat": "Verdadeiro ou falso: comida que ficou morna por tempo demais sempre fica boa de novo quando a gente esquenta.",
+"step_why_reheat": "Falso. Se as bactérias fizeram toxinas, esquentar não adianta.",
+"q_rinse_fruit": "Precisa lavar a maçã antes de comer, ou dá para comer assim mesmo?",
+"step_why_rinse_fruit": "Lavar. Frutas e verduras são lavadas bem antes de comer.",
+"hint_kitchen": "Pense em como as bactérias chegam na comida.",
+"talk_germ_sort_1": "Algumas doenças são causadas por bactérias, outras por vírus. Isso importa, porque antibiótico só funciona contra bactérias.",
+"talk_germ_sort_2": "Resfriado, gripe e catapora são causados por vírus.",
+"talk_germ_sort_3": "Impetigo e infecção urinária são causados por bactérias.",
+"talk_germ_sort_4": "Se uma doença vem de bactéria ou de vírus, a gente não consegue ver sozinho – quem descobre é o médico.",
+"q_sort_flu": "Bactéria ou vírus: o que causa a gripe?",
+"step_why_sort_flu": "Vírus. A gripe é causada pelo vírus influenza.",
+"q_sort_chickenpox": "Bactéria ou vírus: o que causa a catapora?",
+"step_why_sort_chickenpox": "Vírus. A catapora é causada por um vírus.",
+"q_sort_impetigo": "Bactéria ou vírus: o que causa o impetigo?",
+"step_why_sort_impetigo": "Bactérias. O impetigo é uma infecção de pele por bactérias – por isso cada um tem a sua toalha.",
+"q_sort_bladder": "Bactéria ou vírus: o que causa a infecção urinária?",
+"step_why_sort_bladder": "Bactérias. A infecção urinária é uma infecção da bexiga por bactérias.",
+"hint_germ_sort": "Antibiótico só funciona contra um dos dois."
 },
 "O": {
 "wash_first": [
 "lavar as mãos primeiro",
 "lavar as mãos",
 "lavar",
-"primeiro lavar"
+"primeiro lavar",
+"lava as mãos",
+"lava as mãos primeiro"
 ],
 "eat_now": [
 "comer logo",
@@ -685,6 +718,31 @@
 "dar qualquer coisa para ele",
 "qualquer coisa",
 "dar qualquer coisa"
+],
+"just_start": [
+"já começa",
+"começar",
+"começar logo"
+],
+"in_fridge": [
+"na geladeira",
+"geladeira",
+"a geladeira"
+],
+"on_counter": [
+"na pia",
+"pia",
+"na mesa"
+],
+"rinse_it": [
+"lavar",
+"lavar a maçã",
+"lavar ela"
+],
+"eat_unrinsed": [
+"comer assim mesmo",
+"comer assim",
+"comer"
 ]
 },
 "V": {
@@ -888,6 +946,19 @@
 "diabetes tipo 1",
 "alergia alimentar",
 "alergia"
+],
+"topic_kitchen.voc": [
+"higiene na cozinha",
+"a cozinha",
+"higiene dos alimentos",
+"carne crua",
+"sobras",
+"a geladeira"
+],
+"topic_germ_sort.voc": [
+"bactéria ou vírus",
+"bactérias ou vírus",
+"separar bactérias e vírus"
 ]
 },
 "SKILL": {

@@ -25,7 +25,7 @@ GUIDE = join(ROOT, "docs", "guide")
 sys.path.insert(0, dirname(ROOT))
 
 from ovos_skill_health_teacher import care   # noqa: E402
-from ovos_skill_health_teacher.engines import HYGIENE, ILLNESS, ILLNESS_1, ILLNESS_2, ILLNESS_3, LEVEL, QUESTIONS   # noqa: E402
+from ovos_skill_health_teacher.engines import HYGIENE_1, HYGIENE_2, ILLNESS, ILLNESS_1, ILLNESS_2, ILLNESS_3, LEVEL, QUESTIONS   # noqa: E402
 
 LANGS = {"da": "da-DK", "en": "en-US"}
 SOURCES = json.load(open(join(ROOT, "sources.json"), encoding="utf-8"))
@@ -47,6 +47,7 @@ WORDS = {
                        "Herunder står alt, hvad læreren siger, i den rækkefølge det siges, med kilden under hver sætning – "
                        "sådan som den også står på skærmen. Samtalerne i del B slutter altid med, hvor man ringer.",
         "parts": {"hygiene": "Del A · Hygiejne (niveau 1, ca. 4–8 år)",
+                  "hygiene_2": "Del A · Hygiejne, niveau 2 (ca. 8–12 år)",
                   "illness_1": "Del B · Sygdom og medicin, niveau 1 (ca. 4–8 år)",
                   "illness_2": "Del B · Sygdom og medicin, niveau 2 (ca. 8–12 år)",
                   "illness_3": "Del B · Sygdom og medicin, niveau 3 (ca. 13 år og op, også voksne)"},
@@ -125,6 +126,7 @@ WORDS = {
                        "Below is everything the teacher says, in the order it is said, with the source under each sentence – "
                        "as it is also written on the screen. The talks in part B always end with where to call.",
         "parts": {"hygiene": "Part A · Hygiene (level 1, about 4–8)",
+                  "hygiene_2": "Part A · Hygiene, level 2 (about 8–12)",
                   "illness_1": "Part B · Illness and medicine, level 1 (about 4–8)",
                   "illness_2": "Part B · Illness and medicine, level 2 (about 8–12)",
                   "illness_3": "Part B · Illness and medicine, level 3 (about 13 and up, grown-ups too)"},
@@ -308,7 +310,7 @@ def talks_page(L):
     w = L.w
     out = [f"# {w['talks']}", "", w["talks_intro"], "", f"<small>{w['generated']}</small>", ""]
     n = 0
-    for part, topics in (("hygiene", HYGIENE), ("illness_1", ILLNESS_1), ("illness_2", ILLNESS_2), ("illness_3", ILLNESS_3)):
+    for part, topics in (("hygiene", HYGIENE_1), ("hygiene_2", HYGIENE_2), ("illness_1", ILLNESS_1), ("illness_2", ILLNESS_2), ("illness_3", ILLNESS_3)):
         out += [f"## {w['parts'][part]}", ""]
         for topic in topics:
             n += 1

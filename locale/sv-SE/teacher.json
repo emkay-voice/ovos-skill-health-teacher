@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Det första är alltid att hämta en vuxen."
  ],
+ "hint_germ_sort": [
+  "Antibiotika fungerar bara mot den ena sorten."
+ ],
  "hint_germs": [
   "Bakterier och virus är väldigt, väldigt små."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Tänk på hur det kommer från en person till en annan."
+ ],
+ "hint_kitchen": [
+  "Tänk på hur bakterierna kommer in i maten."
  ],
  "hint_medicine": [
   "Antibiotika verkar på bakterier."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "äta direkt"
  ],
+ "opt_eat_unrinsed": [
+  "bara äta det"
+ ],
  "opt_expensive": [
   "de är dyra"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "slänga den i soporna"
  ],
+ "opt_in_fridge": [
+  "i kylskåpet"
+ ],
  "opt_in_hand": [
   "i handen"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "bara sätta på ett plåster"
+ ],
+ "opt_just_start": [
+  "sätter bara igång"
  ],
  "opt_keep_quiet": [
   "hålla det för sig själv"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "säga nej tack och berätta för en vuxen"
  ],
+ "opt_on_counter": [
+  "på köksbänken"
+ ],
  "opt_on_social": [
   "på sociala medier"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "vila och något att dricka"
+ ],
+ "opt_rinse_it": [
+  "skölja det"
  ],
  "opt_run_around": [
   "springa runt hela dagen"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "ljummet vatten och hämta en vuxen"
  ],
+ "pack_read_here": [
+  "Läs här"
+ ],
  "progress_none": [
   "Vi har inte gått igenom något om hälsa än, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Vid typ 1-diabetes – var kommer insulinet ifrån: utifrån med sprutor eller en pump, eller gör kroppen det själv?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel har skurit kyckling och ska nu skära gurka. Vad gör han först – tvättar händerna, eller sätter bara igång?"
+ ],
  "q_leaflet": [
   "Var kan man läsa om en medicins biverkningar – i bipacksedeln eller på sociala medier?"
+ ],
+ "q_leftovers": [
+  "Var ska resterna från middagen stå över natten – i kylskåpet eller på köksbänken?"
  ],
  "q_lice_dirty": [
   "Sant eller falskt: man får bara löss om man är smutsig."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Varför läser den vuxna förpackningen innan man får medicin – för att det står hur den ska användas, eller för att den ser fin ut?"
  ],
+ "q_reheat": [
+  "Sant eller falskt: mat som har stått ljummen för länge blir alltid bra igen när man värmer den."
+ ],
  "q_resistant_who": [
   "Vem blir resistent mot antibiotika – bakterierna eller människan?"
  ],
  "q_ringworm": [
   "Myt eller fakta: revorm orsakas av maskar."
+ ],
+ "q_rinse_fruit": [
+  "Ska man skölja äpplet innan man äter det, eller kan man bara äta det?"
  ],
  "q_share_claim": [
   "Emma ser en video med ett överraskande hälsoråd. Ska hon kolla det på ett pålitligt ställe först, eller dela det direkt?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil ska nysa. Ska han nysa i ärmen eller i handen?"
+ ],
+ "q_sort_bladder": [
+  "Bakterie eller virus: vad ger urinvägsinfektion?"
+ ],
+ "q_sort_chickenpox": [
+  "Bakterie eller virus: vad ger vattkoppor?"
+ ],
+ "q_sort_flu": [
+  "Bakterie eller virus: vad ger influensa?"
+ ],
+ "q_sort_impetigo": [
+  "Bakterie eller virus: vad ger svinkoppor?"
  ],
  "q_stomach_hands": [
   "När det går magsjuka – ska man tvätta händerna med tvål och vatten, eller räcker handsprit?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Utifrån. Vid typ 1-diabetes kan kroppen inte själv göra insulin."
  ],
+ "step_why_kitchen_meat": [
+  "Tvättar händerna först. Har man rört vid rått kött tvättar man händerna innan man fortsätter."
+ ],
  "step_why_leaflet": [
   "I bipacksedeln som följer med medicinen. Man kan också fråga på apoteket."
+ ],
+ "step_why_leftovers": [
+  "I kylskåpet. Matrester förvaras kallt så att bakterierna inte växer."
  ],
  "step_why_lice_dirty": [
   "Falskt. Alla kan få löss, och vanligt schampo tvättar inte bort dem. Löss har inget med smuts att göra."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "För att det står hur medicinen ska användas. Det gör man alltid först."
  ],
+ "step_why_reheat": [
+  "Falskt. Har bakterierna gjort giftämnen hjälper det inte att värma upp maten igen."
+ ],
  "step_why_resistant_who": [
   "Bakterierna. En resistent bakterie dör inte av det antibiotikumet, så det kan inte längre användas mot den."
  ],
  "step_why_ringworm": [
   "Myt. Revorm är en svampinfektion i huden – den har ingenting med maskar att göra."
+ ],
+ "step_why_rinse_fruit": [
+  "Skölja det. Frukt och grönt sköljs ordentligt innan man äter det."
  ],
  "step_why_share_claim": [
   "Kolla det först. Då sprider hon inte något som är fel."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "I ärmen. Handen rör vid allt möjligt efteråt, och då följer viruset med."
+ ],
+ "step_why_sort_bladder": [
+  "Bakterier. Urinvägsinfektion är en infektion med bakterier i urinblåsan."
+ ],
+ "step_why_sort_chickenpox": [
+  "Virus. Vattkoppor orsakas av ett virus."
+ ],
+ "step_why_sort_flu": [
+  "Virus. Influensa orsakas av influensavirus."
+ ],
+ "step_why_sort_impetigo": [
+  "Bakterier. Svinkoppor är en infektion med bakterier i huden – därför har man en egen handduk."
  ],
  "step_why_stomach_hands": [
   "Tvål och vatten. Vid magsjuka räcker inte handsprit ensamt."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Vid stora sår eller stora brännskador ringer man {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Vissa sjukdomar orsakas av bakterier, andra av virus. Det spelar roll, för antibiotika fungerar bara mot bakterier."
+ ],
+ "talk_germ_sort_2": [
+  "Förkylning, influensa och vattkoppor orsakas av virus."
+ ],
+ "talk_germ_sort_3": [
+  "Svinkoppor och urinvägsinfektion orsakas av bakterier."
+ ],
+ "talk_germ_sort_4": [
+  "Om en sjukdom orsakas av bakterier eller virus kan man inte se själv – det tar läkaren reda på."
+ ],
  "talk_germs_1": [
   "Bakterier och virus är så små att man inte kan se dem med ögonen."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Man undviker mycket smitta genom att tvätta händerna, hosta och nysa i ärmen och stanna hemma när man är sjuk."
+ ],
+ "talk_kitchen_1": [
+  "Den vanligaste orsaken till att bakterier växer i maten och gör oss sjuka är dålig hygien i köket."
+ ],
+ "talk_kitchen_2": [
+  "Man tvättar händerna innan man lagar mat, och före och efter man äter."
+ ],
+ "talk_kitchen_3": [
+  "Har man rört vid rått kött tvättar man händerna innan man fortsätter med till exempel grönsakerna."
+ ],
+ "talk_kitchen_4": [
+  "Frukt och grönt sköljs ordentligt innan man äter det."
+ ],
+ "talk_kitchen_5": [
+  "I kylskåpet får det vara högst 5 grader. Kylan hindrar bakterierna från att växa."
+ ],
+ "talk_kitchen_6": [
+  "Matrester ska snabbt in i kylskåpet. Står maten ljummen länge kan bakterierna göra giftämnen – och då hjälper det inte att värma upp maten igen."
  ],
  "talk_medicine_1": [
   "Medicin kan vara tabletter, mixtur eller kräm. Läkaren eller apoteket vet vad som passar."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "lite första hjälpen"
  ],
+ "topic_germ_sort": [
+  "bakterie eller virus?"
+ ],
  "topic_germs": [
   "bakterier och virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "smitta och sjukdomar"
+ ],
+ "topic_kitchen": [
+  "köksshygien"
  ],
  "topic_medicine": [
   "medicin och antibiotika"

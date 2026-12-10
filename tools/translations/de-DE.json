@@ -256,14 +256,47 @@
 "step_why_insulin_from": "Von außen. Bei Typ-1-Diabetes kann der Körper selbst kein Insulin machen.",
 "q_party_food": "Jonas hat eine Milchallergie. Auf der Party – soll man das Essen gemeinsam mit ihm prüfen, oder ihm einfach irgendwas geben?",
 "step_why_party_food": "Das Essen gemeinsam mit ihm prüfen. Dann bekommt er nichts, was er nicht verträgt.",
-"hint_chronic": "Denk daran, was deinem Freund hilft."
+"hint_chronic": "Denk daran, was deinem Freund hilft.",
+"topic_kitchen": "Küchenhygiene",
+"topic_germ_sort": "Bakterium oder Virus?",
+"pack_read_here": "Hier lesen",
+"talk_kitchen_1": "Der häufigste Grund, warum Bakterien im Essen wachsen und uns krank machen, ist schlechte Hygiene in der Küche.",
+"talk_kitchen_2": "Man wäscht die Hände, bevor man kocht, und vor und nach dem Essen.",
+"talk_kitchen_3": "Hat man rohes Fleisch angefasst, wäscht man die Hände, bevor man zum Beispiel mit dem Gemüse weitermacht.",
+"talk_kitchen_4": "Obst und Gemüse wäscht man gut ab, bevor man es isst.",
+"talk_kitchen_5": "Im Kühlschrank dürfen es höchstens 5 Grad sein. Die Kälte hält die Bakterien vom Wachsen ab.",
+"talk_kitchen_6": "Essensreste kommen schnell in den Kühlschrank. Steht das Essen lange lauwarm, können Bakterien Giftstoffe bilden – und dann hilft es nicht, das Essen wieder aufzuwärmen.",
+"q_kitchen_meat": "Mikkel hat Hähnchen geschnitten und soll jetzt eine Gurke schneiden. Was macht er zuerst – Hände waschen, oder einfach loslegen?",
+"step_why_kitchen_meat": "Zuerst Hände waschen. Hat man rohes Fleisch angefasst, wäscht man die Hände, bevor man weitermacht.",
+"q_leftovers": "Wo sollen die Reste vom Abendessen über Nacht stehen – im Kühlschrank oder auf der Küchenarbeitsplatte?",
+"step_why_leftovers": "Im Kühlschrank. Essensreste werden kalt aufbewahrt, damit Bakterien nicht wachsen.",
+"q_reheat": "Wahr oder falsch: Essen, das zu lange lauwarm stand, wird immer wieder gut, wenn man es aufwärmt.",
+"step_why_reheat": "Falsch. Haben Bakterien Giftstoffe gebildet, hilft Aufwärmen nicht.",
+"q_rinse_fruit": "Soll man den Apfel abwaschen, bevor man ihn isst, oder kann man ihn einfach essen?",
+"step_why_rinse_fruit": "Abwaschen. Obst und Gemüse wäscht man gut ab, bevor man es isst.",
+"hint_kitchen": "Denk daran, wie Bakterien ins Essen kommen.",
+"talk_germ_sort_1": "Manche Krankheiten kommen von Bakterien, andere von Viren. Das ist wichtig, denn Antibiotika wirken nur gegen Bakterien.",
+"talk_germ_sort_2": "Erkältung, Grippe und Windpocken kommen von Viren.",
+"talk_germ_sort_3": "Borkenflechte und Blasenentzündung kommen von Bakterien.",
+"talk_germ_sort_4": "Ob eine Krankheit von Bakterien oder Viren kommt, kann man nicht selbst sehen – das findet die Ärztin heraus.",
+"q_sort_flu": "Bakterium oder Virus: Was macht die Grippe?",
+"step_why_sort_flu": "Ein Virus. Die Grippe kommt von Influenzaviren.",
+"q_sort_chickenpox": "Bakterium oder Virus: Was macht Windpocken?",
+"step_why_sort_chickenpox": "Ein Virus. Windpocken kommen von einem Virus.",
+"q_sort_impetigo": "Bakterium oder Virus: Was macht Borkenflechte?",
+"step_why_sort_impetigo": "Bakterien. Borkenflechte ist eine Infektion der Haut mit Bakterien – darum hat jeder sein eigenes Handtuch.",
+"q_sort_bladder": "Bakterium oder Virus: Was macht eine Blasenentzündung?",
+"step_why_sort_bladder": "Bakterien. Eine Blasenentzündung ist eine Infektion der Blase mit Bakterien.",
+"hint_germ_sort": "Antibiotika wirken nur gegen eine der beiden Sorten."
 },
 "O": {
 "wash_first": [
 "zuerst die Hände waschen",
 "Hände waschen",
 "waschen",
-"zuerst waschen"
+"zuerst waschen",
+"er wäscht die Hände",
+"wäscht die Hände"
 ],
 "eat_now": [
 "gleich essen",
@@ -687,6 +720,34 @@
 "ihm einfach irgendwas geben",
 "irgendwas",
 "einfach geben"
+],
+"just_start": [
+"einfach loslegen",
+"loslegen",
+"einfach anfangen",
+"anfangen"
+],
+"in_fridge": [
+"im Kühlschrank",
+"Kühlschrank",
+"der Kühlschrank"
+],
+"on_counter": [
+"auf der Küchenarbeitsplatte",
+"Arbeitsplatte",
+"auf der Arbeitsplatte",
+"auf dem Tisch"
+],
+"rinse_it": [
+"abwaschen",
+"ihn abwaschen",
+"waschen",
+"den Apfel waschen"
+],
+"eat_unrinsed": [
+"einfach essen",
+"essen",
+"ihn einfach essen"
 ]
 },
 "V": {
@@ -887,6 +948,19 @@
 "Typ-1-Diabetes",
 "Nahrungsmittelallergie",
 "Allergie"
+],
+"topic_kitchen.voc": [
+"Küchenhygiene",
+"die Küche",
+"Hygiene in der Küche",
+"rohes Fleisch",
+"Essensreste",
+"Kühlschrank"
+],
+"topic_germ_sort.voc": [
+"Bakterium oder Virus",
+"Bakterien oder Viren",
+"Bakterien und Viren sortieren"
 ]
 },
 "SKILL": {

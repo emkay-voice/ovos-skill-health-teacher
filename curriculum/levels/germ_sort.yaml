@@ -1,0 +1,4 @@
+# germ_sort, level 2 (about 9–12 years): every question of the topic
+- id: level_2
+  grade: g3
+  params: {questions: [sort_flu, sort_chickenpox, sort_impetigo, sort_bladder]}

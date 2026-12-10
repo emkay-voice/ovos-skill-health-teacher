@@ -30,6 +30,15 @@ from ovos_teacher_core.speech import Said
 #: topics that also give the poison line
 POISON_TOPICS = ("medicine_safety", "medicine", "medicine_body")
 
+#: the picture beside a topic's talk (board.py): bacteria and viruses as small
+#: figures, the body's defenders, a medicine package with "read here"
+PICTURES = {
+    **{t: {"kind": "germs"} for t in ("germs", "germ_sort", "infections", "kitchen", "clean", "sneeze")},
+    "microbes": {"kind": "germs", "fungus": True},
+    **{t: {"kind": "defenders"} for t in ("immune", "vaccines")},
+    **{t: {"kind": "medicine_pack"} for t in ("medicine_safety", "medicine", "medicine_body")},
+}
+
 MONTHS = {
     "da": ("jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."),
     "en": ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"),
@@ -109,6 +118,27 @@ class HealthTalk(Talk):
         super().__init__(teacher, learner, engine_id, covered=covered, questions=questions, sources=sources,
                          seed=seed, fill=fill(self.care))
         self.with_care = with_care
+
+    def picture(self) -> Optional[dict]:
+        """The topic's picture beside the talk (board.py), or None."""
+        d = PICTURES.get(self.engine.id)
+        if not d:
+            return None
+        d = dict(d)
+        if d["kind"] == "medicine_pack":
+            d["label"] = self.r.pair("pack_read_here")[1]
+        return d
+
+    def numbered(self, prefix: str):
+        if prefix.startswith(("talk_", "close_")):
+            self.board.drawing = self.picture()
+        return super().numbered(prefix)
+
+    def question(self, p):
+        pic = self.picture()
+        if pic and not p.drawing:
+            self.board.drawing = pic
+        return super().question(p)
 
     def _run(self):
         yield from super()._run()

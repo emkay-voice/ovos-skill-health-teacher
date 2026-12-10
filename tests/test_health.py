@@ -383,8 +383,8 @@ def test_a_learner_gets_their_levels_next_topic(skill, monkeypatch):
     small = skill.progress.add("emil", "p5")
     assert skill.choose(small)[0] == "hands"
     big = skill.progress.add("ida", "g4")
-    assert skill.choose(big)[0] == "immune"
-    for t in ("immune", "infections"):
+    assert skill.choose(big)[0] == "kitchen"
+    for t in ("kitchen", "immune", "infections", "germ_sort"):
         skill.covered(big, t)
     assert skill.choose(big)[0] == "vaccines"
 
@@ -402,7 +402,7 @@ def test_only_topics_are_ever_kept(skill, monkeypatch, tmp_path):
 
 def test_all_part_b_topics_are_illness():
     assert set(ILLNESS) == {"germs", "being_sick", "medicine_safety", "doctor_vaccine", "immune", "infections",
-                            "vaccines", "medicine", "first_aid", "microbes", "medicine_body", "health_info",
+                            "germ_sort", "vaccines", "medicine", "first_aid", "microbes", "medicine_body", "health_info",
                             "chronic"}
 
 

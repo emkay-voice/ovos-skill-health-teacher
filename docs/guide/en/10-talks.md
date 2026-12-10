@@ -189,9 +189,88 @@ The teacher explains:
 *If the child asks for a hint:* Think about where bacteria can hide.
 
 
+## Part A · Hygiene, level 2 (about 8–12)
+
+### 4. Kitchen hygiene
+
+*Level 2*
+
+#### The teacher tells
+
+> The most common reason bacteria grow in food and make us ill is poor hygiene in the kitchen.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+> You wash your hands before you cook, and before and after you eat.
+>
+> <small>*Source: the Danish Health Authority: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> If you've touched raw meat, you wash your hands before you go on to, say, the vegetables.
+>
+> <small>*Source: the Danish Health Authority: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> Fruit and vegetables are rinsed well before you eat them.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+> The fridge must be no warmer than 5 degrees. The cold stops bacteria from growing.
+>
+> <small>*Source: the Danish Health Authority: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+> Leftovers go in the fridge quickly. If food stays lukewarm for a long time, bacteria can make toxins – and then heating the food up again doesn't help.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Mikkel has cut up chicken and now has to cut a cucumber. What does he do first – wash his hands, or just get started?**
+
+- Choices: *wash her hands first* (the right one) · *just get started*
+
+The teacher explains:
+
+> Wash his hands first. If you've touched raw meat, you wash your hands before you go on.
+>
+> <small>*Source: the Danish Health Authority: [Håndbog om hygiejne og miljø i dagtilbud (2019)](https://sst.dk/-/media/Udgivelser/2019/Hygiejne-dagtilbud/Haandbog-om-hygiejne-2019.ashx)*</small>
+
+**2. Where should the leftovers from dinner be overnight – in the fridge or on the kitchen counter?**
+
+- Choices: *in the fridge* (the right one) · *on the kitchen counter*
+
+The teacher explains:
+
+> In the fridge. Leftovers are kept cold so bacteria don't grow.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+**3. True or false: food that has been lukewarm for too long always becomes fine again when you heat it up.**
+
+- Choices: *false* (the right one) · *true*
+
+The teacher explains:
+
+> False. If bacteria have made toxins, heating the food up again doesn't help.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+**4. Should you rinse the apple before you eat it, or can you just eat it?**
+
+- Choices: *rinse it* (the right one) · *just eat it*
+
+The teacher explains:
+
+> Rinse it. Fruit and vegetables are rinsed well before you eat them.
+>
+> <small>*Source: sundhed.dk: [Madforgiftning (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/oevrige-sygdomme/madforgiftning/)*</small>
+
+*If the child asks for a hint:* Think about how bacteria get into food.
+
+
 ## Part B · Illness and medicine, level 1 (about 4–8)
 
-### 4. Bacteria and viruses
+### 5. Bacteria and viruses
 
 *Level 1*
 
@@ -262,7 +341,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 5. Being ill
+### 6. Being ill
 
 *Level 1*
 
@@ -333,7 +412,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 6. Medicine and safety
+### 7. Medicine and safety
 
 *Level 1*
 
@@ -408,7 +487,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 7. The doctor and vaccines
+### 8. The doctor and vaccines
 
 *Level 1*
 
@@ -471,7 +550,7 @@ The teacher explains:
 
 ## Part B · Illness and medicine, level 2 (about 8–12)
 
-### 8. The immune system
+### 9. The immune system
 
 *Level 2*
 
@@ -546,7 +625,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 9. How illnesses spread
+### 10. How illnesses spread
 
 *Level 2*
 
@@ -621,7 +700,88 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 10. How vaccines work
+### 11. Bacteria or virus?
+
+*Level 2*
+
+#### The teacher tells
+
+> Some illnesses are caused by bacteria, others by viruses. It matters, because antibiotics only work on bacteria.
+>
+> <small>*Source: sundhed.dk: [Antibiotika (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/diverse/antibiotika/)*</small>
+
+> Colds, flu and chickenpox are caused by viruses.
+>
+> <small>*Source: sundhed.dk: [Forkølelse (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/forkoelelse/); sundhed.dk: [Influenzavaccination (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/); sundhed.dk: [Skoldkopper (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/)*</small>
+
+> Impetigo and bladder infections are caused by bacteria.
+>
+> <small>*Source: sundhed.dk: [Børnesår (impetigo) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/); sundhed.dk: [Urinvejsinfektion hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/)*</small>
+
+> Whether an illness is caused by bacteria or a virus is not something you can see yourself – the doctor finds out.
+>
+> <small>*Source: sundhed.dk: [Antibiotika til børn, hvornår er det nødvendigt? (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/antibiotikafrie-recepter/antibiotikabrug-hos-boern-hvornaar-er-det-noedvendigt/)*</small>
+
+#### The questions
+
+The questions are about other children and about health in general – never about the child's own illnesses.
+
+**1. Bacteria or virus: what causes flu?**
+
+- Choices: *a virus* (the right one) · *bacteria*
+
+The teacher explains:
+
+> A virus. Flu is caused by influenza viruses.
+>
+> <small>*Source: sundhed.dk: [Influenzavaccination (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/influenzavaccination/)*</small>
+
+**2. Bacteria or virus: what causes chickenpox?**
+
+- Choices: *a virus* (the right one) · *bacteria*
+
+The teacher explains:
+
+> A virus. Chickenpox is caused by a virus.
+>
+> <small>*Source: sundhed.dk: [Skoldkopper (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/infektioner/sygdomme/virusinfektioner/skoldkopper/)*</small>
+
+**3. Bacteria or virus: what causes impetigo?**
+
+- Choices: *bacteria* (the right one) · *a virus*
+
+The teacher explains:
+
+> Bacteria. Impetigo is an infection of the skin with bacteria – that's why everyone has their own towel.
+>
+> <small>*Source: sundhed.dk: [Børnesår (impetigo) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/hud/sygdomme/pusholdigt-udslaet-ekskl-akne/boernesaar-impetigo/)*</small>
+
+**4. Bacteria or virus: what causes a bladder infection?**
+
+- Choices: *bacteria* (the right one) · *a virus*
+
+The teacher explains:
+
+> Bacteria. A bladder infection is an infection of the bladder with bacteria.
+>
+> <small>*Source: sundhed.dk: [Urinvejsinfektion hos børn (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/infektioner/urinvejsinfektion-hos-boern/)*</small>
+
+*If the child asks for a hint:* Antibiotics only work on one of them.
+
+#### To finish
+
+*At the end of part B: where to call (here for a device in the United Kingdom):*
+
+> If you get ill or hurt, tell a grown-up.
+>
+> The grown-up can call your own doctor.
+>
+> When the doctor is closed, you can call NHS 111 on 111.
+>
+> If someone is in danger right now, call 999.
+
+
+### 12. How vaccines work
 
 *Level 2*
 
@@ -692,7 +852,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 11. Medicine and antibiotics
+### 13. Medicine and antibiotics
 
 *Level 2*
 
@@ -775,7 +935,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 12. Small first aid
+### 14. Small first aid
 
 *Level 2*
 
@@ -848,7 +1008,7 @@ The teacher explains:
 
 ## Part B · Illness and medicine, level 3 (about 13 and up, grown-ups too)
 
-### 13. Bacteria, viruses and fungi
+### 15. Bacteria, viruses and fungi
 
 *Level 3*
 
@@ -937,7 +1097,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 14. How medicine works
+### 16. How medicine works
 
 *Level 3*
 
@@ -1030,7 +1190,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 15. Reliable health information
+### 17. Reliable health information
 
 *Level 3*
 
@@ -1115,7 +1275,7 @@ The teacher explains:
 > If someone is in danger right now, call 999.
 
 
-### 16. Chronic illnesses
+### 18. Chronic illnesses
 
 *Level 3*
 

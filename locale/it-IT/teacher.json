@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "La prima cosa è sempre chiamare un adulto."
  ],
+ "hint_germ_sort": [
+  "Gli antibiotici funzionano solo contro uno dei due."
+ ],
  "hint_germs": [
   "I batteri e i virus sono piccolissimi."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Pensa a come passa da una persona all'altra."
+ ],
+ "hint_kitchen": [
+  "Pensa a come i batteri arrivano nel cibo."
  ],
  "hint_medicine": [
   "Gli antibiotici funzionano contro i batteri."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "mangiare subito"
  ],
+ "opt_eat_unrinsed": [
+  "mangiarla così"
+ ],
  "opt_expensive": [
   "sono cari"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "buttarle nella spazzatura"
  ],
+ "opt_in_fridge": [
+  "in frigorifero"
+ ],
  "opt_in_hand": [
   "nella mano"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "mettere solo un cerotto"
+ ],
+ "opt_just_start": [
+  "comincia subito"
  ],
  "opt_keep_quiet": [
   "tenerlo per sé"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "dire no grazie e dirlo a un adulto"
  ],
+ "opt_on_counter": [
+  "sul piano di lavoro"
+ ],
  "opt_on_social": [
   "sui social"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "riposo e qualcosa da bere"
+ ],
+ "opt_rinse_it": [
+  "sciacquarla"
  ],
  "opt_run_around": [
   "correre in giro tutto il giorno"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "acqua tiepida e chiamare un adulto"
  ],
+ "pack_read_here": [
+  "Leggi qui"
+ ],
  "progress_none": [
   "Non abbiamo ancora visto niente sulla salute, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Nel diabete di tipo 1, da dove viene l'insulina: dall'esterno con iniezioni o una pompa, o la produce il corpo da solo?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel ha tagliato il pollo e ora deve tagliare un cetriolo. Cosa fa prima: si lava le mani, o comincia subito?"
+ ],
  "q_leaflet": [
   "Dove si possono leggere gli effetti collaterali di una medicina: nel foglietto illustrativo o sui social?"
+ ],
+ "q_leftovers": [
+  "Dove devono stare gli avanzi della cena durante la notte: in frigorifero o sul piano di lavoro?"
  ],
  "q_lice_dirty": [
   "Vero o falso: i pidocchi vengono solo se si è sporchi."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Perché l'adulto legge la confezione prima di darti una medicina – perché dice come si usa, o perché è bella?"
  ],
+ "q_reheat": [
+  "Vero o falso: il cibo rimasto tiepido troppo a lungo torna sempre buono se lo si riscalda."
+ ],
  "q_resistant_who": [
   "Chi diventa resistente agli antibiotici: i batteri o la persona?"
  ],
  "q_ringworm": [
   "Mito o realtà: la tigna è causata da vermi."
+ ],
+ "q_rinse_fruit": [
+  "Bisogna sciacquare la mela prima di mangiarla, o si può mangiarla così?"
  ],
  "q_share_claim": [
   "Emma vede un video con un consiglio di salute sorprendente. Deve prima controllarlo in un posto affidabile, o condividerlo subito?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil deve starnutire. Deve starnutire nella manica o nella mano?"
+ ],
+ "q_sort_bladder": [
+  "Batterio o virus: cosa causa la cistite?"
+ ],
+ "q_sort_chickenpox": [
+  "Batterio o virus: cosa causa la varicella?"
+ ],
+ "q_sort_flu": [
+  "Batterio o virus: cosa causa l'influenza?"
+ ],
+ "q_sort_impetigo": [
+  "Batterio o virus: cosa causa l'impetigine?"
  ],
  "q_stomach_hands": [
   "Quando gira l'influenza intestinale – bisogna lavarsi le mani con acqua e sapone, o basta il gel igienizzante?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Dall'esterno. Nel diabete di tipo 1 il corpo non riesce a produrre insulina da solo."
  ],
+ "step_why_kitchen_meat": [
+  "Si lava prima le mani. Se si è toccata carne cruda, ci si lava le mani prima di continuare."
+ ],
  "step_why_leaflet": [
   "Nel foglietto illustrativo che c'è nella confezione. Si può anche chiedere in farmacia."
+ ],
+ "step_why_leftovers": [
+  "In frigorifero. Gli avanzi si conservano al freddo, così i batteri non crescono."
  ],
  "step_why_lice_dirty": [
   "Falso. Tutti possono prendere i pidocchi, e lo shampoo normale non li toglie. I pidocchi non hanno niente a che fare con lo sporco."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Perché dice come si usa la medicina. È la prima cosa che si fa sempre."
  ],
+ "step_why_reheat": [
+  "Falso. Se i batteri hanno prodotto tossine, riscaldare non serve."
+ ],
  "step_why_resistant_who": [
   "I batteri. Un batterio resistente non viene ucciso da quell'antibiotico, quindi non si può più usare contro di lui."
  ],
  "step_why_ringworm": [
   "Mito. La tigna è un'infezione della pelle da funghi: non c'entra niente con i vermi."
+ ],
+ "step_why_rinse_fruit": [
+  "Sciacquarla. Frutta e verdura si sciacquano bene prima di mangiarle."
  ],
  "step_why_share_claim": [
   "Controllarlo prima. Così non diffonde qualcosa di sbagliato."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "Nella manica. La mano poi tocca di tutto, e il virus va con lei."
+ ],
+ "step_why_sort_bladder": [
+  "Batteri. La cistite è un'infezione della vescica da batteri."
+ ],
+ "step_why_sort_chickenpox": [
+  "Un virus. La varicella è causata da un virus."
+ ],
+ "step_why_sort_flu": [
+  "Un virus. L'influenza è causata dai virus influenzali."
+ ],
+ "step_why_sort_impetigo": [
+  "Batteri. L'impetigine è un'infezione della pelle da batteri: per questo ognuno ha il suo asciugamano."
  ],
  "step_why_stomach_hands": [
   "Acqua e sapone. Con l'influenza intestinale, il gel da solo non basta."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Per grandi ferite o grandi bruciature si chiama il {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Alcune malattie sono causate dai batteri, altre dai virus. È importante, perché gli antibiotici funzionano solo contro i batteri."
+ ],
+ "talk_germ_sort_2": [
+  "Raffreddore, influenza e varicella sono causati da virus."
+ ],
+ "talk_germ_sort_3": [
+  "L'impetigine e la cistite sono causate da batteri."
+ ],
+ "talk_germ_sort_4": [
+  "Se una malattia viene da batteri o da un virus non si vede da soli: lo scopre il medico."
+ ],
  "talk_germs_1": [
   "I batteri e i virus sono così piccoli che non si possono vedere con gli occhi."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Si evitano molti contagi lavandosi le mani, tossendo e starnutendo nella manica e restando a casa quando si è malati."
+ ],
+ "talk_kitchen_1": [
+  "Il motivo più frequente per cui i batteri crescono nel cibo e ci fanno ammalare è la scarsa igiene in cucina."
+ ],
+ "talk_kitchen_2": [
+  "Ci si lava le mani prima di cucinare, e prima e dopo aver mangiato."
+ ],
+ "talk_kitchen_3": [
+  "Se si è toccata carne cruda, ci si lava le mani prima di passare, per esempio, alle verdure."
+ ],
+ "talk_kitchen_4": [
+  "Frutta e verdura si sciacquano bene prima di mangiarle."
+ ],
+ "talk_kitchen_5": [
+  "Nel frigorifero ci devono essere al massimo 5 gradi. Il freddo impedisce ai batteri di crescere."
+ ],
+ "talk_kitchen_6": [
+  "Gli avanzi vanno subito in frigorifero. Se il cibo resta tiepido a lungo, i batteri possono produrre tossine, e allora riscaldarlo non serve."
  ],
  "talk_medicine_1": [
   "Le medicine possono essere pastiglie, sciroppo o crema. Il medico o la farmacia sanno quale va bene."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "un po' di primo soccorso"
  ],
+ "topic_germ_sort": [
+  "batterio o virus?"
+ ],
  "topic_germs": [
   "batteri e virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "contagio e malattie"
+ ],
+ "topic_kitchen": [
+  "l'igiene in cucina"
  ],
  "topic_medicine": [
   "medicine e antibiotici"

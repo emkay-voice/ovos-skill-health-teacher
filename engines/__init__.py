@@ -92,6 +92,20 @@ QUESTIONS = {
         "burn_water": ("water_grownup", "wait_see"),
         "big_burn": ("call_emergency", "just_plaster"),
     },
+    # ---- part A, hygiene – level 2 ----
+    "kitchen": {
+        "kitchen_meat": ("wash_first", "just_start"),
+        "leftovers": ("in_fridge", "on_counter"),
+        "reheat": ("false", "true"),
+        "rinse_fruit": ("rinse_it", "eat_unrinsed"),
+    },
+    # ---- part B – level 2: sorting ----
+    "germ_sort": {
+        "sort_flu": ("virus", "bacteria"),
+        "sort_chickenpox": ("virus", "bacteria"),
+        "sort_impetigo": ("bacteria", "virus"),
+        "sort_bladder": ("bacteria", "virus"),
+    },
     # ---- part B, illness and medicine – level 3 ----
     "microbes": {
         "fungus_spread": ("bare_feet", "through_air"),
@@ -120,21 +134,25 @@ QUESTIONS = {
 }
 
 #: the parts, in the order they are taught
-HYGIENE = ["hands", "sneeze", "clean"]
+HYGIENE_1 = ["hands", "sneeze", "clean"]
+HYGIENE_2 = ["kitchen"]
+HYGIENE = HYGIENE_1 + HYGIENE_2
 ILLNESS_1 = ["germs", "being_sick", "medicine_safety", "doctor_vaccine"]
-ILLNESS_2 = ["immune", "infections", "vaccines", "medicine", "first_aid"]
+ILLNESS_2 = ["immune", "infections", "germ_sort", "vaccines", "medicine", "first_aid"]
 ILLNESS_3 = ["microbes", "medicine_body", "health_info", "chronic"]
 ILLNESS = ILLNESS_1 + ILLNESS_2 + ILLNESS_3
 TOPICS = HYGIENE + ILLNESS
 
 #: topic -> level (1: about 4–8 years, 2: about 9–12, 3: about 13 and up, grown-ups too)
-LEVEL = {**{t: 1 for t in HYGIENE + ILLNESS_1}, **{t: 2 for t in ILLNESS_2}, **{t: 3 for t in ILLNESS_3}}
+LEVEL = {**{t: 1 for t in HYGIENE_1 + ILLNESS_1}, **{t: 2 for t in HYGIENE_2 + ILLNESS_2},
+         **{t: 3 for t in ILLNESS_3}}
 
 #: level -> (grade_from, grade_to) on teacher-core's grade ladder
 GRADES = {1: ("p4", "g2"), 2: ("g3", "g6"), 3: ("g7", "a")}
 
-#: two choices that are always said in this order: true before false, myth before fact
-FIXED = (("true", "false"), ("myth", "fact"))
+#: two choices that are always said in this order: true before false, myth before fact,
+#: bacteria before virus (sorting: the same order every time)
+FIXED = (("true", "false"), ("myth", "fact"), ("bacteria", "virus"))
 
 
 def level_for(grade: str) -> int:

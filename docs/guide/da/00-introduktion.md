@@ -11,9 +11,9 @@ Det meste af vejledningen er **lavet ud fra læreren selv** af `tools/make_guide
 ## Hvad den er
 
 - **Samtaler – og en makker ved vasken.** Hver samtale er et par korte sætninger, nogle små spørgsmål med to svar og en afslutning. Håndvaskemakkeren tager ét lille skridt ad gangen.
-- **En kilde til hver sætning.** Alt om sundhed bygger på officielle danske kilder: sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Kilden står under sætningen på skærmen, mens den bliver sagt.
+- **En kilde til hver sætning.** Alt om sundhed bygger på officielle danske kilder: sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Kilden står under sætningen på skærmen, mens den bliver sagt, og ved siden af er der en lille tegning – venlige bakterier, kroppens forsvarere eller en medicinpakke, der viser hvor man læser.
 - **Altid hvor man ringer.** Hver samtale i del B slutter med, hvor man ringer: egen læge, lægevagten og alarmnummeret – ud fra landet i Emkays placering, hvert nummer med kilde og den dag, det er tjekket.
-- **Tre niveauer.** Niveau 1 til ca. 4–8 år (hygiejne og første del af B), niveau 2 til ca. 8–12 år og niveau 3 til ca. 13 år og op – også voksne.
+- **Tre niveauer.** Niveau 1 til ca. 4–8 år (hygiejne og første del af B), niveau 2 til ca. 8–12 år (med hygiejne i køkkenet og legen »bakterie eller virus?«) og niveau 3 til ca. 13 år og op – også voksne.
 - **På 14 sprog.** Dansk og engelsk er skrevet i hånden. De andre er maskinoversat og bygger indtil videre på de danske kilder.
 - **På enheden.** Alt kører på enheden. Kun *emne gennemgået* gemmes – intet om helbred.
 

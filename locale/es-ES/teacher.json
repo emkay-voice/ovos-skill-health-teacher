@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Lo primero siempre es buscar a un adulto."
  ],
+ "hint_germ_sort": [
+  "Los antibióticos solo funcionan contra uno de los dos."
+ ],
  "hint_germs": [
   "Las bacterias y los virus son muy, muy pequeños."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Piensa en cómo pasa de una persona a otra."
+ ],
+ "hint_kitchen": [
+  "Piensa en cómo llegan las bacterias a la comida."
  ],
  "hint_medicine": [
   "Los antibióticos funcionan contra las bacterias."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "comer enseguida"
  ],
+ "opt_eat_unrinsed": [
+  "comerla sin más"
+ ],
  "opt_expensive": [
   "son caras"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "tirarlas a la basura"
  ],
+ "opt_in_fridge": [
+  "en la nevera"
+ ],
  "opt_in_hand": [
   "en la mano"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "solo poner una tirita"
+ ],
+ "opt_just_start": [
+  "empezar sin más"
  ],
  "opt_keep_quiet": [
   "guardárselo"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "decir no gracias y contárselo a un adulto"
  ],
+ "opt_on_counter": [
+  "en la encimera"
+ ],
  "opt_on_social": [
   "en las redes sociales"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "descansar y beber algo"
+ ],
+ "opt_rinse_it": [
+  "lavarla"
  ],
  "opt_run_around": [
   "correr todo el día"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "agua tibia y buscar a un adulto"
  ],
+ "pack_read_here": [
+  "Lee aquí"
+ ],
  "progress_none": [
   "Todavía no hemos visto nada sobre salud, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "En la diabetes tipo 1, ¿de dónde viene la insulina: desde fuera, con inyecciones o una bomba, o la fabrica el cuerpo solo?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel ha cortado pollo y ahora tiene que cortar un pepino. ¿Qué hace primero: lavarse las manos, o empezar sin más?"
+ ],
  "q_leaflet": [
   "¿Dónde se pueden leer los efectos secundarios de una medicina: en el prospecto o en las redes sociales?"
+ ],
+ "q_leftovers": [
+  "¿Dónde deben estar las sobras de la cena por la noche: en la nevera o en la encimera?"
  ],
  "q_lice_dirty": [
   "Verdadero o falso: solo te salen piojos si estás sucio."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "¿Por qué el adulto lee la caja antes de darte una medicina – porque pone cómo se usa, o porque es bonita?"
  ],
+ "q_reheat": [
+  "Verdadero o falso: la comida que ha estado templada demasiado tiempo siempre vuelve a estar bien si la calientas."
+ ],
  "q_resistant_who": [
   "¿Quién se vuelve resistente a los antibióticos: las bacterias o la persona?"
  ],
  "q_ringworm": [
   "Mito o realidad: la tiña la causan gusanos."
+ ],
+ "q_rinse_fruit": [
+  "¿Hay que lavar la manzana antes de comerla, o se puede comer sin más?"
  ],
  "q_share_claim": [
   "Emma ve un vídeo con un consejo de salud sorprendente. ¿Debe comprobarlo primero en un sitio fiable, o compartirlo enseguida?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil va a estornudar. ¿Debe estornudar en la manga o en la mano?"
+ ],
+ "q_sort_bladder": [
+  "Bacteria o virus: ¿qué causa la cistitis?"
+ ],
+ "q_sort_chickenpox": [
+  "Bacteria o virus: ¿qué causa la varicela?"
+ ],
+ "q_sort_flu": [
+  "Bacteria o virus: ¿qué causa la gripe?"
+ ],
+ "q_sort_impetigo": [
+  "Bacteria o virus: ¿qué causa el impétigo?"
  ],
  "q_stomach_hands": [
   "Cuando hay gastroenteritis – ¿hay que lavarse las manos con agua y jabón, o basta con gel hidroalcohólico?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Desde fuera. En la diabetes tipo 1, el cuerpo no puede fabricar insulina por sí mismo."
  ],
+ "step_why_kitchen_meat": [
+  "Lavarse las manos primero. Si has tocado carne cruda, te lavas las manos antes de seguir."
+ ],
  "step_why_leaflet": [
   "En el prospecto que viene con la medicina. También se puede preguntar en la farmacia."
+ ],
+ "step_why_leftovers": [
+  "En la nevera. Las sobras se guardan en frío para que no crezcan las bacterias."
  ],
  "step_why_lice_dirty": [
   "Falso. A cualquiera le pueden salir piojos, y el champú normal no los quita. Los piojos no tienen nada que ver con la suciedad."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Porque pone cómo se usa la medicina. Eso se hace siempre primero."
  ],
+ "step_why_reheat": [
+  "Falso. Si las bacterias han fabricado toxinas, calentar no sirve."
+ ],
  "step_why_resistant_who": [
   "Las bacterias. A una bacteria resistente no la mata ese antibiótico, así que ya no sirve contra ella."
  ],
  "step_why_ringworm": [
   "Mito. La tiña es una infección de la piel por hongos; no tiene nada que ver con gusanos."
+ ],
+ "step_why_rinse_fruit": [
+  "Lavarla. La fruta y la verdura se lavan bien antes de comerlas."
  ],
  "step_why_share_claim": [
   "Comprobarlo primero. Así no difunde algo que es falso."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "En la manga. La mano toca de todo después, y el virus se va con ella."
+ ],
+ "step_why_sort_bladder": [
+  "Bacterias. La cistitis es una infección de la vejiga por bacterias."
+ ],
+ "step_why_sort_chickenpox": [
+  "Un virus. La varicela la causa un virus."
+ ],
+ "step_why_sort_flu": [
+  "Un virus. La gripe la causan los virus de la gripe."
+ ],
+ "step_why_sort_impetigo": [
+  "Bacterias. El impétigo es una infección de la piel por bacterias; por eso cada uno tiene su toalla."
  ],
  "step_why_stomach_hands": [
   "Agua y jabón. Con la gastroenteritis, el gel hidroalcohólico solo no basta."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Con heridas grandes o quemaduras grandes se llama al {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Algunas enfermedades las causan bacterias y otras virus. Importa, porque los antibióticos solo funcionan contra las bacterias."
+ ],
+ "talk_germ_sort_2": [
+  "El resfriado, la gripe y la varicela los causan virus."
+ ],
+ "talk_germ_sort_3": [
+  "El impétigo y la cistitis los causan bacterias."
+ ],
+ "talk_germ_sort_4": [
+  "Si una enfermedad la causa una bacteria o un virus no lo puedes ver tú; eso lo averigua el médico."
+ ],
  "talk_germs_1": [
   "Las bacterias y los virus son tan pequeños que no se pueden ver con los ojos."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Se evitan muchos contagios lavándose las manos, tosiendo y estornudando en la manga y quedándose en casa cuando estás enfermo."
+ ],
+ "talk_kitchen_1": [
+  "La razón más frecuente de que las bacterias crezcan en la comida y nos pongan malos es la mala higiene en la cocina."
+ ],
+ "talk_kitchen_2": [
+  "Te lavas las manos antes de cocinar, y antes y después de comer."
+ ],
+ "talk_kitchen_3": [
+  "Si has tocado carne cruda, te lavas las manos antes de seguir con, por ejemplo, las verduras."
+ ],
+ "talk_kitchen_4": [
+  "La fruta y la verdura se lavan bien antes de comerlas."
+ ],
+ "talk_kitchen_5": [
+  "En la nevera tiene que haber como mucho 5 grados. El frío impide que las bacterias crezcan."
+ ],
+ "talk_kitchen_6": [
+  "Las sobras van rápido a la nevera. Si la comida está templada mucho rato, las bacterias pueden fabricar toxinas, y entonces calentarla otra vez no sirve."
  ],
  "talk_medicine_1": [
   "Las medicinas pueden ser pastillas, jarabe o crema. El médico o la farmacia saben cuál conviene."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "un poco de primeros auxilios"
  ],
+ "topic_germ_sort": [
+  "¿bacteria o virus?"
+ ],
  "topic_germs": [
   "bacterias y virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "contagios y enfermedades"
+ ],
+ "topic_kitchen": [
+  "la higiene en la cocina"
  ],
  "topic_medicine": [
   "medicinas y antibióticos"

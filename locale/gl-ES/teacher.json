@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "O primeiro sempre é buscar un adulto."
  ],
+ "hint_germ_sort": [
+  "Os antibióticos só funcionan contra un dos dous."
+ ],
  "hint_germs": [
   "As bacterias e os virus son moi, moi pequenos."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Pensa en como pasa dunha persoa a outra."
+ ],
+ "hint_kitchen": [
+  "Pensa en como chegan as bacterias á comida."
  ],
  "hint_medicine": [
   "Os antibióticos funcionan contra as bacterias."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "comer xa"
  ],
+ "opt_eat_unrinsed": [
+  "comela así"
+ ],
  "opt_expensive": [
   "son caras"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "tiralos ao lixo"
  ],
+ "opt_in_fridge": [
+  "na neveira"
+ ],
  "opt_in_hand": [
   "na man"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "só poñer unha tirita"
+ ],
+ "opt_just_start": [
+  "empeza sen máis"
  ],
  "opt_keep_quiet": [
   "gardalo para el"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "dicir non grazas e contarllo a un adulto"
  ],
+ "opt_on_counter": [
+  "no mesado"
+ ],
  "opt_on_social": [
   "nas redes sociais"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "descansar e beber algo"
+ ],
+ "opt_rinse_it": [
+  "lavala"
  ],
  "opt_run_around": [
   "correr todo o día"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "auga morna e buscar un adulto"
  ],
+ "pack_read_here": [
+  "Le aquí"
+ ],
  "progress_none": [
   "Aínda non vimos nada sobre saúde, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Na diabetes tipo 1, de onde vén a insulina: de fóra, con inxeccións ou unha bomba, ou faina o corpo só?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel cortou polo e agora ten que cortar un pepino. Que fai primeiro: lava as mans, ou empeza sen máis?"
+ ],
  "q_leaflet": [
   "Onde se poden ler os efectos secundarios dun medicamento: no prospecto ou nas redes sociais?"
+ ],
+ "q_leftovers": [
+  "Onde deben estar as sobras da cea pola noite: na neveira ou no mesado?"
  ],
  "q_lice_dirty": [
   "Verdadeiro ou falso: só che saen piollos se estás sucio."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Por que o adulto le a caixa antes de darche un medicamento – porque pon como se usa, ou porque é bonita?"
  ],
+ "q_reheat": [
+  "Verdadeiro ou falso: a comida que estivo morna demasiado tempo sempre volve estar ben se a quentas."
+ ],
  "q_resistant_who": [
   "Quen se volve resistente aos antibióticos: as bacterias ou a persoa?"
  ],
  "q_ringworm": [
   "Mito ou realidade: a tiña cáusana vermes."
+ ],
+ "q_rinse_fruit": [
+  "Hai que lavar a mazá antes de comela, ou pódese comer así?"
  ],
  "q_share_claim": [
   "Emma ve un vídeo cun consello de saúde sorprendente. Debe comprobalo primeiro nun sitio fiable, ou compartilo xa?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil vai espirrar. Debe espirrar na manga ou na man?"
+ ],
+ "q_sort_bladder": [
+  "Bacteria ou virus: que causa a cistite?"
+ ],
+ "q_sort_chickenpox": [
+  "Bacteria ou virus: que causa a varicela?"
+ ],
+ "q_sort_flu": [
+  "Bacteria ou virus: que causa a gripe?"
+ ],
+ "q_sort_impetigo": [
+  "Bacteria ou virus: que causa o impetixe?"
  ],
  "q_stomach_hands": [
   "Cando anda a gastroenterite – hai que lavar as mans con auga e xabón, ou abonda con xel hidroalcohólico?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "De fóra. Na diabetes tipo 1, o corpo non pode facer insulina por si só."
  ],
+ "step_why_kitchen_meat": [
+  "Lava as mans primeiro. Se tocaches carne crúa, lavas as mans antes de seguir."
+ ],
  "step_why_leaflet": [
   "No prospecto que vén co medicamento. Tamén se pode preguntar na farmacia."
+ ],
+ "step_why_leftovers": [
+  "Na neveira. As sobras gárdanse no frío para que non medren as bacterias."
  ],
  "step_why_lice_dirty": [
   "Falso. Calquera pode ter piollos, e o xampú normal non os quita. Os piollos non teñen nada que ver coa sucidade."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Porque pon como se usa o medicamento. Iso faise sempre primeiro."
  ],
+ "step_why_reheat": [
+  "Falso. Se as bacterias fixeron toxinas, quentar non serve."
+ ],
  "step_why_resistant_who": [
   "As bacterias. A unha bacteria resistente non a mata ese antibiótico, así que xa non serve contra ela."
  ],
  "step_why_ringworm": [
   "Mito. A tiña é unha infección da pel por fungos; non ten nada que ver con vermes."
+ ],
+ "step_why_rinse_fruit": [
+  "Lavala. A froita e a verdura lávanse ben antes de comelas."
  ],
  "step_why_share_claim": [
   "Comprobalo primeiro. Así non espalla algo que é falso."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "Na manga. A man despois tócao todo, e o virus vai con ela."
+ ],
+ "step_why_sort_bladder": [
+  "Bacterias. A cistite é unha infección da vexiga por bacterias."
+ ],
+ "step_why_sort_chickenpox": [
+  "Un virus. A varicela cáusaa un virus."
+ ],
+ "step_why_sort_flu": [
+  "Un virus. A gripe cáusana os virus da gripe."
+ ],
+ "step_why_sort_impetigo": [
+  "Bacterias. O impetixe é unha infección da pel por bacterias; por iso cada un ten a súa toalla."
  ],
  "step_why_stomach_hands": [
   "Auga e xabón. Coa gastroenterite, o xel só non abonda."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Con feridas grandes ou queimaduras grandes chámase ao {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Algunhas enfermidades cáusanas bacterias e outras virus. Importa, porque os antibióticos só funcionan contra as bacterias."
+ ],
+ "talk_germ_sort_2": [
+  "O arrefriado, a gripe e a varicela cáusanos virus."
+ ],
+ "talk_germ_sort_3": [
+  "O impetixe e a cistite cáusanos bacterias."
+ ],
+ "talk_germ_sort_4": [
+  "Se unha enfermidade a causa unha bacteria ou un virus non o podes ver ti; iso descóbreo o médico."
+ ],
  "talk_germs_1": [
   "As bacterias e os virus son tan pequenos que non se poden ver cos ollos."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Evítanse moitos contaxios lavando as mans, tusindo e espirrando na manga e quedando na casa cando estás enfermo."
+ ],
+ "talk_kitchen_1": [
+  "O motivo máis frecuente de que as bacterias medren na comida e nos poñan malos é a mala hixiene na cociña."
+ ],
+ "talk_kitchen_2": [
+  "Lavas as mans antes de cociñar, e antes e despois de comer."
+ ],
+ "talk_kitchen_3": [
+  "Se tocaches carne crúa, lavas as mans antes de seguir con, por exemplo, as verduras."
+ ],
+ "talk_kitchen_4": [
+  "A froita e a verdura lávanse ben antes de comelas."
+ ],
+ "talk_kitchen_5": [
+  "Na neveira ten que haber como moito 5 graos. O frío impide que as bacterias medren."
+ ],
+ "talk_kitchen_6": [
+  "As sobras van rápido á neveira. Se a comida está morna moito tempo, as bacterias poden facer toxinas, e entón quentala de novo non serve."
  ],
  "talk_medicine_1": [
   "Os medicamentos poden ser pastillas, xarope ou crema. O médico ou a farmacia saben cal convén."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "un pouco de primeiros auxilios"
  ],
+ "topic_germ_sort": [
+  "bacteria ou virus?"
+ ],
  "topic_germs": [
   "bacterias e virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "contaxios e enfermidades"
+ ],
+ "topic_kitchen": [
+  "a hixiene na cociña"
  ],
  "topic_medicine": [
   "medicamentos e antibióticos"

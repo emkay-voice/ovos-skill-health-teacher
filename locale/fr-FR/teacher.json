@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "La première chose, c'est toujours d'aller chercher un adulte."
  ],
+ "hint_germ_sort": [
+  "Les antibiotiques n'agissent que sur l'une des deux sortes."
+ ],
  "hint_germs": [
   "Les bactéries et les virus sont tout, tout petits."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Pense à comment ça passe d'une personne à l'autre."
+ ],
+ "hint_kitchen": [
+  "Pense à comment les bactéries arrivent dans la nourriture."
  ],
  "hint_medicine": [
   "Les antibiotiques agissent sur les bactéries."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "manger tout de suite"
  ],
+ "opt_eat_unrinsed": [
+  "juste la manger"
+ ],
  "opt_expensive": [
   "ils sont chers"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "les jeter à la poubelle"
  ],
+ "opt_in_fridge": [
+  "au réfrigérateur"
+ ],
  "opt_in_hand": [
   "dans sa main"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "juste un pansement"
+ ],
+ "opt_just_start": [
+  "commencer tout de suite"
  ],
  "opt_keep_quiet": [
   "le garder pour lui"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "dire non merci et le dire à un adulte"
  ],
+ "opt_on_counter": [
+  "sur le plan de travail"
+ ],
  "opt_on_social": [
   "sur les réseaux sociaux"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "du repos et quelque chose à boire"
+ ],
+ "opt_rinse_it": [
+  "la rincer"
  ],
  "opt_run_around": [
   "courir partout toute la journée"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "l'eau tiède et aller chercher un adulte"
  ],
+ "pack_read_here": [
+  "Lire ici"
+ ],
  "progress_none": [
   "Nous n'avons encore rien vu sur la santé, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Dans le diabète de type 1, d'où vient l'insuline – de l'extérieur, par des piqûres ou une pompe, ou le corps la fabrique-t-il lui-même ?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel a coupé du poulet et doit maintenant couper un concombre. Que fait-il d'abord – se laver les mains, ou commencer tout de suite ?"
+ ],
  "q_leaflet": [
   "Où peut-on lire les effets secondaires d'un médicament – dans la notice ou sur les réseaux sociaux ?"
+ ],
+ "q_leftovers": [
+  "Où doivent rester les restes du dîner pendant la nuit – au réfrigérateur ou sur le plan de travail ?"
  ],
  "q_lice_dirty": [
   "Vrai ou faux : on n'attrape des poux que si on est sale."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Pourquoi l'adulte lit-il la boîte avant qu'on prenne un médicament – parce qu'elle dit comment l'utiliser, ou parce qu'elle est jolie ?"
  ],
+ "q_reheat": [
+  "Vrai ou faux : un plat resté tiède trop longtemps redevient toujours bon quand on le réchauffe."
+ ],
  "q_resistant_who": [
   "Qui devient résistant aux antibiotiques – les bactéries ou la personne ?"
  ],
  "q_ringworm": [
   "Mythe ou réalité : la teigne est causée par des vers."
+ ],
+ "q_rinse_fruit": [
+  "Faut-il rincer la pomme avant de la manger, ou peut-on juste la manger ?"
  ],
  "q_share_claim": [
   "Emma voit une vidéo avec un conseil santé surprenant. Doit-elle d'abord le vérifier à un endroit fiable, ou le partager tout de suite ?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil va éternuer. Doit-il éternuer dans sa manche ou dans sa main ?"
+ ],
+ "q_sort_bladder": [
+  "Bactérie ou virus : qu'est-ce qui donne une cystite ?"
+ ],
+ "q_sort_chickenpox": [
+  "Bactérie ou virus : qu'est-ce qui donne la varicelle ?"
+ ],
+ "q_sort_flu": [
+  "Bactérie ou virus : qu'est-ce qui donne la grippe ?"
+ ],
+ "q_sort_impetigo": [
+  "Bactérie ou virus : qu'est-ce qui donne l'impétigo ?"
  ],
  "q_stomach_hands": [
   "Quand il y a la gastro – faut-il se laver les mains à l'eau et au savon, ou le gel hydroalcoolique suffit-il ?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "De l'extérieur. Dans le diabète de type 1, le corps ne peut pas fabriquer d'insuline lui-même."
  ],
+ "step_why_kitchen_meat": [
+  "Se laver les mains d'abord. Si on a touché de la viande crue, on se lave les mains avant de continuer."
+ ],
  "step_why_leaflet": [
   "Dans la notice qui accompagne le médicament. On peut aussi demander à la pharmacie."
+ ],
+ "step_why_leftovers": [
+  "Au réfrigérateur. On garde les restes au froid pour que les bactéries ne poussent pas."
  ],
  "step_why_lice_dirty": [
   "Faux. Tout le monde peut attraper des poux, et un shampoing ordinaire ne les enlève pas. Les poux n'ont rien à voir avec la saleté."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Parce qu'elle dit comment utiliser le médicament. On le fait toujours en premier."
  ],
+ "step_why_reheat": [
+  "Faux. Si les bactéries ont fabriqué des toxines, réchauffer ne sert à rien."
+ ],
  "step_why_resistant_who": [
   "Les bactéries. Une bactérie résistante n'est pas tuée par cet antibiotique, alors on ne peut plus l'utiliser contre elle."
  ],
  "step_why_ringworm": [
   "Mythe. La teigne est une infection de la peau causée par un champignon – elle n'a rien à voir avec des vers."
+ ],
+ "step_why_rinse_fruit": [
+  "La rincer. On rince bien les fruits et les légumes avant de les manger."
  ],
  "step_why_share_claim": [
   "Le vérifier d'abord. Comme ça, elle ne répand pas quelque chose de faux."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "Dans la manche. La main touche plein de choses après, et le virus part avec."
+ ],
+ "step_why_sort_bladder": [
+  "Des bactéries. Une cystite est une infection de la vessie par des bactéries."
+ ],
+ "step_why_sort_chickenpox": [
+  "Un virus. La varicelle vient d'un virus."
+ ],
+ "step_why_sort_flu": [
+  "Un virus. La grippe vient des virus de la grippe."
+ ],
+ "step_why_sort_impetigo": [
+  "Des bactéries. L'impétigo est une infection de la peau par des bactéries – c'est pour ça que chacun a sa serviette."
  ],
  "step_why_stomach_hands": [
   "L'eau et le savon. Pour la gastro, le gel hydroalcoolique seul ne suffit pas."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Pour une grande plaie ou une grande brûlure, on appelle le {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Certaines maladies viennent des bactéries, d'autres des virus. C'est important, car les antibiotiques n'agissent que sur les bactéries."
+ ],
+ "talk_germ_sort_2": [
+  "Le rhume, la grippe et la varicelle viennent des virus."
+ ],
+ "talk_germ_sort_3": [
+  "L'impétigo et la cystite viennent des bactéries."
+ ],
+ "talk_germ_sort_4": [
+  "On ne peut pas voir soi-même si une maladie vient d'une bactérie ou d'un virus – c'est le médecin qui le découvre."
+ ],
  "talk_germs_1": [
   "Les bactéries et les virus sont si petits qu'on ne peut pas les voir avec les yeux."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "On évite beaucoup de contagion en se lavant les mains, en toussant et en éternuant dans sa manche et en restant à la maison quand on est malade."
+ ],
+ "talk_kitchen_1": [
+  "La raison la plus fréquente pour laquelle des bactéries poussent dans la nourriture et nous rendent malades, c'est une mauvaise hygiène dans la cuisine."
+ ],
+ "talk_kitchen_2": [
+  "On se lave les mains avant de cuisiner, et avant et après le repas."
+ ],
+ "talk_kitchen_3": [
+  "Si on a touché de la viande crue, on se lave les mains avant de passer, par exemple, aux légumes."
+ ],
+ "talk_kitchen_4": [
+  "On rince bien les fruits et les légumes avant de les manger."
+ ],
+ "talk_kitchen_5": [
+  "Dans le réfrigérateur, il doit faire au plus 5 degrés. Le froid empêche les bactéries de pousser."
+ ],
+ "talk_kitchen_6": [
+  "Les restes vont vite au réfrigérateur. Si la nourriture reste tiède longtemps, les bactéries peuvent fabriquer des toxines – et alors la réchauffer ne sert à rien."
  ],
  "talk_medicine_1": [
   "Les médicaments peuvent être des comprimés, du sirop ou de la crème. Le médecin ou la pharmacie sait ce qui convient."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "un peu de premiers secours"
  ],
+ "topic_germ_sort": [
+  "bactérie ou virus ?"
+ ],
  "topic_germs": [
   "les bactéries et les virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "la contagion et les maladies"
+ ],
+ "topic_kitchen": [
+  "l'hygiène dans la cuisine"
  ],
  "topic_medicine": [
   "les médicaments et les antibiotiques"

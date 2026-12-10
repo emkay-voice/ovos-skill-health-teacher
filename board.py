@@ -1,4 +1,4 @@
-"""The health teacher's screen: teacher-core's board, plus two calm pictures.
+"""The health teacher's screen: teacher-core's board, plus a few calm pictures.
 
 * **The hands** – while the hand washing buddy runs: two friendly hands, the
   place being washed now lit up (palms, backs, between the fingers, thumbs,
@@ -6,6 +6,9 @@
   seconds of rubbing that are left. The song line is written under it.
 * **The number** – when a number to call is said: who to call, the number
   big, and small under it where the number was checked and when.
+* **Beside a talk** – bacteria and viruses (and a fungus) as small friendly
+  figures, the body's defenders with their shields, or a medicine package
+  with its leaflet and "read here" (talk.PICTURES says which topic has which).
 
 No photos of illnesses or wounds, ever. Everything else is teacher-core's
 board: the line being said, written, with its source small under it.
@@ -187,10 +190,132 @@ def number(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+# ---- the pictures beside a talk ---------------------------------------------------
+#
+# Friendly, simple figures – never photos of illnesses or wounds. The talk's own
+# board (the line being said, its source) stays on the left; the picture is on
+# the right. Which picture a topic has is in talk.PICTURES.
+
+def _eyes(cx, cy, gap=14, r=6):
+    return (f'<circle cx="{cx - gap}" cy="{cy}" r="{r}" fill="{core.BACKGROUND}"/>'
+            f'<circle cx="{cx + gap}" cy="{cy}" r="{r}" fill="{core.BACKGROUND}"/>')
+
+
+def _smile(cx, cy, w=16):
+    return (f'<path d="M{cx - w} {cy} Q{cx} {cy + w * 0.8} {cx + w} {cy}" fill="none" '
+            f'stroke="{core.BACKGROUND}" stroke-width="5" stroke-linecap="round"/>')
+
+
+def _bacterium(x, y, s=1.0):
+    """A green rod with little tails – a bacterium."""
+    g = [f'<g transform="translate({x} {y}) scale({s})">']
+    for dy in (-18, 0, 18):
+        g.append(f'<path d="M-70 {dy} q-18 -10 -34 4" fill="none" stroke="{GREEN}" stroke-width="5" '
+                 f'stroke-linecap="round"/>')
+    g.append(f'<rect x="-72" y="-42" width="144" height="84" rx="42" fill="{GREEN}"/>')
+    g.append(_eyes(0, -6) + _smile(0, 14))
+    g.append("</g>")
+    return "".join(g)
+
+
+def _virus(x, y, s=1.0):
+    """A purple ball with knobs – a virus."""
+    g = [f'<g transform="translate({x} {y}) scale({s})">']
+    for i in range(10):
+        a = 2 * math.pi * i / 10
+        x1, y1 = 46 * math.cos(a), 46 * math.sin(a)
+        x2, y2 = 66 * math.cos(a), 66 * math.sin(a)
+        g.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{PURPLE}" stroke-width="6"/>'
+                 f'<circle cx="{x2:.1f}" cy="{y2:.1f}" r="8" fill="{PURPLE}"/>')
+    g.append(f'<circle r="50" fill="{PURPLE}"/>')
+    g.append(_eyes(0, -6) + _smile(0, 14))
+    g.append("</g>")
+    return "".join(g)
+
+
+def _fungus(x, y, s=1.0):
+    """A small yellow mushroom – a fungus."""
+    return (f'<g transform="translate({x} {y}) scale({s})">'
+            f'<rect x="-18" y="0" width="36" height="52" rx="12" fill="{SKIN}"/>'
+            f'<path d="M-62 6 Q-56 -58 0 -58 Q56 -58 62 6 Z" fill="{YELLOW}"/>'
+            f'{_eyes(0, -22, 12, 5)}{_smile(0, -6, 12)}</g>')
+
+
+def _defender(x, y, s=1.0):
+    """A white blood cell with a shield – one of the body's defenders."""
+    return (f'<g transform="translate({x} {y}) scale({s})">'
+            f'<path d="M0 -58 C34 -60 60 -36 58 0 C60 36 30 60 0 58 C-34 60 -60 34 -58 0 C-60 -34 -32 -58 0 -58 Z" '
+            f'fill="{SKIN}"/>'
+            f'<circle cx="0" cy="-8" r="5" fill="{core.CARD}"/><circle cx="-16" cy="-8" r="5" fill="{core.CARD}"/>'
+            f'<path d="M-24 12 Q-8 24 8 12" fill="none" stroke="{core.CARD}" stroke-width="5" stroke-linecap="round"/>'
+            f'<path d="M30 -10 L64 -18 L64 16 Q60 42 30 52 Q22 30 30 -10 Z" fill="{GLOW}" stroke="{SKIN}" '
+            f'stroke-width="4"/></g>')
+
+
+def _pack(x, y, label: str, s=1.0):
+    """A medicine package with its leaflet sticking out, and "read here"."""
+    return (f'<g transform="translate({x} {y}) scale({s})">'
+            # the leaflet, folded, behind the box
+            f'<rect x="-30" y="-150" width="120" height="120" rx="8" fill="{SKIN}" transform="rotate(12)"/>'
+            + "".join(f'<line x1="-12" y1="{-130 + 16 * i}" x2="70" y2="{-130 + 16 * i}" stroke="{core.LINE}" '
+                      f'stroke-width="6" transform="rotate(12)"/>' for i in range(6))
+            # the box
+            + f'<rect x="-90" y="-60" width="180" height="150" rx="14" fill="{SKIN}"/>'
+            f'<rect x="-90" y="-60" width="180" height="36" rx="14" fill="{GLOW}"/>'
+            f'<path d="M-12 10 h24 v-24 h24 v24 h24 v24 h-24 v24 h-24 v-24 h-24 Z" fill="{GREEN}" '
+            f'transform="translate(-24 12)"/>'
+            # the arrow and "read here"
+            f'<path d="M130 -150 Q150 -110 104 -96" fill="none" stroke="{YELLOW}" stroke-width="7" '
+            f'stroke-linecap="round"/><path d="M104 -96 l18 -2 l-8 14 Z" fill="{YELLOW}"/>'
+            f'<text x="96" y="-162" {FONT} font-size="30" font-weight="bold" fill="{YELLOW}" '
+            f'text-anchor="middle">{escape(label)}</text></g>')
+
+
+def picture(board: dict, width: int = 960, height: int = 600) -> str:
+    """The talk's board on the left, the topic's picture on the right."""
+    d = board.get("drawing") or {}
+    left = int(width * 0.64)
+    title = board.get("title") or ""
+    inner = core.svg({**board, "drawing": None, "title": None}, left, height)
+    inner = inner.replace("<svg ", f'<svg x="0" y="0" width="{left}" height="{height}" ', 1)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{core.BACKGROUND}"/>', inner]
+    if title:
+        # the title in the left half, as big as fits
+        size = max(30, min(56, int((left - 80) * 1.75 / max(len(title), 1))))
+        out.append(f'<text x="{left / 2}" y="100" {FONT} font-size="{size}" font-weight="bold" fill="{core.TEXT}" '
+                   f'text-anchor="middle">{escape(title)}</text>'
+                   f'<line x1="60" y1="124" x2="{left - 60}" y2="124" stroke="{core.LINE}" stroke-width="3"/>')
+    out += [
+           f'<rect x="{left}" y="16" width="{width - left - 16}" height="{height - 32}" rx="28" fill="{core.CARD}" '
+           f'stroke="{core.LINE}" stroke-width="3"/>']
+    cx = left + (width - left - 16) / 2
+    kind = d.get("kind")
+    if kind == "germs":
+        out.append(_bacterium(cx, 170, 0.9))
+        out.append(_virus(cx - (40 if d.get("fungus") else 0), 340, 0.9))
+        if d.get("fungus"):
+            out.append(_fungus(cx + 80, 470, 0.8))
+    elif kind == "defenders":
+        out.append(_defender(cx - 50, 200, 0.9))
+        out.append(_defender(cx + 40, 330, 0.9))
+        out.append(_virus(cx - 60, 470, 0.45))
+    elif kind == "medicine_pack":
+        out.append(_pack(cx - 10, 360, d.get("label", ""), 0.95))
+    out.append("</svg>")
+    return "".join(out)
+
+
+#: the pictures beside a talk
+PICTURE_KINDS = ("germs", "defenders", "medicine_pack")
+
+
 def svg(board: dict, width: int = 960, height: int = 600) -> str:
     kind = (board.get("drawing") or {}).get("kind")
     if kind == "wash":
         return wash(board, width, height)
     if kind == "number":
         return number(board, width, height)
+    if kind in PICTURE_KINDS:
+        return picture(board, width, height)
     return core.svg(board, width, height)

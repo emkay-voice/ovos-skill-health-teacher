@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Das Erste ist immer: einen Erwachsenen holen."
  ],
+ "hint_germ_sort": [
+  "Antibiotika wirken nur gegen eine der beiden Sorten."
+ ],
  "hint_germs": [
   "Bakterien und Viren sind sehr, sehr klein."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Denk daran, wie es von einem zum anderen kommt."
+ ],
+ "hint_kitchen": [
+  "Denk daran, wie Bakterien ins Essen kommen."
  ],
  "hint_medicine": [
   "Antibiotika wirken gegen Bakterien."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "gleich essen"
  ],
+ "opt_eat_unrinsed": [
+  "einfach essen"
+ ],
  "opt_expensive": [
   "sie sind teuer"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "in den Mülleimer werfen"
  ],
+ "opt_in_fridge": [
+  "im Kühlschrank"
+ ],
  "opt_in_hand": [
   "in die Hand"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "nur ein Pflaster drauf"
+ ],
+ "opt_just_start": [
+  "einfach loslegen"
  ],
  "opt_keep_quiet": [
   "für sich behalten"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "nein danke sagen und es einem Erwachsenen sagen"
  ],
+ "opt_on_counter": [
+  "auf der Küchenarbeitsplatte"
+ ],
  "opt_on_social": [
   "in den sozialen Medien"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "Ruhe und etwas trinken"
+ ],
+ "opt_rinse_it": [
+  "abwaschen"
  ],
  "opt_run_around": [
   "den ganzen Tag herumrennen"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "lauwarmes Wasser und einen Erwachsenen holen"
  ],
+ "pack_read_here": [
+  "Hier lesen"
+ ],
  "progress_none": [
   "Wir haben noch nichts über Gesundheit besprochen, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Bei Typ-1-Diabetes – woher kommt das Insulin: von außen mit Spritzen oder einer Pumpe, oder macht der Körper es selbst?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel hat Hähnchen geschnitten und soll jetzt eine Gurke schneiden. Was macht er zuerst – Hände waschen, oder einfach loslegen?"
+ ],
  "q_leaflet": [
   "Wo kann man über die Nebenwirkungen einer Medizin lesen – im Beipackzettel oder in den sozialen Medien?"
+ ],
+ "q_leftovers": [
+  "Wo sollen die Reste vom Abendessen über Nacht stehen – im Kühlschrank oder auf der Küchenarbeitsplatte?"
  ],
  "q_lice_dirty": [
   "Wahr oder falsch: Läuse bekommt man nur, wenn man schmutzig ist."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Warum liest der Erwachsene die Packung, bevor man Medizin bekommt – weil dort steht, wie sie benutzt wird, oder weil sie schön aussieht?"
  ],
+ "q_reheat": [
+  "Wahr oder falsch: Essen, das zu lange lauwarm stand, wird immer wieder gut, wenn man es aufwärmt."
+ ],
  "q_resistant_who": [
   "Wer wird resistent gegen Antibiotika – die Bakterien oder der Mensch?"
  ],
  "q_ringworm": [
   "Mythos oder Fakt: Ringelflechte kommt von Würmern."
+ ],
+ "q_rinse_fruit": [
+  "Soll man den Apfel abwaschen, bevor man ihn isst, oder kann man ihn einfach essen?"
  ],
  "q_share_claim": [
   "Emma sieht ein Video mit einem überraschenden Gesundheitstipp. Soll sie ihn zuerst an einer verlässlichen Stelle prüfen, oder gleich teilen?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil muss niesen. Soll er in den Ärmel oder in die Hand niesen?"
+ ],
+ "q_sort_bladder": [
+  "Bakterium oder Virus: Was macht eine Blasenentzündung?"
+ ],
+ "q_sort_chickenpox": [
+  "Bakterium oder Virus: Was macht Windpocken?"
+ ],
+ "q_sort_flu": [
+  "Bakterium oder Virus: Was macht die Grippe?"
+ ],
+ "q_sort_impetigo": [
+  "Bakterium oder Virus: Was macht Borkenflechte?"
  ],
  "q_stomach_hands": [
   "Wenn Magen-Darm umgeht – soll man die Hände mit Seife und Wasser waschen, oder reicht Desinfektionsmittel?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Von außen. Bei Typ-1-Diabetes kann der Körper selbst kein Insulin machen."
  ],
+ "step_why_kitchen_meat": [
+  "Zuerst Hände waschen. Hat man rohes Fleisch angefasst, wäscht man die Hände, bevor man weitermacht."
+ ],
  "step_why_leaflet": [
   "Im Beipackzettel, der bei der Medizin liegt. Man kann auch in der Apotheke fragen."
+ ],
+ "step_why_leftovers": [
+  "Im Kühlschrank. Essensreste werden kalt aufbewahrt, damit Bakterien nicht wachsen."
  ],
  "step_why_lice_dirty": [
   "Falsch. Jeder kann Läuse bekommen, und normales Shampoo wäscht sie nicht weg. Läuse haben nichts mit Schmutz zu tun."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Weil dort steht, wie die Medizin benutzt wird. Das macht man immer zuerst."
  ],
+ "step_why_reheat": [
+  "Falsch. Haben Bakterien Giftstoffe gebildet, hilft Aufwärmen nicht."
+ ],
  "step_why_resistant_who": [
   "Die Bakterien. Ein resistentes Bakterium wird von diesem Antibiotikum nicht abgetötet, also kann man es nicht mehr dagegen einsetzen."
  ],
  "step_why_ringworm": [
   "Mythos. Ringelflechte ist eine Pilzinfektion der Haut – mit Würmern hat sie nichts zu tun."
+ ],
+ "step_why_rinse_fruit": [
+  "Abwaschen. Obst und Gemüse wäscht man gut ab, bevor man es isst."
  ],
  "step_why_share_claim": [
   "Zuerst prüfen. Dann verbreitet sie nichts Falsches."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "In den Ärmel. Die Hand fasst danach alles Mögliche an, und dann geht das Virus mit."
+ ],
+ "step_why_sort_bladder": [
+  "Bakterien. Eine Blasenentzündung ist eine Infektion der Blase mit Bakterien."
+ ],
+ "step_why_sort_chickenpox": [
+  "Ein Virus. Windpocken kommen von einem Virus."
+ ],
+ "step_why_sort_flu": [
+  "Ein Virus. Die Grippe kommt von Influenzaviren."
+ ],
+ "step_why_sort_impetigo": [
+  "Bakterien. Borkenflechte ist eine Infektion der Haut mit Bakterien – darum hat jeder sein eigenes Handtuch."
  ],
  "step_why_stomach_hands": [
   "Seife und Wasser. Bei Magen-Darm reicht Desinfektionsmittel allein nicht."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Bei großen Wunden oder großen Verbrennungen ruft man {emergency} an."
  ],
+ "talk_germ_sort_1": [
+  "Manche Krankheiten kommen von Bakterien, andere von Viren. Das ist wichtig, denn Antibiotika wirken nur gegen Bakterien."
+ ],
+ "talk_germ_sort_2": [
+  "Erkältung, Grippe und Windpocken kommen von Viren."
+ ],
+ "talk_germ_sort_3": [
+  "Borkenflechte und Blasenentzündung kommen von Bakterien."
+ ],
+ "talk_germ_sort_4": [
+  "Ob eine Krankheit von Bakterien oder Viren kommt, kann man nicht selbst sehen – das findet die Ärztin heraus."
+ ],
  "talk_germs_1": [
   "Bakterien und Viren sind so klein, dass man sie mit den Augen nicht sehen kann."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Viel Ansteckung vermeidet man, wenn man die Hände wäscht, in den Ärmel hustet und niest und zu Hause bleibt, wenn man krank ist."
+ ],
+ "talk_kitchen_1": [
+  "Der häufigste Grund, warum Bakterien im Essen wachsen und uns krank machen, ist schlechte Hygiene in der Küche."
+ ],
+ "talk_kitchen_2": [
+  "Man wäscht die Hände, bevor man kocht, und vor und nach dem Essen."
+ ],
+ "talk_kitchen_3": [
+  "Hat man rohes Fleisch angefasst, wäscht man die Hände, bevor man zum Beispiel mit dem Gemüse weitermacht."
+ ],
+ "talk_kitchen_4": [
+  "Obst und Gemüse wäscht man gut ab, bevor man es isst."
+ ],
+ "talk_kitchen_5": [
+  "Im Kühlschrank dürfen es höchstens 5 Grad sein. Die Kälte hält die Bakterien vom Wachsen ab."
+ ],
+ "talk_kitchen_6": [
+  "Essensreste kommen schnell in den Kühlschrank. Steht das Essen lange lauwarm, können Bakterien Giftstoffe bilden – und dann hilft es nicht, das Essen wieder aufzuwärmen."
  ],
  "talk_medicine_1": [
   "Medizin kann Tabletten, Saft oder Creme sein. Die Ärztin oder die Apotheke weiß, was passt."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "ein bisschen Erste Hilfe"
  ],
+ "topic_germ_sort": [
+  "Bakterium oder Virus?"
+ ],
  "topic_germs": [
   "Bakterien und Viren"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "Ansteckung und Krankheiten"
+ ],
+ "topic_kitchen": [
+  "Küchenhygiene"
  ],
  "topic_medicine": [
   "Medizin und Antibiotika"

@@ -56,6 +56,9 @@
  "hint_first_aid": [
   "Det første er alltid å hente en voksen."
  ],
+ "hint_germ_sort": [
+  "Antibiotika virker bare mot den ene typen."
+ ],
  "hint_germs": [
   "Bakterier og virus er veldig, veldig små."
  ],
@@ -70,6 +73,9 @@
  ],
  "hint_infections": [
   "Tenk på hvordan det kommer fra én til en annen."
+ ],
+ "hint_kitchen": [
+  "Tenk på hvordan bakteriene kommer inn i maten."
  ],
  "hint_medicine": [
   "Antibiotika virker på bakterier."
@@ -161,6 +167,9 @@
  "opt_eat_now": [
   "spise med en gang"
  ],
+ "opt_eat_unrinsed": [
+  "bare spise det"
+ ],
  "opt_expensive": [
   "de er dyre"
  ],
@@ -197,6 +206,9 @@
  "opt_in_bin": [
   "kaste den i søpla"
  ],
+ "opt_in_fridge": [
+  "i kjøleskapet"
+ ],
  "opt_in_hand": [
   "i hånden"
  ],
@@ -208,6 +220,9 @@
  ],
  "opt_just_plaster": [
   "bare sette på et plaster"
+ ],
+ "opt_just_start": [
+  "bare setter i gang"
  ],
  "opt_keep_quiet": [
   "holde det for seg selv"
@@ -239,6 +254,9 @@
  "opt_never_others": [
   "si nei takk og si det til en voksen"
  ],
+ "opt_on_counter": [
+  "på kjøkkenbenken"
+ ],
  "opt_on_social": [
   "på sosiale medier"
  ],
@@ -259,6 +277,9 @@
  ],
  "opt_rest_drink": [
   "hvile og noe å drikke"
+ ],
+ "opt_rinse_it": [
+  "skylle det"
  ],
  "opt_run_around": [
   "løpe rundt hele dagen"
@@ -335,6 +356,9 @@
  "opt_water_grownup": [
   "lunkent vann og hente en voksen"
  ],
+ "pack_read_here": [
+  "Les her"
+ ],
  "progress_none": [
   "Vi har ikke gått gjennom noe om helse ennå, {name}."
  ],
@@ -410,8 +434,14 @@
  "q_insulin_from": [
   "Ved diabetes type 1 – hvor kommer insulinet fra: utenfra med sprøyter eller en pumpe, eller lager kroppen det selv?"
  ],
+ "q_kitchen_meat": [
+  "Mikkel har skåret kylling og skal nå skjære agurk. Hva gjør han først – vasker hendene, eller bare setter i gang?"
+ ],
  "q_leaflet": [
   "Hvor kan man lese om bivirkningene til en medisin – i pakningsvedlegget eller på sosiale medier?"
+ ],
+ "q_leftovers": [
+  "Hvor skal restene fra middagen stå over natten – i kjøleskapet eller på kjøkkenbenken?"
  ],
  "q_lice_dirty": [
   "Sant eller usant: man får bare lus hvis man er skitten."
@@ -437,11 +467,17 @@
  "q_read_package": [
   "Hvorfor leser den voksne pakningen før man får medisin – fordi det står hvordan den skal brukes, eller fordi den ser fin ut?"
  ],
+ "q_reheat": [
+  "Sant eller usant: mat som har stått lunken for lenge, blir alltid god igjen når man varmer den opp."
+ ],
  "q_resistant_who": [
   "Hvem blir resistent mot antibiotika – bakteriene eller mennesket?"
  ],
  "q_ringworm": [
   "Myte eller fakta: ringorm skyldes ormer."
+ ],
+ "q_rinse_fruit": [
+  "Skal man skylle eplet før man spiser det, eller kan man bare spise det?"
  ],
  "q_share_claim": [
   "Emma ser en video med et overraskende helseråd. Skal hun sjekke det et pålitelig sted først, eller dele det med en gang?"
@@ -457,6 +493,18 @@
  ],
  "q_sneeze_where": [
   "Emil skal nyse. Skal han nyse i ermet eller i hånden?"
+ ],
+ "q_sort_bladder": [
+  "Bakterie eller virus: hva gir urinveisinfeksjon?"
+ ],
+ "q_sort_chickenpox": [
+  "Bakterie eller virus: hva gir vannkopper?"
+ ],
+ "q_sort_flu": [
+  "Bakterie eller virus: hva gir influensa?"
+ ],
+ "q_sort_impetigo": [
+  "Bakterie eller virus: hva gir brennkopper?"
  ],
  "q_stomach_hands": [
   "Når det går omgangssyke – skal man vaske hendene med såpe og vann, eller holder det med antibac?"
@@ -599,8 +647,14 @@
  "step_why_insulin_from": [
   "Utenfra. Ved diabetes type 1 kan ikke kroppen lage insulin selv."
  ],
+ "step_why_kitchen_meat": [
+  "Vasker hendene først. Har man tatt på rått kjøtt, vasker man hendene før man går videre."
+ ],
  "step_why_leaflet": [
   "I pakningsvedlegget som følger med medisinen. Man kan også spørre på apoteket."
+ ],
+ "step_why_leftovers": [
+  "I kjøleskapet. Matrester oppbevares kaldt så bakteriene ikke vokser."
  ],
  "step_why_lice_dirty": [
   "Usant. Alle kan få lus, og vanlig sjampo vasker dem ikke bort. Lus har ingenting med skitt å gjøre."
@@ -626,11 +680,17 @@
  "step_why_read_package": [
   "Fordi det står hvordan medisinen skal brukes. Det gjør man alltid først."
  ],
+ "step_why_reheat": [
+  "Usant. Har bakteriene laget giftstoffer, hjelper det ikke å varme maten opp igjen."
+ ],
  "step_why_resistant_who": [
   "Bakteriene. En resistent bakterie blir ikke drept av det antibiotikumet, så det kan ikke lenger brukes mot den."
  ],
  "step_why_ringworm": [
   "Myte. Ringorm er en soppinfeksjon i huden – den har ingenting med ormer å gjøre."
+ ],
+ "step_why_rinse_fruit": [
+  "Skylle det. Frukt og grønt skylles godt før man spiser det."
  ],
  "step_why_share_claim": [
   "Sjekke det først. Da sprer hun ikke noe som er feil."
@@ -646,6 +706,18 @@
  ],
  "step_why_sneeze_where": [
   "I ermet. Hånden tar på alt mulig etterpå, og da blir viruset med."
+ ],
+ "step_why_sort_bladder": [
+  "Bakterier. Urinveisinfeksjon er en infeksjon med bakterier i urinblæren."
+ ],
+ "step_why_sort_chickenpox": [
+  "Virus. Vannkopper skyldes et virus."
+ ],
+ "step_why_sort_flu": [
+  "Virus. Influensa skyldes influensavirus."
+ ],
+ "step_why_sort_impetigo": [
+  "Bakterier. Brennkopper er en infeksjon med bakterier i huden – derfor har man hvert sitt håndkle."
  ],
  "step_why_stomach_hands": [
   "Såpe og vann. Ved omgangssyke er ikke antibac alene nok."
@@ -758,6 +830,18 @@
  "talk_first_aid_4": [
   "Ved store sår eller store brannskader ringer man {emergency}."
  ],
+ "talk_germ_sort_1": [
+  "Noen sykdommer skyldes bakterier, andre skyldes virus. Det betyr noe, for antibiotika virker bare mot bakterier."
+ ],
+ "talk_germ_sort_2": [
+  "Forkjølelse, influensa og vannkopper skyldes virus."
+ ],
+ "talk_germ_sort_3": [
+  "Brennkopper og urinveisinfeksjon skyldes bakterier."
+ ],
+ "talk_germ_sort_4": [
+  "Om en sykdom skyldes bakterier eller virus, kan man ikke se selv – det finner legen ut av."
+ ],
  "talk_germs_1": [
   "Bakterier og virus er så små at man ikke kan se dem med øynene."
  ],
@@ -826,6 +910,24 @@
  ],
  "talk_infections_5": [
   "Man unngår mye smitte ved å vaske hendene, hoste og nyse i ermet og være hjemme når man er syk."
+ ],
+ "talk_kitchen_1": [
+  "Den vanligste grunnen til at bakterier vokser i maten og gjør oss syke, er dårlig hygiene på kjøkkenet."
+ ],
+ "talk_kitchen_2": [
+  "Man vasker hendene før man lager mat, og før og etter man spiser."
+ ],
+ "talk_kitchen_3": [
+  "Har man tatt på rått kjøtt, vasker man hendene før man går videre med for eksempel grønnsakene."
+ ],
+ "talk_kitchen_4": [
+  "Frukt og grønt skylles godt før man spiser det."
+ ],
+ "talk_kitchen_5": [
+  "I kjøleskapet skal det være høyst 5 grader. Kulden hindrer bakteriene i å vokse."
+ ],
+ "talk_kitchen_6": [
+  "Matrester skal raskt i kjøleskapet. Står maten lunken lenge, kan bakteriene lage giftstoffer – og da hjelper det ikke å varme maten opp igjen."
  ],
  "talk_medicine_1": [
   "Medisin kan være tabletter, mikstur eller krem. Legen eller apoteket vet hva som passer."
@@ -935,6 +1037,9 @@
  "topic_first_aid": [
   "litt førstehjelp"
  ],
+ "topic_germ_sort": [
+  "bakterie eller virus?"
+ ],
  "topic_germs": [
   "bakterier og virus"
  ],
@@ -949,6 +1054,9 @@
  ],
  "topic_infections": [
   "smitte og sykdommer"
+ ],
+ "topic_kitchen": [
+  "kjøkkenhygiene"
  ],
  "topic_medicine": [
   "medisin og antibiotika"

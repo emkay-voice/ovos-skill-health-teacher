@@ -256,14 +256,48 @@
 "step_why_insulin_from": "Utifrån. Vid typ 1-diabetes kan kroppen inte själv göra insulin.",
 "q_party_food": "Jonas har mjölkallergi. På festen – ska man kolla maten tillsammans med honom, eller bara ge honom vad som helst?",
 "step_why_party_food": "Kolla maten tillsammans med honom. Då får han inte något han inte tål.",
-"hint_chronic": "Tänk på vad som hjälper din vän."
+"hint_chronic": "Tänk på vad som hjälper din vän.",
+"topic_kitchen": "köksshygien",
+"topic_germ_sort": "bakterie eller virus?",
+"pack_read_here": "Läs här",
+"talk_kitchen_1": "Den vanligaste orsaken till att bakterier växer i maten och gör oss sjuka är dålig hygien i köket.",
+"talk_kitchen_2": "Man tvättar händerna innan man lagar mat, och före och efter man äter.",
+"talk_kitchen_3": "Har man rört vid rått kött tvättar man händerna innan man fortsätter med till exempel grönsakerna.",
+"talk_kitchen_4": "Frukt och grönt sköljs ordentligt innan man äter det.",
+"talk_kitchen_5": "I kylskåpet får det vara högst 5 grader. Kylan hindrar bakterierna från att växa.",
+"talk_kitchen_6": "Matrester ska snabbt in i kylskåpet. Står maten ljummen länge kan bakterierna göra giftämnen – och då hjälper det inte att värma upp maten igen.",
+"q_kitchen_meat": "Mikkel har skurit kyckling och ska nu skära gurka. Vad gör han först – tvättar händerna, eller sätter bara igång?",
+"step_why_kitchen_meat": "Tvättar händerna först. Har man rört vid rått kött tvättar man händerna innan man fortsätter.",
+"q_leftovers": "Var ska resterna från middagen stå över natten – i kylskåpet eller på köksbänken?",
+"step_why_leftovers": "I kylskåpet. Matrester förvaras kallt så att bakterierna inte växer.",
+"q_reheat": "Sant eller falskt: mat som har stått ljummen för länge blir alltid bra igen när man värmer den.",
+"step_why_reheat": "Falskt. Har bakterierna gjort giftämnen hjälper det inte att värma upp maten igen.",
+"q_rinse_fruit": "Ska man skölja äpplet innan man äter det, eller kan man bara äta det?",
+"step_why_rinse_fruit": "Skölja det. Frukt och grönt sköljs ordentligt innan man äter det.",
+"hint_kitchen": "Tänk på hur bakterierna kommer in i maten.",
+"talk_germ_sort_1": "Vissa sjukdomar orsakas av bakterier, andra av virus. Det spelar roll, för antibiotika fungerar bara mot bakterier.",
+"talk_germ_sort_2": "Förkylning, influensa och vattkoppor orsakas av virus.",
+"talk_germ_sort_3": "Svinkoppor och urinvägsinfektion orsakas av bakterier.",
+"talk_germ_sort_4": "Om en sjukdom orsakas av bakterier eller virus kan man inte se själv – det tar läkaren reda på.",
+"q_sort_flu": "Bakterie eller virus: vad ger influensa?",
+"step_why_sort_flu": "Virus. Influensa orsakas av influensavirus.",
+"q_sort_chickenpox": "Bakterie eller virus: vad ger vattkoppor?",
+"step_why_sort_chickenpox": "Virus. Vattkoppor orsakas av ett virus.",
+"q_sort_impetigo": "Bakterie eller virus: vad ger svinkoppor?",
+"step_why_sort_impetigo": "Bakterier. Svinkoppor är en infektion med bakterier i huden – därför har man en egen handduk.",
+"q_sort_bladder": "Bakterie eller virus: vad ger urinvägsinfektion?",
+"step_why_sort_bladder": "Bakterier. Urinvägsinfektion är en infektion med bakterier i urinblåsan.",
+"hint_germ_sort": "Antibiotika fungerar bara mot den ena sorten."
 },
 "O": {
 "wash_first": [
 "tvätta händerna först",
 "tvätta händerna",
 "tvätta",
-"först tvätta"
+"först tvätta",
+"tvättar händerna",
+"tvättar händerna först",
+"han tvättar händerna"
 ],
 "eat_now": [
 "äta direkt",
@@ -683,6 +717,33 @@
 "ge honom vad som helst",
 "vad som helst",
 "bara ge honom"
+],
+"just_start": [
+"sätter bara igång",
+"sätter igång",
+"bara börja",
+"börja"
+],
+"in_fridge": [
+"i kylskåpet",
+"kylskåpet",
+"kylen"
+],
+"on_counter": [
+"på köksbänken",
+"köksbänken",
+"på bänken"
+],
+"rinse_it": [
+"skölja det",
+"skölja",
+"tvätta det",
+"skölja äpplet"
+],
+"eat_unrinsed": [
+"bara äta det",
+"äta det",
+"bara äta"
 ]
 },
 "V": {
@@ -884,6 +945,19 @@
 "typ 1-diabetes",
 "födoämnesallergi",
 "allergi"
+],
+"topic_kitchen.voc": [
+"köksshygien",
+"köket",
+"hygien i köket",
+"rått kött",
+"matrester",
+"kylskåpet"
+],
+"topic_germ_sort.voc": [
+"bakterie eller virus",
+"bakterier eller virus",
+"sortera bakterier och virus"
 ]
 },
 "SKILL": {
