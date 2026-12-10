@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Esfregue o sabão por 15 a 20 segundos – as palmas, as costas das mãos, entre os dedos, em volta dos polegares, as pontas dos dedos e os pulsos. Depois enxágue e seque. É o que diz a autoridade de saúde dinamarquesa Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Isso a farmácia ou o médico podem responder – também está na embalagem ou na receita. Quer o número?"
- ],
  "refer_dose_short": [
   "Quanto remédio tomar a farmácia ou o médico podem responder – também está na embalagem ou na receita."
  ],
  "refer_numbers": [
   "Aqui estão os números."
  ],
- "refer_sick": [
-  "Eu não consigo dizer se alguém está doente – o médico consegue. Conte para um adulto. Quer o número?"
+ "refer_offer": [
+  "Quer o número?"
  ],
  "refer_sick_short": [
   "Eu não consigo dizer se alguém está doente – o médico consegue. Conte para um adulto."

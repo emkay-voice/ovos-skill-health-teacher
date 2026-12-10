@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Igurtzi xaboia 15 eta 20 segundo artean – ahurrak, eskuen bizkarra, hatz artean, erpuruen inguruan, hatz-puntak eta eskumuturrak. Gero urberritu eta lehortu. Hala dio Sundhedsstyrelsen osasun-agintaritza daniarrak."
  ],
- "refer_dose": [
-  "Horri farmaziak edo medikuak erantzun diezaioke – kutxan edo errezetan ere badago. Zenbakia nahi duzu?"
- ],
  "refer_dose_short": [
   "Zenbat botika hartu farmaziak edo medikuak esan dezake – kutxan edo errezetan ere badago."
  ],
  "refer_numbers": [
   "Hona hemen zenbakiak."
  ],
- "refer_sick": [
-  "Ezin dut esan norbait gaixo dagoen – medikuak bai. Esan heldu bati. Zenbakia nahi duzu?"
+ "refer_offer": [
+  "Zenbakia nahi duzu?"
  ],
  "refer_sick_short": [
   "Ezin dut esan norbait gaixo dagoen – medikuak bai. Esan heldu bati."

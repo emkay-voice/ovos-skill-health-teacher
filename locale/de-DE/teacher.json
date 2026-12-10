@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Reib die Seife 15 bis 20 Sekunden ein – Handflächen, Handrücken, zwischen den Fingern, um die Daumen, die Fingerspitzen und die Handgelenke. Danach abspülen und abtrocknen. Das schreibt die dänische Gesundheitsbehörde Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Das kann die Apotheke oder die Ärztin beantworten – es steht auch auf der Packung oder dem Rezept. Möchtest du die Nummer?"
- ],
  "refer_dose_short": [
   "Wie viel Medizin man nimmt, kann die Apotheke oder die Ärztin beantworten – es steht auch auf der Packung oder dem Rezept."
  ],
  "refer_numbers": [
   "Hier sind die Nummern."
  ],
- "refer_sick": [
-  "Ob jemand krank ist, kann ich nicht beantworten – das kann die Ärztin. Sag es einem Erwachsenen. Möchtest du die Nummer?"
+ "refer_offer": [
+  "Möchtest du die Nummer?"
  ],
  "refer_sick_short": [
   "Ob jemand krank ist, kann ich nicht beantworten – das kann die Ärztin. Sag es einem Erwachsenen."

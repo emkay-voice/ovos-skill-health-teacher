@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Frotte le savon pendant 15 à 20 secondes – les paumes, le dos des mains, entre les doigts, autour des pouces, le bout des doigts et les poignets. Ensuite, rince et sèche. C'est ce qu'écrit l'autorité sanitaire danoise Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "La pharmacie ou le médecin peut répondre à ça – c'est aussi écrit sur la boîte ou l'ordonnance. Tu veux le numéro ?"
- ],
  "refer_dose_short": [
   "La quantité de médicament à prendre, la pharmacie ou le médecin peut répondre – c'est aussi écrit sur la boîte ou l'ordonnance."
  ],
  "refer_numbers": [
   "Voici les numéros."
  ],
- "refer_sick": [
-  "Je ne peux pas dire si quelqu'un est malade – le médecin, lui, peut. Dis-le à un adulte. Tu veux le numéro ?"
+ "refer_offer": [
+  "Tu veux le numéro ?"
  ],
  "refer_sick_short": [
   "Je ne peux pas dire si quelqu'un est malade – le médecin, lui, peut. Dis-le à un adulte."

@@ -1765,12 +1765,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -1783,7 +1777,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4755,12 +4749,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -4773,7 +4761,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -7745,12 +7733,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -7763,7 +7745,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10735,12 +10717,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -10753,7 +10729,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -13725,12 +13701,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -13743,7 +13713,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -16715,12 +16685,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -16733,7 +16697,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -19705,12 +19669,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -19723,7 +19681,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -22695,12 +22653,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -22713,7 +22665,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -25685,12 +25637,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -25703,7 +25649,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -28675,12 +28621,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -28693,7 +28633,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -31665,12 +31605,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -31683,7 +31617,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -34655,12 +34589,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -34673,7 +34601,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -37645,12 +37573,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -37663,7 +37585,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -40635,12 +40557,6 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_dose": {
-   "reviewed": false,
-   "by": null,
-   "role": null,
-   "date": null
-  },
   "teacher.json:refer_dose_short": {
    "reviewed": false,
    "by": null,
@@ -40653,7 +40569,7 @@
    "role": null,
    "date": null
   },
-  "teacher.json:refer_sick": {
+  "teacher.json:refer_offer": {
    "reviewed": false,
    "by": null,
    "role": null,

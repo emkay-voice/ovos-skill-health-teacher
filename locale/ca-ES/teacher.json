@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Frega el sabó entre 15 i 20 segons – els palmells, el dors de les mans, entre els dits, al voltant dels polzes, les puntes dels dits i els canells. Després esbandeix i eixuga't. Ho explica l'autoritat sanitària danesa Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Això t'ho pot dir la farmàcia o el metge – també és a la capsa o a la recepta. Vols el número?"
- ],
  "refer_dose_short": [
   "Quant medicament s'ha de prendre t'ho pot dir la farmàcia o el metge – també és a la capsa o a la recepta."
  ],
  "refer_numbers": [
   "Aquí tens els números."
  ],
- "refer_sick": [
-  "No puc dir si algú està malalt – el metge sí que pot. Digues-ho a un adult. Vols el número?"
+ "refer_offer": [
+  "Vols el número?"
  ],
  "refer_sick_short": [
   "No puc dir si algú està malalt – el metge sí que pot. Digues-ho a un adult."

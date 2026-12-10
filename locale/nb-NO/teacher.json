@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Gni inn såpen i 15 til 20 sekunder – håndflatene, håndbaken, mellom fingrene, rundt tomlene, fingertuppene og håndleddene. Skyll og tørk etterpå. Det skriver det danske Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Det kan apoteket eller legen svare på – det står også på pakningen eller resepten. Vil du ha nummeret?"
- ],
  "refer_dose_short": [
   "Hvor mye medisin man skal ta, kan apoteket eller legen svare på – det står også på pakningen eller resepten."
  ],
  "refer_numbers": [
   "Her er numrene."
  ],
- "refer_sick": [
-  "Om noen er syk, kan jeg ikke svare på – det kan legen. Si det til en voksen. Vil du ha nummeret?"
+ "refer_offer": [
+  "Vil du ha nummeret?"
  ],
  "refer_sick_short": [
   "Om noen er syk, kan jeg ikke svare på – det kan legen. Si det til en voksen."

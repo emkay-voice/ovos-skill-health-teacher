@@ -41,6 +41,7 @@ from os.path import dirname, join
 
 from ovos_bus_client.message import Message
 from ovos_teacher_core import report
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE
 from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.skill import TeacherSkill, default_parse
@@ -157,27 +158,40 @@ class HealthTeacherSkill(TeacherSkill):
             return "refer_sick"
         return None
 
-    def refer(self, key: str):
-        """The kind referral, then the numbers if they are wanted."""
+    def referral_answer(self, key: str) -> Answer:
+        """The kind referral – at full confidence, so no other skill answers a
+        dose or "am I ill?" with a number – and "would you like the number?"."""
         r = self._teacher().renderer
-        if self.ask_yesno(r.line(key)) == "yes":
-            self.say_care(poison=key == "refer_dose")
+        a = Answer(r.pair("care_title")[1], kind=key, conf=1.0)
+        a.add(r.pair(key + "_short"))
+        a.offer, a.then = "refer_offer", "care"
+        return a
 
-    def say_care(self, poison: bool = False):
-        r = self._teacher().renderer
-        title = r.pair("care_title")[1]
-        for said, written, drawing in care_lines(r, self.care(), poison):
-            self.show_board({"title": title, "lines": [written], "current": written, "drawing": drawing})
-            self.say(said)
+    def care_answer(self, poison: bool = False) -> Answer:
+        """Who to call, a line each, with the emergency number big on the board
+        and where and when it was checked under it."""
+        r, care = self._teacher().renderer, self.care()
+        lines = care_lines(r, care, poison)
+        # one drawing for the whole answer: the emergency number's card (a card per number:
+        # emkay-voice/ovos-teacher-core#61)
+        cards = [d for _, _, d in lines if d]
+        card = next((d for d in cards if d["number"] == care.get("emergency")), cards[0] if cards else None)
+        a = Answer(r.pair("care_title")[1], kind="care_poison" if poison else "care", conf=0.95, drawing=card)
+        for said, written, _ in lines:
+            a.add((said, written))
+        return a
+
+    def then_care(self, data: dict):
+        self.say_answer(self.care_answer(poison=data.get("answer_kind") in ("refer_dose", "care_poison")))
 
     def handle_medicine_question(self, message):
-        self.refer("refer_dose")
+        self.say_answer(self.referral_answer("refer_dose"))
 
     def handle_sick_question(self, message):
-        self.refer("refer_sick")
+        self.say_answer(self.referral_answer("refer_sick"))
 
     def handle_care_numbers(self, message):
-        self.say_care(poison=True)
+        self.say_answer(self.care_answer(poison=True))
 
     # ---- the talks ----------------------------------------------------------------
     def covered(self, learner: dict, topic: str):
@@ -206,7 +220,7 @@ class HealthTeacherSkill(TeacherSkill):
         utterance = message.data.get("utterance", "")
         key = self.referral(utterance)
         if key:
-            self.refer(key)                 # "teach me how much paracetamol …": never a dose
+            self.say_answer(self.referral_answer(key))   # "teach me how much paracetamol …": never a dose
             return
         learner = self._learner()
         if not learner:
@@ -314,11 +328,9 @@ class HealthTeacherSkill(TeacherSkill):
         "how do vaccines work?", "how long should you wash your hands?"."""
         key = self.referral(utterance)
         if key:
-            return {"answer": self._teacher().renderer.line(key), "conf": 1.0, "then": "care",
-                    "poison": key == "refer_dose", "lesson": False}
+            return self.referral_answer(key)
         if self._said(utterance, "ask_care", self.lang):
-            lines = care_lines(self._teacher().renderer, self.care(), True)
-            return {"answer": " ".join(s for s, _, _ in lines), "conf": 0.95, "lesson": False}
+            return self.care_answer(poison=True)
         best, found = 0, None
         for voc, entry in QUESTIONS.items():
             n = self._said(utterance, voc, self.lang)
@@ -326,32 +338,25 @@ class HealthTeacherSkill(TeacherSkill):
                 best, found = n, entry
         if not found:
             return None
-        key, offer, then = found
+        key, offer, topic = found
         r = self._teacher().renderer
-        data = {"answer": r.line(key), "conf": 0.9, "then": then, "lesson": False, "offer": offer}
-        if offer == "qa_offer_talk":
-            data["offer_data"] = {"topic": r.line("topic_" + then)}
-        return data
+        if topic == "wash":
+            a = Answer(r.pair("wash_title")[1], kind=key, conf=0.9)
+            a.offer, a.then = offer, "wash"
+        else:
+            a = Answer(r.pair("topic_" + topic)[1], kind=key, conf=0.9)
+            a.offer, a.then = offer, "talk"
+            a.offer_data = {"topic": r.line("topic_" + topic), "eid": topic}
+        return a.add(r.pair(key))
 
-    def handle_question_action(self, message):
-        """The referral ends with "would you like the number?" – asked as the
-        question itself, and a yes gives the numbers (no other offer after it)."""
-        data = dict(message.data.get("callback_data") or {})
-        if message.data.get("skill_id") == self.skill_id and data.get("then") == "care":
-            self.activate()
-            if self.ask_yesno(data["answer"]) == "yes":
-                self.say_care(poison=bool(data.get("poison")))
-            return
-        super().handle_question_action(message)
+    def then_wash(self, data: dict):
+        self.handle_handwash(Message("health.wash"))
 
-    def after_answer(self, data: dict):
-        then = data.get("then")
-        if then == "wash":
-            self.handle_handwash(Message("health.wash"))
-        elif then in self.engines:
-            learner = self._learner()
-            if learner:
-                self.start_talk(learner, then)
+    def then_talk(self, data: dict):
+        eid = (data.get("offer_data") or {}).get("eid")
+        learner = self._learner() if eid in self.engines else None
+        if learner:
+            self.start_talk(learner, eid)
 
     # ---- what a parent sees: only the topics gone through --------------------------
     def section(self, learner) -> dict:

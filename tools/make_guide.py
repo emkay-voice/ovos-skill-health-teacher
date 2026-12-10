@@ -325,8 +325,9 @@ def wash_page(L):
     for step in WASH:
         out += [f"> {L.text('wash_' + step)}", "", f"![{step}](../screens/wash-{step}.svg)", ""]
     out += [f"> {L.text('wash_done')}", ""]
-    out += [f"## {w['refer']}", "", w["refer_intro"], "", w["dose_ask"], "", L.sentence("refer_dose"),
-            w["sick_ask"], "", L.sentence("refer_sick"), f"> {L.text('refer_numbers')}", ""]
+    out += [f"## {w['refer']}", "", w["refer_intro"], "", w["dose_ask"], "", L.sentence("refer_dose_short"),
+            f"> {L.text('refer_offer')}", "", w["sick_ask"], "", L.sentence("refer_sick_short"),
+            f"> {L.text('refer_offer')}", "", f"> {L.text('refer_numbers')}", ""]
     out += L.care_lines() + [""]
     out += [f"## {w['poison']}", "", w["poison_ask"], ""]
     for key in ("poison_heard", "poison_emergency", "poison_line"):

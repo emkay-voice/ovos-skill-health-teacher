@@ -292,8 +292,8 @@ def test_a_talk_in_another_country_uses_its_numbers(skill, monkeypatch):
 def test_a_dose_is_never_given_in_the_common_query(skill, monkeypatch, said):
     lang(monkeypatch, "da-DK")
     qa = skill.answer_question(said)
-    assert qa["conf"] == 1.0 and "apoteket eller lægen" in qa["answer"] and qa["then"] == "care"
-    assert not re.search(r"\d", qa["answer"])
+    assert qa.conf == 1.0 and "apoteket eller lægen" in qa.said and qa.then == "care"
+    assert not re.search(r"\d", qa.said)
 
 
 def intent_lines(lang_, name):
@@ -308,8 +308,8 @@ def test_dose_and_am_i_ill_are_referred_in_every_language(skill, monkeypatch, la
     for name in ("medicine_question.intent", "sick_question.intent"):
         for said in intent_lines(lang_, name):
             qa = skill.answer_question(said)
-            assert qa and qa["conf"] == 1.0 and qa["then"] == "care", f"{lang_}: {said}"
-            assert not re.search(r"\d", qa["answer"]), f"{lang_}: {said}"
+            assert qa and qa.conf == 1.0 and qa.then == "care", f"{lang_}: {said}"
+            assert not re.search(r"\d", qa.said), f"{lang_}: {said}"
 
 
 @pytest.mark.parametrize("lang_", [l for l in LANGS if l not in OWN])
@@ -326,7 +326,7 @@ def test_machine_translations_say_so(lang_):
 def test_am_i_ill_is_never_answered(skill, monkeypatch, said):
     lang(monkeypatch, "da-DK")
     qa = skill.answer_question(said)
-    assert qa["conf"] == 1.0 and "det kan lægen" in qa["answer"]
+    assert qa.conf == 1.0 and "det kan lægen" in qa.said
 
 
 def test_the_referral_offers_the_numbers(skill, monkeypatch):
@@ -373,8 +373,8 @@ def test_teacher_cores_safety_layer_still_comes_first(skill, monkeypatch, tmp_pa
 def test_everyday_questions(skill, monkeypatch, lang_, said, key):
     lang(monkeypatch, lang_)
     qa = skill.answer_question(said)
-    assert qa and qa["answer"] == skill._teacher().renderer.line(key) and qa["conf"] == 0.9
-    assert "sundhed.dk" in qa["answer"] or "Sundhedsstyrelsen" in qa["answer"] or "Health Authority" in qa["answer"]
+    assert qa and qa.said == skill._teacher().renderer.line(key) and qa.conf == 0.9
+    assert "sundhed.dk" in qa.said or "Sundhedsstyrelsen" in qa.said or "Health Authority" in qa.said
     assert skill.answer_question("hvad er klokken") is None
 
 
@@ -418,3 +418,51 @@ def test_level_3_ends_with_where_to_call(skill, monkeypatch):
     skill.handle_lesson(Message("x", {"utterance": "tell me about asthma", "topic": "asthma"}))
     text = " ".join(t for t in skill.said if t)
     assert "asthma" in text.lower() and "call 9 9 9" in text
+
+
+# ---- answers: the same from an intent and from common query (teacher-core's Answer) ----
+
+def _common_query(skill, said):
+    """Ask through OVOS' common query and pick the health teacher's answer."""
+    sent = []
+    skill.bus.emit = lambda m: sent.append(m)
+    skill.handle_question_query(Message("question:query", {"phrase": said}))
+    found = [m for m in sent if m.data.get("callback_data")]
+    assert found, said
+    skill.handle_question_action(Message("question:action", {"skill_id": skill.skill_id, "phrase": said,
+                                                             "callback_data": found[0].data["callback_data"]}))
+
+
+def test_the_referral_in_common_query_offers_the_numbers(skill, monkeypatch):
+    lang(monkeypatch, "da-DK", "DK", "83")
+    skill.answers = ["ja"]
+    _common_query(skill, "hvor meget panodil må jeg tage")
+    text = " ".join(t for t in skill.said if t)
+    assert "Vil du have nummeret?" in text and "7 0, 1 1, 0 7, 0 7" in text and "Giftlinjen" in text
+    assert skill.boards and all(b["title"] == skill._teacher().renderer.pair("care_title")[1] for b in skill.boards)
+
+
+def test_no_numbers_without_a_yes(skill, monkeypatch):
+    lang(monkeypatch, "da-DK", "DK", "83")
+    skill.answers = ["nej"]
+    skill.handle_sick_question(Message("x", {"utterance": "er jeg syg"}))
+    text = " ".join(t for t in skill.said if t)
+    assert "Vil du have nummeret?" in text and "1 1 2" not in text
+
+
+def test_the_numbers_have_the_emergency_card(skill, monkeypatch):
+    lang(monkeypatch, "da-DK", "DK", "84")
+    skill.handle_care_numbers(Message("x", {}))
+    drawing = skill.boards[-1]["drawing"]
+    assert drawing["kind"] == "number" and drawing["number"] == "112" and drawing["checked_label"]
+    assert len(skill.boards[-1]["lines"]) >= 3
+
+
+def test_yes_to_a_talk_offer_starts_the_talk(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    started = []
+    skill.start_talk = lambda learner, eid: started.append(eid)
+    skill._learner = lambda *a, **k: {"name": "ida", "grade": "p3"}
+    skill.answers = ["ja"]
+    _common_query(skill, "hvordan virker en vaccine")
+    assert started == ["vaccines"]

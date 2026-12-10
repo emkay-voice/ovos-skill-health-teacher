@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Frota el jabón entre 15 y 20 segundos – las palmas, el dorso de las manos, entre los dedos, alrededor de los pulgares, las yemas de los dedos y las muñecas. Después aclara y sécate. Así lo explica la autoridad sanitaria danesa Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Eso te lo puede decir la farmacia o el médico – también está en la caja o en la receta. ¿Quieres el número?"
- ],
  "refer_dose_short": [
   "Cuánta medicina hay que tomar te lo puede decir la farmacia o el médico – también está en la caja o en la receta."
  ],
  "refer_numbers": [
   "Aquí tienes los números."
  ],
- "refer_sick": [
-  "No puedo decir si alguien está enfermo – el médico sí puede. Díselo a un adulto. ¿Quieres el número?"
+ "refer_offer": [
+  "¿Quieres el número?"
  ],
  "refer_sick_short": [
   "No puedo decir si alguien está enfermo – el médico sí puede. Díselo a un adulto."

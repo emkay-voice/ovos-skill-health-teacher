@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Rub the soap in for 15 to 20 seconds – your palms, the backs of your hands, between your fingers, round your thumbs, your fingertips and your wrists. Then rinse and dry. That's what the Danish Health Authority says."
  ],
- "refer_dose": [
-  "The pharmacy or the doctor can answer that – it's also on the package or the prescription. Would you like the number?"
- ],
  "refer_dose_short": [
   "How much medicine to take is something the pharmacy or the doctor can answer – it's also on the package or the prescription."
  ],
  "refer_numbers": [
   "Here are the numbers."
  ],
- "refer_sick": [
-  "I can't tell whether someone is ill – the doctor can. Tell a grown-up. Would you like the number?"
+ "refer_offer": [
+  "Would you like the number?"
  ],
  "refer_sick_short": [
   "I can't tell whether someone is ill – the doctor can. Tell a grown-up."

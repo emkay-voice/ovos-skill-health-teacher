@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Sæben skal gnides ind i 15 til 20 sekunder – i håndfladerne, på håndryggen, mellem fingrene, om tommelfingrene, på fingerspidserne og om håndleddene. Så skyller og tørrer man. Det skriver Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Det kan apoteket eller lægen svare på – det står også på pakken eller recepten. Vil du have nummeret?"
- ],
  "refer_dose_short": [
   "Hvor meget medicin man skal have, kan apoteket eller lægen svare på – det står også på pakken eller recepten."
  ],
  "refer_numbers": [
   "Her er numrene."
  ],
- "refer_sick": [
-  "Om nogen er syg, kan jeg ikke svare på – det kan lægen. Sig det til en voksen. Vil du have nummeret?"
+ "refer_offer": [
+  "Vil du have nummeret?"
  ],
  "refer_sick_short": [
   "Om nogen er syg, kan jeg ikke svare på – det kan lægen. Sig det til en voksen."

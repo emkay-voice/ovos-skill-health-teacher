@@ -563,17 +563,14 @@
  "qa_wash_long": [
   "Fregar o xabón entre 15 e 20 segundos – as palmas, o dorso das mans, entre os dedos, arredor dos polgares, as xemas dos dedos e os pulsos. Despois enxágua e sécate. Así o explica a autoridade sanitaria dinamarquesa Sundhedsstyrelsen."
  ],
- "refer_dose": [
-  "Iso pódecho dicir a farmacia ou o médico – tamén está na caixa ou na receita. Queres o número?"
- ],
  "refer_dose_short": [
   "Canto medicamento hai que tomar pódecho dicir a farmacia ou o médico – tamén está na caixa ou na receita."
  ],
  "refer_numbers": [
   "Aquí tes os números."
  ],
- "refer_sick": [
-  "Non podo dicir se alguén está enfermo – o médico si pode. Dillo a un adulto. Queres o número?"
+ "refer_offer": [
+  "Queres o número?"
  ],
  "refer_sick_short": [
   "Non podo dicir se alguén está enfermo – o médico si pode. Dillo a un adulto."
