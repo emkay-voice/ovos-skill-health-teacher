@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Quand le médecin est fermé, on peut appeler {after_hours} au {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "Quand le médecin est fermé, on peut appeler {after_hours}. Le numéro est sur {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Quand le médecin est fermé, on peut appeler {after_hours}."
+ ],
+ "care_checked": [
+  "Vérifié le {date} · {site}"
+ ],
+ "care_doctor": [
+  "L'adulte peut appeler votre médecin traitant."
+ ],
+ "care_emergency": [
+  "Si quelqu'un est en danger maintenant, appelle le {emergency}."
+ ],
+ "care_emergency_name": [
+  "Urgences"
+ ],
+ "care_intro": [
+  "Si tu tombes malade ou si tu te fais mal, dis-le à un adulte."
+ ],
+ "care_poison": [
+  "Si quelqu'un a avalé quelque chose qu'il ne fallait pas, appelle {poison} au {poison_number}."
+ ],
+ "care_title": [
+  "Où appeler"
+ ],
+ "close_hands_1": [
+  "Tu veux t'entraîner ? Dis « on se lave les mains », et je me lave les mains avec toi."
+ ],
+ "close_medicine_1": [
+  "N'oublie pas : les médicaments, seulement d'un adulte, et les questions sur les médicaments, à la pharmacie ou au médecin."
+ ],
+ "close_medicine_safety_1": [
+  "La quantité de médicament à prendre est écrite sur la boîte ou l'ordonnance. La pharmacie ou le médecin répond aux questions sur les médicaments."
+ ],
+ "hint_being_sick": [
+  "Pense à ce dont le corps a besoin pour guérir."
+ ],
+ "hint_clean": [
+  "Pense à l'endroit où les microbes peuvent se cacher."
+ ],
+ "hint_doctor_vaccine": [
+  "Un vaccin aide à protéger le corps."
+ ],
+ "hint_first_aid": [
+  "La première chose, c'est toujours d'aller chercher un adulte."
+ ],
+ "hint_germs": [
+  "Les bactéries et les virus sont tout, tout petits."
+ ],
+ "hint_hands": [
+  "Pense à l'endroit où la saleté peut se cacher."
+ ],
+ "hint_immune": [
+  "Le corps a ses propres défenseurs."
+ ],
+ "hint_infections": [
+  "Pense à comment ça passe d'une personne à l'autre."
+ ],
+ "hint_medicine": [
+  "Les antibiotiques agissent sur les bactéries."
+ ],
+ "hint_medicine_safety": [
+  "Les médicaments, on les reçoit seulement d'un adulte."
+ ],
+ "hint_sneeze": [
+  "Pense à ce que la main touche après."
+ ],
+ "hint_vaccines": [
+  "Un vaccin apprend quelque chose au corps."
+ ],
+ "opt_a_friend": [
+  "un copain"
+ ],
+ "opt_a_grownup": [
+  "un adulte"
+ ],
+ "opt_all_done": [
+  "il a fini"
+ ],
+ "opt_bacteria": [
+  "bactérie"
+ ],
+ "opt_be_quiet": [
+  "il faut rester silencieux"
+ ],
+ "opt_broken": [
+  "le système immunitaire est cassé"
+ ],
+ "opt_by_itself": [
+  "il arrive tout seul"
+ ],
+ "opt_call_emergency": [
+  "appeler les secours"
+ ],
+ "opt_can_see": [
+  "oui"
+ ],
+ "opt_clean_plaster": [
+  "le laver et mettre un pansement"
+ ],
+ "opt_clean_towel": [
+  "une serviette propre pour chacun"
+ ],
+ "opt_colour": [
+  "ils donnent sa couleur au sang"
+ ],
+ "opt_cough_hands": [
+  "par la toux, les éternuements et les mains"
+ ],
+ "opt_defend": [
+  "ils défendent le corps"
+ ],
+ "opt_eat_now": [
+  "manger tout de suite"
+ ],
+ "opt_expensive": [
+  "ils sont chers"
+ ],
+ "opt_fact": [
+  "réalité"
+ ],
+ "opt_false": [
+  "faux"
+ ],
+ "opt_free": [
+  "ils sont gratuits"
+ ],
+ "opt_get_grownup": [
+  "aller chercher un adulte"
+ ],
+ "opt_go_anyway": [
+  "aller quand même à l'école"
+ ],
+ "opt_how_to_use": [
+  "elle dit comment l'utiliser"
+ ],
+ "opt_in_hand": [
+  "dans sa main"
+ ],
+ "opt_in_sleeve": [
+  "dans sa manche"
+ ],
+ "opt_just_plaster": [
+  "juste un pansement"
+ ],
+ "opt_keep_quiet": [
+  "le garder pour lui"
+ ],
+ "opt_leave_dirt": [
+  "laisser la terre dedans"
+ ],
+ "opt_looks_nice": [
+  "elle est jolie"
+ ],
+ "opt_makes_sick": [
+  "pour tomber malades"
+ ],
+ "opt_many_viruses": [
+  "il existe beaucoup de virus du rhume différents"
+ ],
+ "opt_may_ask": [
+  "on peut poser des questions"
+ ],
+ "opt_missing_spots": [
+  "il a oublié ses pouces et entre ses doigts"
+ ],
+ "opt_myself": [
+  "moi-même"
+ ],
+ "opt_myth": [
+  "mythe"
+ ],
+ "opt_never_others": [
+  "dire non merci et le dire à un adulte"
+ ],
+ "opt_palms_enough": [
+  "les paumes suffisent"
+ ],
+ "opt_pharmacy_doctor": [
+  "la pharmacie ou le médecin"
+ ],
+ "opt_play_on": [
+  "continuer à jouer"
+ ],
+ "opt_protects": [
+  "pour être protégés"
+ ],
+ "opt_quick_splash": [
+  "un petit coup d'eau"
+ ],
+ "opt_rest_drink": [
+  "du repos et quelque chose à boire"
+ ],
+ "opt_run_around": [
+  "courir partout toute la journée"
+ ],
+ "opt_share_ok": [
+  "prendre le comprimé"
+ ],
+ "opt_shared_towel": [
+  "la grande, ça va"
+ ],
+ "opt_soap_water": [
+  "l'eau et le savon"
+ ],
+ "opt_song_long": [
+  "aussi longtemps qu'une petite chanson"
+ ],
+ "opt_spirit_only": [
+  "gel hydroalcoolique"
+ ],
+ "opt_stay_home": [
+  "rester à la maison"
+ ],
+ "opt_tell_grownup": [
+  "le dire à un adulte"
+ ],
+ "opt_too_small": [
+  "non, il est trop petit"
+ ],
+ "opt_trains": [
+  "il entraîne le système immunitaire"
+ ],
+ "opt_true": [
+  "vrai"
+ ],
+ "opt_try_one": [
+  "en goûter un"
+ ],
+ "opt_virus": [
+  "virus"
+ ],
+ "opt_wait_see": [
+  "attendre de voir"
+ ],
+ "opt_wash_after": [
+  "se laver les mains"
+ ],
+ "opt_wash_first": [
+  "se laver les mains d'abord"
+ ],
+ "opt_wash_tips": [
+  "le bout des doigts aussi"
+ ],
+ "opt_water_grownup": [
+  "l'eau tiède et aller chercher un adulte"
+ ],
+ "poison_emergency": [
+  "Si quelqu'un va mal ou ne se réveille pas, appelle le {emergency} maintenant."
+ ],
+ "poison_heard": [
+  "C'est bien de le dire. Va chercher un adulte tout de suite."
+ ],
+ "poison_line": [
+  "L'adulte peut appeler {poison} au {poison_number}. Ils savent quoi faire."
+ ],
+ "poison_no_line": [
+  "L'adulte peut appeler le médecin et raconter ce qui s'est passé."
+ ],
+ "progress_none": [
+  "Nous n'avons encore rien vu sur la santé, {name}."
+ ],
+ "progress_talked": [
+  "{name} et moi avons vu {topics}."
+ ],
+ "q_after_nose": [
+  "Sofie s'est mouchée. Et maintenant – se laver les mains, ou continuer à jouer ?"
+ ],
+ "q_antibiotics_cold": [
+  "Mythe ou réalité : les antibiotiques soignent le rhume."
+ ],
+ "q_ask_doctor": [
+  "Peut-on poser des questions au médecin, ou faut-il rester silencieux ?"
+ ],
+ "q_ask_who": [
+  "Qui peut dire combien de médicament prendre – la pharmacie ou le médecin, ou un copain ?"
+ ],
+ "q_before_food": [
+  "Ida a joué dans le jardin, et maintenant c'est l'heure du repas. Doit-elle d'abord se laver les mains, ou manger tout de suite ?"
+ ],
+ "q_big_burn": [
+  "Quelqu'un s'est gravement brûlé sur une grande partie du bras. Appelle-t-on le {emergency}, ou met-on juste un pansement ?"
+ ],
+ "q_burn_water": [
+  "Asta s'est brûlé le doigt sur une casserole chaude. Que fait-on – passer le doigt sous l'eau tiède qui coule et aller chercher un adulte, ou attendre de voir ?"
+ ],
+ "q_chickenpox_once": [
+  "Vrai ou faux : la plupart des gens qui ont eu la varicelle sont immunisés pour toute la vie."
+ ],
+ "q_cold_cause": [
+  "Bactérie ou virus : qu'est-ce qui donne le rhume ?"
+ ],
+ "q_cold_goes": [
+  "Vrai ou faux : un rhume passe en général tout seul."
+ ],
+ "q_cold_rest": [
+  "Lærke est enrhumée. Qu'est-ce qui aide le mieux le corps – du repos et quelque chose à boire, ou courir partout toute la journée ?"
+ ],
+ "q_forgotten_spots": [
+  "Noah ne lave que l'intérieur de ses mains. A-t-il oublié ses pouces et entre ses doigts, ou a-t-il fini ?"
+ ],
+ "q_found_pills": [
+  "Ton petit frère a trouvé une boîte de comprimés sur la table. Que fais-tu – tu vas chercher un adulte tout de suite, ou tu en goûtes un ?"
+ ],
+ "q_friends_medicine": [
+  "Freja a mal à la tête. Son amie dit : « Tu peux prendre un de mes comprimés. » Freja doit-elle dire non merci et le dire à un adulte, ou prendre le comprimé ?"
+ ],
+ "q_germs_see": [
+  "Peut-on voir un virus avec les yeux ? Non, il est trop petit – ou oui ?"
+ ],
+ "q_germs_spread": [
+  "Comment un rhume passe-t-il d'une personne à l'autre – par la toux, les éternuements et les mains, ou arrive-t-il tout seul ?"
+ ],
+ "q_good_bacteria": [
+  "Vrai ou faux : toutes les bactéries sont dangereuses."
+ ],
+ "q_lice_dirty": [
+  "Vrai ou faux : on n'attrape des poux que si on est sale."
+ ],
+ "q_many_colds": [
+  "Pourquoi peut-on attraper des rhumes encore et encore – parce qu'il existe beaucoup de virus du rhume différents, ou parce que le système immunitaire est cassé ?"
+ ],
+ "q_memory_cells": [
+  "Vrai ou faux : le corps peut se souvenir d'une maladie qu'il a déjà eue."
+ ],
+ "q_nails_dirt": [
+  "Clara a de la saleté sous les ongles. Doit-elle aussi laver le bout de ses doigts, ou les paumes suffisent-elles ?"
+ ],
+ "q_own_towel": [
+  "Dans la classe, il y a une grande serviette que tout le monde utilise. Une serviette propre pour chacun, c'est mieux, ou la grande, ça va ?"
+ ],
+ "q_read_package": [
+  "Pourquoi l'adulte lit-il la boîte avant qu'on prenne un médicament – parce qu'elle dit comment l'utiliser, ou parce qu'elle est jolie ?"
+ ],
+ "q_sick_home": [
+  "Malte a de la fièvre et ne se sent pas bien. Doit-il rester à la maison, ou aller quand même à l'école ?"
+ ],
+ "q_small_cut": [
+  "Sebastian s'est un peu écorché le genou. Quelle est la bonne étape suivante – le laver et mettre un pansement, ou laisser la terre dedans ?"
+ ],
+ "q_sneeze_where": [
+  "Emil va éternuer. Doit-il éternuer dans sa manche ou dans sa main ?"
+ ],
+ "q_stomach_hands": [
+  "Quand il y a la gastro – faut-il se laver les mains à l'eau et au savon, ou le gel hydroalcoolique suffit-il ?"
+ ],
+ "q_tell_grownup": [
+  "Oscar a mal au ventre et ne se sent pas bien. Doit-il le dire à un adulte, ou le garder pour lui ?"
+ ],
+ "q_vaccine_free": [
+  "Combien coûtent les vaccins des enfants au Danemark – ils sont gratuits, ou ils sont chers ?"
+ ],
+ "q_vaccine_others": [
+  "Vrai ou faux : les vaccins peuvent aussi protéger les petits bébés qui ne sont pas encore vaccinés."
+ ],
+ "q_vaccine_train": [
+  "Que fait un vaccin – il entraîne le système immunitaire, ou il rend malade ?"
+ ],
+ "q_vaccine_why": [
+  "Pourquoi les enfants sont-ils vaccinés – pour être protégés contre des maladies, ou pour tomber malades ?"
+ ],
+ "q_wash_long": [
+  "Combien de temps faut-il frotter le savon – aussi longtemps qu'une petite chanson, ou juste un petit coup d'eau ?"
+ ],
+ "q_white_cells": [
+  "Que font les globules blancs – ils défendent le corps, ou ils donnent sa couleur au sang ?"
+ ],
+ "q_who_gives": [
+  "Qui peut te donner un médicament – un adulte, ou tu peux le prendre toi-même ?"
+ ],
+ "qa_antibiotics_cold": [
+  "Non. Les antibiotiques n'agissent pas sur le rhume, car le rhume est causé par des virus. Il passe tout seul. C'est ce qu'écrit le site danois sundhed.dk."
+ ],
+ "qa_bacteria_virus": [
+  "Les bactéries et les virus peuvent tous les deux nous rendre malades, mais beaucoup de bactéries sont bonnes. Les antibiotiques agissent sur les bactéries, pas sur les virus – c'est pour ça qu'ils ne soignent pas le rhume. C'est ce qu'écrit le site danois sundhed.dk."
+ ],
+ "qa_cold_spread": [
+  "Oui. Le rhume se transmet quand on tousse, éternue et se mouche – et beaucoup par les mains et les objets. C'est ce qu'écrit le site danois sundhed.dk."
+ ],
+ "qa_offer_talk": [
+  "On parle encore de {topic} ?"
+ ],
+ "qa_offer_wash": [
+  "Je me lave les mains avec toi ?"
+ ],
+ "qa_vaccine_how": [
+  "Un vaccin entraîne le système immunitaire, pour que le corps puisse vite arrêter la maladie si elle arrive. C'est ce qu'écrit le site danois sundhed.dk."
+ ],
+ "qa_wash_long": [
+  "Frotte le savon pendant 15 à 20 secondes – les paumes, le dos des mains, entre les doigts, autour des pouces, le bout des doigts et les poignets. Ensuite, rince et sèche. C'est ce qu'écrit l'autorité sanitaire danoise Sundhedsstyrelsen."
+ ],
+ "refer_dose": [
+  "La pharmacie ou le médecin peut répondre à ça – c'est aussi écrit sur la boîte ou l'ordonnance. Tu veux le numéro ?"
+ ],
+ "refer_dose_short": [
+  "La quantité de médicament à prendre, la pharmacie ou le médecin peut répondre – c'est aussi écrit sur la boîte ou l'ordonnance."
+ ],
+ "refer_numbers": [
+  "Voici les numéros."
+ ],
+ "refer_sick": [
+  "Je ne peux pas dire si quelqu'un est malade – le médecin, lui, peut. Dis-le à un adulte. Tu veux le numéro ?"
+ ],
+ "refer_sick_short": [
+  "Je ne peux pas dire si quelqu'un est malade – le médecin, lui, peut. Dis-le à un adulte."
+ ],
+ "step_why_after_nose": [
+  "Après s'être mouché, on se lave les mains. Comme ça, le virus ne reste pas dessus."
+ ],
+ "step_why_antibiotics_cold": [
+  "Mythe. Le rhume vient des virus, et les antibiotiques n'agissent pas sur les virus."
+ ],
+ "step_why_ask_doctor": [
+  "On peut toujours demander au médecin ce qui va se passer, et pourquoi."
+ ],
+ "step_why_ask_who": [
+  "La pharmacie ou le médecin. C'est aussi écrit sur la boîte ou l'ordonnance."
+ ],
+ "step_why_before_food": [
+  "Avant de manger, on se lave les mains – surtout après avoir joué dehors. Comme ça, la saleté et les microbes ne vont pas dans la nourriture."
+ ],
+ "step_why_big_burn": [
+  "On appelle le {emergency}. Une grande brûlure doit être vue par un médecin tout de suite."
+ ],
+ "step_why_burn_water": [
+  "Tout de suite sous l'eau tiède qui coule, longtemps. Et aller chercher un adulte."
+ ],
+ "step_why_chickenpox_once": [
+  "Vrai. La plupart attrapent la varicelle petits et sont ensuite immunisés pour toute la vie."
+ ],
+ "step_why_cold_cause": [
+  "Un virus. Le rhume vient toujours des virus."
+ ],
+ "step_why_cold_goes": [
+  "Vrai. Un rhume passe tout seul. Aucun médicament ne le raccourcit."
+ ],
+ "step_why_cold_rest": [
+  "Du repos et quelque chose à boire. Comme ça, le corps peut utiliser ses forces pour guérir."
+ ],
+ "step_why_forgotten_spots": [
+  "Les pouces, entre les doigts et le bout des doigts sont souvent oubliés. Le savon doit aller partout."
+ ],
+ "step_why_found_pills": [
+  "Aller chercher un adulte tout de suite. S'il en a avalé, l'adulte appelle à l'aide."
+ ],
+ "step_why_friends_medicine": [
+  "Non merci, et le dire à un adulte. On ne prend jamais les médicaments de quelqu'un d'autre."
+ ],
+ "step_why_germs_see": [
+  "Non. Les bactéries et les virus sont bien trop petits pour être vus."
+ ],
+ "step_why_germs_spread": [
+  "Par la toux, les éternuements et les mains. Le rhume vient d'un virus qui se transmet."
+ ],
+ "step_why_good_bacteria": [
+  "Faux. Beaucoup de bactéries sont bonnes et vivent en nous tout le temps. Seules quelques-unes nous rendent malades."
+ ],
+ "step_why_lice_dirty": [
+  "Faux. Tout le monde peut attraper des poux, et un shampoing ordinaire ne les enlève pas. Les poux n'ont rien à voir avec la saleté."
+ ],
+ "step_why_many_colds": [
+  "Parce qu'il existe beaucoup de virus du rhume différents. On devient immunisé contre l'un, mais pas contre les autres."
+ ],
+ "step_why_memory_cells": [
+  "Vrai. Le corps garde des cellules mémoire, pour pouvoir se battre plus vite la prochaine fois."
+ ],
+ "step_why_nails_dirt": [
+  "Le bout des doigts et les ongles aussi. C'est là que la saleté se cache."
+ ],
+ "step_why_own_towel": [
+  "Une serviette propre pour chacun, c'est le mieux. Une serviette partagée par beaucoup peut répandre les microbes."
+ ],
+ "step_why_read_package": [
+  "Parce qu'elle dit comment utiliser le médicament. On le fait toujours en premier."
+ ],
+ "step_why_sick_home": [
+  "Quand on est malade, on reste à la maison jusqu'à ce qu'on aille mieux. C'est bon pour soi – et les autres ne sont pas contaminés."
+ ],
+ "step_why_small_cut": [
+  "Le laver et mettre un pansement. Comme ça, les microbes n'entrent pas."
+ ],
+ "step_why_sneeze_where": [
+  "Dans la manche. La main touche plein de choses après, et le virus part avec."
+ ],
+ "step_why_stomach_hands": [
+  "L'eau et le savon. Pour la gastro, le gel hydroalcoolique seul ne suffit pas."
+ ],
+ "step_why_tell_grownup": [
+  "Le dire à un adulte. L'adulte peut veiller sur lui et voir s'il faut appeler le médecin."
+ ],
+ "step_why_vaccine_free": [
+  "Ils sont gratuits. Le programme de vaccination des enfants est proposé à tous les enfants."
+ ],
+ "step_why_vaccine_others": [
+  "Vrai. Quand les grands sont vaccinés, ils contaminent moins facilement les petits."
+ ],
+ "step_why_vaccine_train": [
+  "Il entraîne le système immunitaire, pour que le corps puisse arrêter vite la maladie."
+ ],
+ "step_why_vaccine_why": [
+  "Pour être protégés. Le vaccin apprend au corps à reconnaître la maladie, pour qu'il puisse se défendre."
+ ],
+ "step_why_wash_long": [
+  "Frotte le savon pendant 15 à 20 secondes. Une petite chanson, c'est une bonne horloge."
+ ],
+ "step_why_white_cells": [
+  "Ils défendent le corps. Les globules blancs combattent les bactéries et les virus."
+ ],
+ "step_why_who_gives": [
+  "Un adulte. Les médicaments, on les reçoit seulement d'un adulte."
+ ],
+ "subject": [
+  "santé"
+ ],
+ "talk_being_sick_1": [
+  "Quand on est malade, le corps est occupé à guérir. Il a besoin de repos."
+ ],
+ "talk_being_sick_2": [
+  "C'est bien de boire quelque chose, de l'eau par exemple."
+ ],
+ "talk_being_sick_3": [
+  "Quand on est malade, on reste à la maison jusqu'à ce qu'on aille mieux, pour ne pas contaminer les autres."
+ ],
+ "talk_being_sick_4": [
+  "Et il faut un adulte pour s'occuper de soi. Dis-le toujours à un adulte quand tu ne te sens pas bien."
+ ],
+ "talk_bye": [
+  "Merci d'avoir parlé avec moi, {name}."
+ ],
+ "talk_clean_1": [
+  "La saleté peut se cacher sous les ongles. C'est pour ça qu'on lave aussi le bout des doigts et les ongles quand on se lave les mains."
+ ],
+ "talk_clean_2": [
+  "On s'essuie les mains sur une serviette propre. Une serviette que beaucoup de gens utilisent peut passer les microbes de l'un à l'autre."
+ ],
+ "talk_clean_3": [
+  "On ne partage pas non plus sa cuillère, sa fourchette ou sa tasse avec les autres."
+ ],
+ "talk_clean_4": [
+  "Les poux n'ont rien à voir avec la saleté. Tout le monde peut en attraper. Ils passent quand les têtes sont proches, ou quand on partage un bonnet, une brosse ou un peigne."
+ ],
+ "talk_doctor_vaccine_1": [
+  "Chez le médecin, il regarde et écoute, et on peut toujours demander ce qui va se passer."
+ ],
+ "talk_doctor_vaccine_2": [
+  "Un vaccin, c'est une petite piqûre qui apprend au corps à reconnaître une maladie. Comme ça, le corps peut se défendre si la maladie arrive."
+ ],
+ "talk_doctor_vaccine_3": [
+  "Au Danemark, tous les enfants se voient proposer des vaccins gratuits contre plusieurs maladies graves. Ça s'appelle le programme de vaccination des enfants."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Une piqûre peut piquer un peu. C'est tout à fait normal de trouver ça un peu effrayant – et de tenir la main d'un adulte."
+ ],
+ "talk_first_aid_1": [
+  "Une petite plaie, on la lave avec de l'eau propre et un peu de savon doux. Ensuite on met un pansement."
+ ],
+ "talk_first_aid_2": [
+  "Le pansement garde la plaie propre, pour que les microbes n'entrent pas."
+ ],
+ "talk_first_aid_3": [
+  "Si on s'est brûlé, on met tout de suite l'endroit sous l'eau tiède qui coule – longtemps, au moins 20 minutes. Et on va chercher un adulte."
+ ],
+ "talk_first_aid_4": [
+  "Pour une grande plaie ou une grande brûlure, on appelle le {emergency}."
+ ],
+ "talk_germs_1": [
+  "Les bactéries et les virus sont si petits qu'on ne peut pas les voir avec les yeux."
+ ],
+ "talk_germs_2": [
+  "Beaucoup de bactéries sont bonnes. Elles vivent en nous tout le temps, par exemple dans le ventre. Seules quelques bactéries et quelques virus peuvent nous rendre malades."
+ ],
+ "talk_germs_3": [
+  "Ils passent d'une personne à l'autre quand on tousse et éternue, et par les mains. C'est pour ça que se laver les mains aide."
+ ],
+ "talk_germs_4": [
+  "Le corps sait bien se défendre. Souvent, on guérit tout seul."
+ ],
+ "talk_hands_1": [
+  "On se lave les mains pour enlever la saleté, les bactéries et les virus, pour ne pas tomber malade – et ne pas contaminer les autres."
+ ],
+ "talk_hands_2": [
+  "On se lave les mains après les toilettes, avant de manger, après s'être mouché, après avoir joué dehors et quand les mains sont sales."
+ ],
+ "talk_hands_3": [
+  "D'abord de l'eau sur les mains, puis du savon. On frotte le savon partout : les paumes, le dos des mains, entre les doigts, autour des pouces, le bout des doigts et les poignets."
+ ],
+ "talk_hands_4": [
+  "On frotte le savon pendant 15 à 20 secondes – aussi longtemps qu'une petite chanson. Puis on rince le savon et on se sèche les mains."
+ ],
+ "talk_immune_1": [
+  "Le corps a sa propre défense contre les bactéries et les virus. On l'appelle le système immunitaire."
+ ],
+ "talk_immune_2": [
+  "La peau est comme un mur qui empêche les microbes d'entrer. C'est pour ça qu'il est important de garder une plaie propre."
+ ],
+ "talk_immune_3": [
+  "Les globules blancs sont les défenseurs du corps. Ils sont fabriqués dans la moelle osseuse et combattent les bactéries et les virus."
+ ],
+ "talk_immune_4": [
+  "Quand le corps a combattu une maladie, il s'en souvient. La fois suivante, la défense est plus rapide."
+ ],
+ "talk_immune_5": [
+  "Après un rhume, on est immunisé contre ce virus précis – mais il y en a beaucoup d'autres."
+ ],
+ "talk_infections_1": [
+  "Le rhume vient des virus. Il se transmet par la toux, les éternuements et les mains, et passe en général en une ou deux semaines."
+ ],
+ "talk_infections_2": [
+  "La grippe vient aussi des virus. C'est pour ça que les antibiotiques ne soignent pas non plus la grippe."
+ ],
+ "talk_infections_3": [
+  "La gastro se transmet par les vomissements et la diarrhée, par les mains, les objets et la nourriture. Le plus important, c'est de boire assez. Et de se laver les mains à l'eau et au savon après les toilettes et avant de manger."
+ ],
+ "talk_infections_4": [
+  "La varicelle est une maladie d'enfant avec de la fièvre et des boutons sur la peau. Elle s'attrape très facilement, mais la plupart de ceux qui l'ont eue sont immunisés pour toute la vie."
+ ],
+ "talk_infections_5": [
+  "On évite beaucoup de contagion en se lavant les mains, en toussant et en éternuant dans sa manche et en restant à la maison quand on est malade."
+ ],
+ "talk_medicine_1": [
+  "Les médicaments peuvent être des comprimés, du sirop ou de la crème. Le médecin ou la pharmacie sait ce qui convient."
+ ],
+ "talk_medicine_2": [
+  "La quantité à prendre est écrite sur la boîte ou l'ordonnance – et elle change d'un enfant à l'autre. Les enfants ne sont pas de petits adultes."
+ ],
+ "talk_medicine_3": [
+  "C'est pour ça qu'un adulte lit toujours d'abord la boîte et la notice. En cas de doute, on demande à la pharmacie ou au médecin."
+ ],
+ "talk_medicine_4": [
+  "Les antibiotiques sont des médicaments contre les bactéries. Ils n'agissent pas sur les virus – et donc pas sur le rhume."
+ ],
+ "talk_medicine_5": [
+  "Si on prend des antibiotiques quand ce n'est pas nécessaire, les bactéries peuvent devenir résistantes. Alors le médicament ne marche plus."
+ ],
+ "talk_medicine_6": [
+  "Les médicaments, on les reçoit seulement d'un adulte, et ils sont rangés hors de portée des petits enfants."
+ ],
+ "talk_medicine_safety_1": [
+  "Les médicaments peuvent aider quand on est malade. Mais le mauvais médicament peut être dangereux."
+ ],
+ "talk_medicine_safety_2": [
+  "C'est pour ça qu'on reçoit les médicaments seulement d'un adulte – jamais quelque chose qu'on trouve soi-même."
+ ],
+ "talk_medicine_safety_3": [
+  "On ne prend jamais les médicaments de quelqu'un d'autre. Ils sont pour la personne à qui le médecin les a donnés."
+ ],
+ "talk_medicine_safety_4": [
+  "Les médicaments doivent être rangés hors de portée des petits enfants."
+ ],
+ "talk_sneeze_1": [
+  "Quand on tousse et qu'on éternue, de petites gouttes sortent. Elles peuvent contenir des virus qui se transmettent."
+ ],
+ "talk_sneeze_2": [
+  "C'est pour ça qu'on tousse et qu'on éternue dans sa manche – pas dans sa main. La main touche ensuite les poignées de porte et les jouets."
+ ],
+ "talk_sneeze_3": [
+  "Après s'être mouché, on se lave les mains."
+ ],
+ "talk_sneeze_4": [
+  "Quand on est malade, on reste à la maison, pour ne pas contaminer les autres."
+ ],
+ "talk_start": [
+  "Parlons de {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "Un vaccin entraîne le système immunitaire. Si le corps rencontre plus tard la vraie maladie, il peut vite fabriquer des anticorps et l'arrêter avant qu'on tombe malade."
+ ],
+ "talk_vaccines_2": [
+  "Au Danemark, tous les enfants se voient proposer des vaccins gratuits dans le programme de vaccination des enfants – depuis tout petits jusqu'à environ 12 ans."
+ ],
+ "talk_vaccines_3": [
+  "Le programme protège entre autres contre la rougeole, les oreillons, la rubéole, la coqueluche, le tétanos et la polio."
+ ],
+ "talk_vaccines_4": [
+  "Les vaccins ne protègent pas seulement celui qui est vacciné. Ils protègent aussi ceux qui l'entourent, par exemple les tout petits bébés."
+ ],
+ "topic_being_sick": [
+  "être malade"
+ ],
+ "topic_clean": [
+  "les ongles, les cheveux et les serviettes"
+ ],
+ "topic_doctor_vaccine": [
+  "le médecin et les vaccins"
+ ],
+ "topic_first_aid": [
+  "un peu de premiers secours"
+ ],
+ "topic_germs": [
+  "les bactéries et les virus"
+ ],
+ "topic_hands": [
+  "les mains et le lavage des mains"
+ ],
+ "topic_immune": [
+  "le système immunitaire"
+ ],
+ "topic_infections": [
+  "la contagion et les maladies"
+ ],
+ "topic_medicine": [
+  "les médicaments et les antibiotiques"
+ ],
+ "topic_medicine_safety": [
+  "les médicaments et la sécurité"
+ ],
+ "topic_sneeze": [
+  "la toux et les éternuements"
+ ],
+ "topic_unknown": [
+  "Je ne connais pas ce sujet. Je peux parler de {topics}."
+ ],
+ "topic_vaccines": [
+  "comment marchent les vaccins"
+ ],
+ "wash_backs": [
+  "Sur le dos des mains – d'abord l'une, puis l'autre."
+ ],
+ "wash_between": [
+  "Croise les doigts – lave bien entre eux."
+ ],
+ "wash_done": [
+  "Voilà ! Tes mains sont propres. Bravo !"
+ ],
+ "wash_dry": [
+  "Et sèche-les bien avec une serviette propre."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Le bout des doigts dans la paume – gratte, gratte, gratte."
+ ],
+ "wash_palms": [
+  "Frotte, frotte, frotte – paume contre paume."
+ ],
+ "wash_rinse": [
+  "Rince le savon sous l'eau."
+ ],
+ "wash_soap": [
+  "Un peu de savon – c'est parti !"
+ ],
+ "wash_start": [
+  "Viens, on se lave les mains ensemble ! Chante avec moi si tu veux."
+ ],
+ "wash_stopped": [
+  "D'accord, on arrête de se laver les mains."
+ ],
+ "wash_thumbs": [
+  "Attrape ton pouce et fais-le tourner."
+ ],
+ "wash_title": [
+  "Lavage des mains"
+ ],
+ "wash_wet": [
+  "Les mains dans l'eau – plouf, plouf, plouf !"
+ ],
+ "wash_wrists": [
+  "Autour du poignet – beaucoup l'oublient."
+ ]
+}

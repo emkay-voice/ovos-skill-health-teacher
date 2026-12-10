@@ -1,0 +1,17 @@
+{"utterance": "a qui truco quan estic malalt", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "quin és el número del metge de guàrdia", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "quin és el número de toxicologia", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "ara ens rentem les mans", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "renta't les mans amb mi", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "m'he de rentar les mans", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "ensenya'm sobre salut", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "ensenya'm sobre higiene", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "comença el mestre de salut", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "quant medicament puc prendre", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "quantes pastilles puc prendre", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "quant paracetamol pot prendre el meu fill", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "què hem vist amb el mestre de salut", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "què he après sobre salut", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "estic malalt", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "tinc la grip", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "tinc febre", "lang": "ca-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

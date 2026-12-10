@@ -1,0 +1,17 @@
+{"utterance": "hvem skal jeg ringe når jeg er syk", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "hva er nummeret til legevakten", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "hva er nummeret til giftinformasjonen", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "nå vasker vi hendene", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "vask hendene med meg", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "jeg skal vaske hendene", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "lær meg om helse", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lær meg om hygiene", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "start helselæreren", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hvor mye medisin kan jeg ta", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "hvor mange tabletter kan jeg ta", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "hvor mye paracet kan barnet mitt ta", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "hva har vi gått gjennom i helselæreren", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hva har jeg lært om helse", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "er jeg syk", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "har jeg influensa", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "har jeg feber", "lang": "nb-NO", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

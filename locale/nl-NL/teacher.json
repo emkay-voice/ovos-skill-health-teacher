@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Als de huisarts dicht is, kun je {after_hours} bellen op {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "Als de huisarts dicht is, kun je {after_hours} bellen. Het nummer staat op {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Als de huisarts dicht is, kun je {after_hours} bellen."
+ ],
+ "care_checked": [
+  "Gecontroleerd {date} · {site}"
+ ],
+ "care_doctor": [
+  "De volwassene kan jullie huisarts bellen."
+ ],
+ "care_emergency": [
+  "Is iemand nu in gevaar, bel dan {emergency}."
+ ],
+ "care_emergency_name": [
+  "Alarmnummer"
+ ],
+ "care_intro": [
+  "Als je ziek wordt of je pijn doet, zeg het tegen een volwassene."
+ ],
+ "care_poison": [
+  "Heeft iemand iets binnengekregen wat niet mocht, bel dan {poison} op {poison_number}."
+ ],
+ "care_title": [
+  "Hier kun je bellen"
+ ],
+ "close_hands_1": [
+  "Wil je oefenen? Zeg „nu wassen we onze handen”, dan was ik mijn handen met jou."
+ ],
+ "close_medicine_1": [
+  "Onthoud: medicijnen alleen van een volwassene, en vragen over medicijnen aan de apotheek of de dokter."
+ ],
+ "close_medicine_safety_1": [
+  "Hoeveel medicijn je neemt, staat op de verpakking of het recept. De apotheek of de dokter beantwoordt vragen over medicijnen."
+ ],
+ "hint_being_sick": [
+  "Denk aan wat het lichaam nodig heeft om beter te worden."
+ ],
+ "hint_clean": [
+  "Denk aan waar bacteriën zich kunnen verstoppen."
+ ],
+ "hint_doctor_vaccine": [
+  "Een vaccin helpt het lichaam te beschermen."
+ ],
+ "hint_first_aid": [
+  "Het eerste is altijd: een volwassene halen."
+ ],
+ "hint_germs": [
+  "Bacteriën en virussen zijn heel, heel klein."
+ ],
+ "hint_hands": [
+  "Denk aan waar vuil zich kan verstoppen."
+ ],
+ "hint_immune": [
+  "Het lichaam heeft zijn eigen verdedigers."
+ ],
+ "hint_infections": [
+  "Denk aan hoe het van de een naar de ander gaat."
+ ],
+ "hint_medicine": [
+  "Antibiotica werken tegen bacteriën."
+ ],
+ "hint_medicine_safety": [
+  "Medicijnen krijg je alleen van een volwassene."
+ ],
+ "hint_sneeze": [
+  "Denk aan wat je hand daarna aanraakt."
+ ],
+ "hint_vaccines": [
+  "Een vaccin leert het lichaam iets."
+ ],
+ "opt_a_friend": [
+  "een vriend"
+ ],
+ "opt_a_grownup": [
+  "een volwassene"
+ ],
+ "opt_all_done": [
+  "hij is klaar"
+ ],
+ "opt_bacteria": [
+  "bacterie"
+ ],
+ "opt_be_quiet": [
+  "je moet stil zijn"
+ ],
+ "opt_broken": [
+  "de afweer is kapot"
+ ],
+ "opt_by_itself": [
+  "hij komt gewoon vanzelf"
+ ],
+ "opt_call_emergency": [
+  "om hulp bellen"
+ ],
+ "opt_can_see": [
+  "ja"
+ ],
+ "opt_clean_plaster": [
+  "schoonwassen en een pleister erop"
+ ],
+ "opt_clean_towel": [
+  "een schone handdoek voor iedereen"
+ ],
+ "opt_colour": [
+  "het bloed kleur geven"
+ ],
+ "opt_cough_hands": [
+  "door hoesten, niezen en handen"
+ ],
+ "opt_defend": [
+  "het lichaam verdedigen"
+ ],
+ "opt_eat_now": [
+  "meteen eten"
+ ],
+ "opt_expensive": [
+  "ze zijn duur"
+ ],
+ "opt_fact": [
+  "feit"
+ ],
+ "opt_false": [
+  "niet waar"
+ ],
+ "opt_free": [
+  "ze zijn gratis"
+ ],
+ "opt_get_grownup": [
+  "een volwassene halen"
+ ],
+ "opt_go_anyway": [
+  "toch naar school"
+ ],
+ "opt_how_to_use": [
+  "erop staat hoe je het gebruikt"
+ ],
+ "opt_in_hand": [
+  "in zijn hand"
+ ],
+ "opt_in_sleeve": [
+  "in zijn mouw"
+ ],
+ "opt_just_plaster": [
+  "alleen een pleister erop"
+ ],
+ "opt_keep_quiet": [
+  "voor zichzelf houden"
+ ],
+ "opt_leave_dirt": [
+  "de aarde erin laten"
+ ],
+ "opt_looks_nice": [
+  "hij ziet er mooi uit"
+ ],
+ "opt_makes_sick": [
+  "om ziek te worden"
+ ],
+ "opt_many_viruses": [
+  "er zijn veel verschillende verkoudheidsvirussen"
+ ],
+ "opt_may_ask": [
+  "je mag vragen stellen"
+ ],
+ "opt_missing_spots": [
+  "hij is zijn duimen en tussen zijn vingers vergeten"
+ ],
+ "opt_myself": [
+  "mezelf"
+ ],
+ "opt_myth": [
+  "fabel"
+ ],
+ "opt_never_others": [
+  "nee dank je zeggen en het tegen een volwassene zeggen"
+ ],
+ "opt_palms_enough": [
+  "handpalmen zijn genoeg"
+ ],
+ "opt_pharmacy_doctor": [
+  "de apotheek of de dokter"
+ ],
+ "opt_play_on": [
+  "verder spelen"
+ ],
+ "opt_protects": [
+  "om beschermd te zijn"
+ ],
+ "opt_quick_splash": [
+  "een snelle spetter"
+ ],
+ "opt_rest_drink": [
+  "rust en iets drinken"
+ ],
+ "opt_run_around": [
+  "de hele dag rondrennen"
+ ],
+ "opt_share_ok": [
+  "de pil nemen"
+ ],
+ "opt_shared_towel": [
+  "die grote is prima"
+ ],
+ "opt_soap_water": [
+  "zeep en water"
+ ],
+ "opt_song_long": [
+  "zo lang als een liedje"
+ ],
+ "opt_spirit_only": [
+  "handgel"
+ ],
+ "opt_stay_home": [
+  "thuisblijven"
+ ],
+ "opt_tell_grownup": [
+  "het tegen een volwassene zeggen"
+ ],
+ "opt_too_small": [
+  "nee, het is te klein"
+ ],
+ "opt_trains": [
+  "traint de afweer"
+ ],
+ "opt_true": [
+  "waar"
+ ],
+ "opt_try_one": [
+  "er een proeven"
+ ],
+ "opt_virus": [
+  "virus"
+ ],
+ "opt_wait_see": [
+  "afwachten"
+ ],
+ "opt_wash_after": [
+  "handen wassen"
+ ],
+ "opt_wash_first": [
+  "eerst haar handen wassen"
+ ],
+ "opt_wash_tips": [
+  "vingertoppen ook"
+ ],
+ "opt_water_grownup": [
+  "lauw water en een volwassene halen"
+ ],
+ "poison_emergency": [
+  "Voelt iemand zich slecht, of wordt hij niet wakker, bel nu {emergency}."
+ ],
+ "poison_heard": [
+  "Goed dat je het zegt. Haal meteen een volwassene."
+ ],
+ "poison_line": [
+  "De volwassene kan {poison} bellen op {poison_number}. Zij weten wat je moet doen."
+ ],
+ "poison_no_line": [
+  "De volwassene kan de dokter bellen en vertellen wat er is gebeurd."
+ ],
+ "progress_none": [
+  "We hebben nog niets over gezondheid besproken, {name}."
+ ],
+ "progress_talked": [
+  "{name} en ik hebben {topics} besproken."
+ ],
+ "q_after_nose": [
+  "Sofie heeft haar neus gesnoten. En nu – handen wassen, of verder spelen?"
+ ],
+ "q_antibiotics_cold": [
+  "Fabel of feit: antibiotica helpen tegen verkoudheid."
+ ],
+ "q_ask_doctor": [
+  "Mag je de dokter vragen stellen, of moet je stil zijn?"
+ ],
+ "q_ask_who": [
+  "Wie kan zeggen hoeveel medicijn je neemt – de apotheek of de dokter, of een vriend?"
+ ],
+ "q_before_food": [
+  "Ida heeft in de tuin gespeeld, en nu is het etenstijd. Moet ze eerst haar handen wassen, of meteen eten?"
+ ],
+ "q_big_burn": [
+  "Iemand heeft zich erg gebrand aan een groot stuk van de arm. Bel je {emergency}, of plak je er alleen een pleister op?"
+ ],
+ "q_burn_water": [
+  "Asta heeft haar vinger gebrand aan een hete pan. Wat doe je – de vinger onder lauw stromend water houden en een volwassene halen, of afwachten?"
+ ],
+ "q_chickenpox_once": [
+  "Waar of niet waar: de meeste mensen die waterpokken hebben gehad, zijn hun hele leven immuun."
+ ],
+ "q_cold_cause": [
+  "Bacterie of virus: waar komt verkoudheid van?"
+ ],
+ "q_cold_goes": [
+  "Waar of niet waar: een verkoudheid gaat meestal vanzelf over."
+ ],
+ "q_cold_rest": [
+  "Lærke is verkouden. Wat helpt het lichaam het best – rust en iets drinken, of de hele dag rondrennen?"
+ ],
+ "q_forgotten_spots": [
+  "Noah wast alleen de binnenkant van zijn handen. Is hij zijn duimen en tussen zijn vingers vergeten, of is hij klaar?"
+ ],
+ "q_found_pills": [
+  "Je kleine broertje heeft een doosje pillen op tafel gevonden. Wat doe je – meteen een volwassene halen, of er een proeven?"
+ ],
+ "q_friends_medicine": [
+  "Freja heeft hoofdpijn. Haar vriendin zegt: „Je mag een van mijn pillen.” Moet Freja nee dank je zeggen en het aan een volwassene vertellen, of de pil nemen?"
+ ],
+ "q_germs_see": [
+  "Kun je een virus met je ogen zien? Nee, het is te klein – of ja?"
+ ],
+ "q_germs_spread": [
+  "Hoe gaat een verkoudheid van de een naar de ander – door hoesten, niezen en handen, of komt hij gewoon vanzelf?"
+ ],
+ "q_good_bacteria": [
+  "Waar of niet waar: alle bacteriën zijn gevaarlijk."
+ ],
+ "q_lice_dirty": [
+  "Waar of niet waar: je krijgt alleen luizen als je vies bent."
+ ],
+ "q_many_colds": [
+  "Waarom kun je steeds opnieuw verkouden worden – omdat er veel verschillende verkoudheidsvirussen zijn, of omdat je afweer kapot is?"
+ ],
+ "q_memory_cells": [
+  "Waar of niet waar: het lichaam kan een ziekte onthouden die het al eens heeft gehad."
+ ],
+ "q_nails_dirt": [
+  "Clara heeft vuil onder haar nagels. Moet ze haar vingertoppen ook wassen, of zijn haar handpalmen genoeg?"
+ ],
+ "q_own_towel": [
+  "In de klas hangt één grote handdoek die iedereen gebruikt. Is een schone handdoek voor iedereen beter, of is die grote prima?"
+ ],
+ "q_read_package": [
+  "Waarom leest de volwassene de verpakking voordat je een medicijn krijgt – omdat erop staat hoe je het gebruikt, of omdat hij er mooi uitziet?"
+ ],
+ "q_sick_home": [
+  "Malte heeft koorts en voelt zich niet goed. Moet hij thuisblijven, of toch naar school gaan?"
+ ],
+ "q_small_cut": [
+  "Sebastian heeft een kleine schaafwond op zijn knie. Wat is de slimme volgende stap – schoonwassen en een pleister erop, of de aarde erin laten?"
+ ],
+ "q_sneeze_where": [
+  "Emil moet niezen. Moet hij in zijn mouw of in zijn hand niezen?"
+ ],
+ "q_stomach_hands": [
+  "Als de buikgriep rondgaat – moet je je handen wassen met zeep en water, of is handgel genoeg?"
+ ],
+ "q_tell_grownup": [
+  "Oscar heeft buikpijn en voelt zich niet goed. Moet hij het tegen een volwassene zeggen, of voor zichzelf houden?"
+ ],
+ "q_vaccine_free": [
+  "Wat kosten de kindervaccinaties in Denemarken – ze zijn gratis, of ze zijn duur?"
+ ],
+ "q_vaccine_others": [
+  "Waar of niet waar: vaccins kunnen ook kleine baby's beschermen die nog niet gevaccineerd zijn."
+ ],
+ "q_vaccine_train": [
+  "Wat doet een vaccin – traint het de afweer, of maakt het je ziek?"
+ ],
+ "q_vaccine_why": [
+  "Waarom krijgen kinderen vaccins – om beschermd te zijn tegen ziektes, of om ziek te worden?"
+ ],
+ "q_wash_long": [
+  "Hoe lang moet je de zeep inwrijven – zo lang als een liedje, of alleen een snelle spetter?"
+ ],
+ "q_white_cells": [
+  "Wat doen de witte bloedcellen – het lichaam verdedigen, of het bloed kleur geven?"
+ ],
+ "q_who_gives": [
+  "Wie mag je medicijnen geven – een volwassene, of mag je ze zelf nemen?"
+ ],
+ "qa_antibiotics_cold": [
+  "Nee. Antibiotica werken niet tegen verkoudheid, want verkoudheid komt van virussen. Het gaat vanzelf over. Dat schrijft het Deense sundhed.dk."
+ ],
+ "qa_bacteria_virus": [
+  "Bacteriën en virussen kunnen ons allebei ziek maken, maar veel bacteriën zijn goed. Antibiotica werken tegen bacteriën, maar niet tegen virussen – daarom helpen ze niet tegen verkoudheid. Dat schrijft het Deense sundhed.dk."
+ ],
+ "qa_cold_spread": [
+  "Ja. Verkoudheid is besmettelijk als je hoest, niest en je neus snuit – en veel via handen en dingen. Dat schrijft het Deense sundhed.dk."
+ ],
+ "qa_offer_talk": [
+  "Zullen we meer praten over {topic}?"
+ ],
+ "qa_offer_wash": [
+  "Zal ik met je mijn handen wassen?"
+ ],
+ "qa_vaccine_how": [
+  "Een vaccin traint de afweer, zodat het lichaam de ziekte snel kan stoppen als die komt. Dat schrijft het Deense sundhed.dk."
+ ],
+ "qa_wash_long": [
+  "Wrijf de zeep 15 tot 20 seconden in – handpalmen, handruggen, tussen de vingers, rond de duimen, de vingertoppen en de polsen. Daarna afspoelen en afdrogen. Dat schrijft de Deense gezondheidsautoriteit Sundhedsstyrelsen."
+ ],
+ "refer_dose": [
+  "Dat kan de apotheek of de dokter beantwoorden – het staat ook op de verpakking of het recept. Wil je het nummer?"
+ ],
+ "refer_dose_short": [
+  "Hoeveel medicijn je neemt, kan de apotheek of de dokter beantwoorden – het staat ook op de verpakking of het recept."
+ ],
+ "refer_numbers": [
+  "Hier zijn de nummers."
+ ],
+ "refer_sick": [
+  "Of iemand ziek is, kan ik niet beantwoorden – dat kan de dokter. Zeg het tegen een volwassene. Wil je het nummer?"
+ ],
+ "refer_sick_short": [
+  "Of iemand ziek is, kan ik niet beantwoorden – dat kan de dokter. Zeg het tegen een volwassene."
+ ],
+ "step_why_after_nose": [
+  "Na het snuiten was je je handen. Dan blijft het virus er niet aan zitten."
+ ],
+ "step_why_antibiotics_cold": [
+  "Fabel. Verkoudheid komt van virussen, en antibiotica werken niet tegen virussen."
+ ],
+ "step_why_ask_doctor": [
+  "Je mag de dokter altijd vragen wat er gaat gebeuren, en waarom."
+ ],
+ "step_why_ask_who": [
+  "De apotheek of de dokter. Het staat ook op de verpakking of het recept."
+ ],
+ "step_why_before_food": [
+  "Voor het eten was je je handen – vooral als je buiten hebt gespeeld. Dan komen vuil en bacteriën niet in je eten."
+ ],
+ "step_why_big_burn": [
+  "Je belt {emergency}. Een grote brandwond moet meteen door een dokter bekeken worden."
+ ],
+ "step_why_burn_water": [
+  "Meteen onder lauw stromend water, lang. En een volwassene halen."
+ ],
+ "step_why_chickenpox_once": [
+  "Waar. De meesten krijgen waterpokken als kind en zijn daarna hun hele leven immuun."
+ ],
+ "step_why_cold_cause": [
+  "Een virus. Verkoudheid komt altijd van virussen."
+ ],
+ "step_why_cold_goes": [
+  "Waar. Een verkoudheid gaat vanzelf over. Er is geen medicijn dat hem korter maakt."
+ ],
+ "step_why_cold_rest": [
+  "Rust en iets drinken. Dan kan het lichaam zijn kracht gebruiken om beter te worden."
+ ],
+ "step_why_forgotten_spots": [
+  "De duimen, tussen de vingers en de vingertoppen worden vaak vergeten. De zeep moet overal komen."
+ ],
+ "step_why_found_pills": [
+  "Meteen een volwassene halen. Heeft hij iets ingenomen, dan belt de volwassene om hulp."
+ ],
+ "step_why_friends_medicine": [
+  "Nee dank je, en het tegen een volwassene zeggen. Je neemt nooit de medicijnen van iemand anders."
+ ],
+ "step_why_germs_see": [
+  "Nee. Bacteriën en virussen zijn veel te klein om te zien."
+ ],
+ "step_why_germs_spread": [
+  "Door hoesten, niezen en handen. Verkoudheid komt van een virus dat besmettelijk is."
+ ],
+ "step_why_good_bacteria": [
+  "Niet waar. Veel bacteriën zijn goed en wonen altijd in ons. Maar een paar maken ons ziek."
+ ],
+ "step_why_lice_dirty": [
+  "Niet waar. Iedereen kan luizen krijgen, en gewone shampoo wast ze niet weg. Luizen hebben niets met vuil te maken."
+ ],
+ "step_why_many_colds": [
+  "Omdat er veel verschillende verkoudheidsvirussen zijn. Je wordt immuun voor één, maar niet voor de andere."
+ ],
+ "step_why_memory_cells": [
+  "Waar. Het lichaam bewaart geheugencellen, zodat het de volgende keer sneller kan vechten."
+ ],
+ "step_why_nails_dirt": [
+  "Ook de vingertoppen en de nagels. Daar verstopt het vuil zich."
+ ],
+ "step_why_own_towel": [
+  "Een schone handdoek voor iedereen is het best. Een handdoek die veel mensen gebruiken, kan bacteriën verspreiden."
+ ],
+ "step_why_read_package": [
+  "Omdat erop staat hoe je het medicijn gebruikt. Dat doe je altijd eerst."
+ ],
+ "step_why_sick_home": [
+  "Als je ziek bent, blijf je thuis tot je weer beter bent. Dat is goed voor jezelf – en de anderen worden niet besmet."
+ ],
+ "step_why_small_cut": [
+  "Schoonwassen en een pleister erop. Dan komen de bacteriën er niet in."
+ ],
+ "step_why_sneeze_where": [
+  "In je mouw. Je hand raakt daarna van alles aan, en dan gaat het virus mee."
+ ],
+ "step_why_stomach_hands": [
+  "Zeep en water. Bij buikgriep is handgel alleen niet genoeg."
+ ],
+ "step_why_tell_grownup": [
+  "Het tegen een volwassene zeggen. Die kan op hem letten en bepalen of ze de dokter moeten bellen."
+ ],
+ "step_why_vaccine_free": [
+  "Ze zijn gratis. Het kindervaccinatieprogramma is er voor alle kinderen."
+ ],
+ "step_why_vaccine_others": [
+  "Waar. Als de groten gevaccineerd zijn, besmetten ze de kleintjes minder makkelijk."
+ ],
+ "step_why_vaccine_train": [
+  "Het traint de afweer, zodat het lichaam de ziekte snel kan stoppen."
+ ],
+ "step_why_vaccine_why": [
+  "Om beschermd te zijn. Het vaccin leert het lichaam de ziekte te herkennen, zodat het terug kan vechten."
+ ],
+ "step_why_wash_long": [
+  "Wrijf de zeep 15 tot 20 seconden in. Een liedje is een goede klok."
+ ],
+ "step_why_white_cells": [
+  "Ze verdedigen het lichaam. Witte bloedcellen vechten tegen bacteriën en virussen."
+ ],
+ "step_why_who_gives": [
+  "Een volwassene. Medicijnen krijg je alleen van een volwassene."
+ ],
+ "subject": [
+  "gezondheid"
+ ],
+ "talk_being_sick_1": [
+  "Als je ziek bent, heeft je lichaam het druk met beter worden. Dan heeft het rust nodig."
+ ],
+ "talk_being_sick_2": [
+  "Het is goed om iets te drinken, bijvoorbeeld water."
+ ],
+ "talk_being_sick_3": [
+  "Als je ziek bent, blijf je thuis tot je beter bent, zodat je anderen niet besmet."
+ ],
+ "talk_being_sick_4": [
+  "En er moet een volwassene zijn die voor je zorgt. Zeg het altijd tegen een volwassene als je je niet goed voelt."
+ ],
+ "talk_bye": [
+  "Bedankt dat je met me hebt gepraat, {name}."
+ ],
+ "talk_clean_1": [
+  "Onder je nagels kan vuil zich verstoppen. Daarom was je ook je vingertoppen en nagels als je je handen wast."
+ ],
+ "talk_clean_2": [
+  "Je handen droog je af aan een schone handdoek. Een handdoek die veel mensen gebruiken, kan bacteriën van de een naar de ander brengen."
+ ],
+ "talk_clean_3": [
+  "Je deelt ook geen lepel, vork of beker met anderen."
+ ],
+ "talk_clean_4": [
+  "Hoofdluis heeft niets met vuil te maken. Iedereen kan luizen krijgen. Ze gaan over als hoofden dicht bij elkaar zijn, of als je een muts, borstel of kam deelt."
+ ],
+ "talk_doctor_vaccine_1": [
+  "Bij de dokter kijkt en luistert de dokter, en je mag altijd vragen wat er gaat gebeuren."
+ ],
+ "talk_doctor_vaccine_2": [
+  "Een vaccin is een klein prikje dat het lichaam leert een ziekte te herkennen. Dan kan het lichaam terugvechten als de ziekte komt."
+ ],
+ "talk_doctor_vaccine_3": [
+  "In Denemarken krijgen alle kinderen gratis vaccins aangeboden tegen een aantal ernstige ziektes. Dat heet het kindervaccinatieprogramma."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Een prik kan een beetje prikken. Het is helemaal goed om het een beetje eng te vinden – en de hand van een volwassene vast te houden."
+ ],
+ "talk_first_aid_1": [
+  "Een klein wondje was je met schoon water en een beetje milde zeep. Dan doe je er een pleister op."
+ ],
+ "talk_first_aid_2": [
+  "De pleister houdt het wondje schoon, zodat er geen bacteriën in komen."
+ ],
+ "talk_first_aid_3": [
+  "Heb je je gebrand, dan gaat de plek meteen onder stromend, lauw water – lang, minstens 20 minuten. En haal een volwassene."
+ ],
+ "talk_first_aid_4": [
+  "Bij grote wonden of grote brandwonden bel je {emergency}."
+ ],
+ "talk_germs_1": [
+  "Bacteriën en virussen zijn zo klein dat je ze niet met je ogen kunt zien."
+ ],
+ "talk_germs_2": [
+  "Veel bacteriën zijn goed. Ze wonen altijd in ons, bijvoorbeeld in onze buik. Maar een paar bacteriën en virussen kunnen ons ziek maken."
+ ],
+ "talk_germs_3": [
+  "Ze gaan van de een naar de ander als we hoesten en niezen, en via onze handen. Daarom helpt handen wassen."
+ ],
+ "talk_germs_4": [
+  "Het lichaam is goed in terugvechten. Vaak word je vanzelf weer beter."
+ ],
+ "talk_hands_1": [
+  "We wassen onze handen om vuil, bacteriën en virussen weg te halen, zodat we niet ziek worden – en anderen niet besmetten."
+ ],
+ "talk_hands_2": [
+  "Je wast je handen na de wc, voor het eten, na het snuiten, als je buiten hebt gespeeld en als je handen vies zijn."
+ ],
+ "talk_hands_3": [
+  "Eerst water op je handen, dan zeep. De zeep wrijf je overal in: handpalmen, handruggen, tussen de vingers, rond de duimen, vingertoppen en polsen."
+ ],
+ "talk_hands_4": [
+  "De zeep wrijf je 15 tot 20 seconden in – zo lang als een liedje. Dan spoel je de zeep af en droog je je handen."
+ ],
+ "talk_immune_1": [
+  "Het lichaam heeft zijn eigen verdediging tegen bacteriën en virussen. Dat heet het afweersysteem."
+ ],
+ "talk_immune_2": [
+  "De huid is als een muur die bacteriën buiten houdt. Daarom is het belangrijk om een wond schoon te houden."
+ ],
+ "talk_immune_3": [
+  "De witte bloedcellen zijn de verdedigers van het lichaam. Ze worden in het beenmerg gemaakt en vechten tegen bacteriën en virussen."
+ ],
+ "talk_immune_4": [
+  "Als het lichaam tegen een ziekte heeft gevochten, onthoudt het die. De volgende keer gaat de verdediging sneller."
+ ],
+ "talk_immune_5": [
+  "Na een verkoudheid ben je immuun voor precies dat virus – maar er zijn er nog veel meer."
+ ],
+ "talk_infections_1": [
+  "Verkoudheid komt van virussen. Het gaat over door hoesten, niezen en handen, en is meestal na een week of twee voorbij."
+ ],
+ "talk_infections_2": [
+  "Griep komt ook van virussen. Daarom helpen antibiotica ook niet tegen griep."
+ ],
+ "talk_infections_3": [
+  "Buikgriep gaat over via braaksel en diarree, via handen, dingen en eten. Het belangrijkste is genoeg drinken. En je handen wassen met zeep en water na de wc en voor het eten."
+ ],
+ "talk_infections_4": [
+  "Waterpokken is een kinderziekte met koorts en blaasjes op de huid. Het is erg besmettelijk, maar de meesten die het hebben gehad, zijn hun hele leven immuun."
+ ],
+ "talk_infections_5": [
+  "Je voorkomt veel besmetting door je handen te wassen, in je mouw te hoesten en niezen, en thuis te blijven als je ziek bent."
+ ],
+ "talk_medicine_1": [
+  "Medicijnen kunnen pillen, drankjes of zalf zijn. De dokter of de apotheek weet wat past."
+ ],
+ "talk_medicine_2": [
+  "Hoeveel je neemt, staat op de verpakking of het recept – en dat verschilt per kind. Kinderen zijn geen kleine volwassenen."
+ ],
+ "talk_medicine_3": [
+  "Daarom leest een volwassene altijd eerst de verpakking en de bijsluiter. Twijfel je, dan vraag je het de apotheek of de dokter."
+ ],
+ "talk_medicine_4": [
+  "Antibiotica zijn medicijnen tegen bacteriën. Ze werken niet tegen virussen – en dus niet tegen verkoudheid."
+ ],
+ "talk_medicine_5": [
+  "Als je antibiotica gebruikt terwijl het niet nodig is, kunnen bacteriën resistent worden. Dan werkt het medicijn niet meer."
+ ],
+ "talk_medicine_6": [
+  "Medicijnen krijg je alleen van een volwassene, en ze staan waar kleine kinderen er niet bij kunnen."
+ ],
+ "talk_medicine_safety_1": [
+  "Medicijnen kunnen helpen als je ziek bent. Maar het verkeerde medicijn kan gevaarlijk zijn."
+ ],
+ "talk_medicine_safety_2": [
+  "Daarom krijg je medicijnen alleen van een volwassene – nooit iets wat je zelf vindt."
+ ],
+ "talk_medicine_safety_3": [
+  "Je neemt nooit de medicijnen van iemand anders. Die zijn voor degene aan wie de dokter ze heeft gegeven."
+ ],
+ "talk_medicine_safety_4": [
+  "Medicijnen horen te staan waar kleine kinderen er niet bij kunnen."
+ ],
+ "talk_sneeze_1": [
+  "Als je hoest en niest, komen er kleine druppeltjes uit. Daarin kunnen virussen zitten die besmettelijk zijn."
+ ],
+ "talk_sneeze_2": [
+  "Daarom hoest en nies je in je mouw – niet in je hand. Je hand raakt daarna deurklinken en speelgoed aan."
+ ],
+ "talk_sneeze_3": [
+  "Na het snuiten was je je handen."
+ ],
+ "talk_sneeze_4": [
+  "Als je ziek bent, blijf je thuis, zodat je de anderen niet besmet."
+ ],
+ "talk_start": [
+  "Laten we praten over {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "Een vaccin traint de afweer. Komt het lichaam later de echte ziekte tegen, dan kan het snel antistoffen maken en de ziekte stoppen voordat je ziek wordt."
+ ],
+ "talk_vaccines_2": [
+  "In Denemarken krijgen alle kinderen gratis vaccins aangeboden in het kindervaccinatieprogramma – vanaf dat je heel klein bent tot je ongeveer 12 bent."
+ ],
+ "talk_vaccines_3": [
+  "Het programma beschermt onder andere tegen mazelen, bof, rodehond, kinkhoest, tetanus en polio."
+ ],
+ "talk_vaccines_4": [
+  "Vaccins beschermen niet alleen degene die gevaccineerd wordt. Ze beschermen ook de mensen eromheen, bijvoorbeeld heel kleine baby's."
+ ],
+ "topic_being_sick": [
+  "ziek zijn"
+ ],
+ "topic_clean": [
+  "nagels, haar en handdoeken"
+ ],
+ "topic_doctor_vaccine": [
+  "de dokter en vaccins"
+ ],
+ "topic_first_aid": [
+  "een beetje eerste hulp"
+ ],
+ "topic_germs": [
+  "bacteriën en virussen"
+ ],
+ "topic_hands": [
+  "handen en handen wassen"
+ ],
+ "topic_immune": [
+  "het afweersysteem"
+ ],
+ "topic_infections": [
+  "besmetting en ziektes"
+ ],
+ "topic_medicine": [
+  "medicijnen en antibiotica"
+ ],
+ "topic_medicine_safety": [
+  "medicijnen en veiligheid"
+ ],
+ "topic_sneeze": [
+  "hoesten en niezen"
+ ],
+ "topic_unknown": [
+  "Dat onderwerp ken ik niet. Ik kan praten over {topics}."
+ ],
+ "topic_vaccines": [
+  "hoe vaccins werken"
+ ],
+ "wash_backs": [
+  "Op de handrug – eerst de ene, dan de andere."
+ ],
+ "wash_between": [
+  "Vingers in elkaar – goed ertussen wassen."
+ ],
+ "wash_done": [
+  "Zo! Nu zijn je handen schoon. Goed gedaan!"
+ ],
+ "wash_dry": [
+  "En goed afdrogen aan een schone handdoek."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Vingertoppen in je handpalm – krab, krab, krab."
+ ],
+ "wash_palms": [
+  "Wrijven, wrijven, wrijven – handpalm tegen handpalm."
+ ],
+ "wash_rinse": [
+  "Spoel de zeep af onder het water."
+ ],
+ "wash_soap": [
+  "Een beetje zeep – daar gaan we!"
+ ],
+ "wash_start": [
+  "Kom, we wassen samen onze handen! Zing mee als je wilt."
+ ],
+ "wash_stopped": [
+  "Oké, we stoppen met wassen."
+ ],
+ "wash_thumbs": [
+  "Pak je duim vast en draai hem rond."
+ ],
+ "wash_title": [
+  "Handen wassen"
+ ],
+ "wash_wet": [
+  "Handen in het water – plons, plons, plons!"
+ ],
+ "wash_wrists": [
+  "Rond je pols – die vergeten veel mensen."
+ ]
+}

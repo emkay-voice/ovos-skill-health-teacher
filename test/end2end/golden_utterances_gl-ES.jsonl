@@ -1,0 +1,17 @@
+{"utterance": "a quen chamo cando estou enfermo", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "cal é o número do médico de garda", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "cal é o número de toxicoloxía", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "agora lavamos as mans", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "lava as mans comigo", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "teño que lavar as mans", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "apréndeme sobre saúde", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apréndeme sobre hixiene", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "comeza o mestre de saúde", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "canto medicamento podo tomar", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "cantas pastillas podo tomar", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "canto paracetamol pode tomar o meu fillo", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "que vimos co mestre de saúde", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "que aprendín sobre saúde", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "estou enfermo", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "teño gripe", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "teño febre", "lang": "gl-ES", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

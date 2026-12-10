@@ -1,0 +1,17 @@
+{"utterance": "chi devo chiamare quando sono malato", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "qual è il numero della guardia medica", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "qual è il numero del centro antiveleni", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "adesso ci laviamo le mani", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "lavati le mani con me", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "devo lavarmi le mani", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "insegnami la salute", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "insegnami l'igiene", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "avvia l'insegnante di salute", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "quanta medicina posso prendere", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "quante pastiglie posso prendere", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "quanto paracetamolo può prendere mio figlio", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "cosa abbiamo visto con l'insegnante di salute", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "cosa ho imparato sulla salute", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "sono malato", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "ho l'influenza", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "ho la febbre", "lang": "it-IT", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

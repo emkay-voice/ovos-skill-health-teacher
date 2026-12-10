@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Gesundheitslehrer",
+ "description": "Hygiene, Bakterien, Krankheit und Medizin: ein Händewasch-Kumpel, Husten und Niesen in den Ärmel, wie Krankheiten anstecken, Impfungen und Medizin nur von einem Erwachsenen. Nie Dosierungen oder Diagnosen, immer wo man anrufen kann. Beruht auf den dänischen Quellen sundhed.dk, Sundhedsstyrelsen und Statens Serum Institut. Maschinell übersetzt, und die Texte sind noch nicht von Gesundheitsfachleuten geprüft.",
+ "examples": [
+  "Jetzt waschen wir die Hände.",
+  "Bring mir etwas über Gesundheit bei.",
+  "Erzähl mir über Bakterien und Viren.",
+  "Wie wirkt eine Impfung?",
+  "Wie lange soll man die Hände waschen?",
+  "Wen rufe ich an, wenn ich krank bin?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

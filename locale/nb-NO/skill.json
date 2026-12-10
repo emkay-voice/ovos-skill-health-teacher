@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Helselærer",
+ "description": "Hygiene, bakterier, sykdom og medisin: en håndvaskkompis, hoste og nyse i ermet, hvordan sykdommer smitter, vaksiner og medisin bare fra en voksen. Aldri doser eller diagnoser, alltid hvor man ringer. Bygger på danske sundhed.dk, Sundhedsstyrelsen og Statens Serum Institut. Maskinoversatt, og tekstene er ikke gjennomgått av helsepersonell ennå.",
+ "examples": [
+  "Nå vasker vi hendene.",
+  "Lær meg om helse.",
+  "Fortell meg om bakterier og virus.",
+  "Hvordan virker en vaksine?",
+  "Hvor lenge skal man vaske hendene?",
+  "Hvem skal jeg ringe når jeg er syk?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

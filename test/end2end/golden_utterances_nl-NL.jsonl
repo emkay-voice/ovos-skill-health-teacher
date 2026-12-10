@@ -1,0 +1,17 @@
+{"utterance": "wie moet ik bellen als ik ziek ben", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "wat is het nummer van de huisartsenpost", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "wat is het nummer voor vergiftigingen", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "nu wassen we onze handen", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "was je handen met mij", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "ik moet mijn handen wassen", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "leer me over gezondheid", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "leer me over hygiëne", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "start de gezondheidsleraar", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hoeveel medicijn mag ik nemen", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "hoeveel pillen mag ik nemen", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "hoeveel paracetamol mag mijn kind", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "wat hebben we besproken bij de gezondheidsleraar", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "wat heb ik geleerd over gezondheid", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "ben ik ziek", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "heb ik griep", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "heb ik koorts", "lang": "nl-NL", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

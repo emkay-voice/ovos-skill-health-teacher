@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Medikua itxita dagoenean, {after_hours} zenbakira deitu daiteke: {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "Medikua itxita dagoenean, {after_hours} zenbakira deitu daiteke. Zenbakia hemen dago: {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Medikua itxita dagoenean, {after_hours} zenbakira deitu daiteke."
+ ],
+ "care_checked": [
+  "Egiaztatua {date} · {site}"
+ ],
+ "care_doctor": [
+  "Helduak zuen familia-medikuari dei diezaioke."
+ ],
+ "care_emergency": [
+  "Norbait orain arriskuan badago, deitu {emergency} zenbakira."
+ ],
+ "care_emergency_name": [
+  "Larrialdiak"
+ ],
+ "care_intro": [
+  "Gaixotzen bazara edo min hartzen baduzu, esan heldu bati."
+ ],
+ "care_poison": [
+  "Norbaitek hartu behar ez zuen zerbait hartu badu, deitu {poison} zerbitzura: {poison_number}."
+ ],
+ "care_title": [
+  "Nora deitu"
+ ],
+ "close_hands_1": [
+  "Praktikatu nahi duzu? Esan «orain eskuak garbituko ditugu», eta zurekin garbituko ditut eskuak."
+ ],
+ "close_medicine_1": [
+  "Gogoratu: botikak heldu batengandik bakarrik, eta botikei buruzko galderak farmaziari edo medikuari."
+ ],
+ "close_medicine_safety_1": [
+  "Zenbat botika hartu kutxan edo errezetan dago idatzita. Farmaziak edo medikuak erantzuten dituzte botikei buruzko galderak."
+ ],
+ "hint_being_sick": [
+  "Pentsatu zer behar duen gorputzak sendatzeko."
+ ],
+ "hint_clean": [
+  "Pentsatu non ezkuta daitezkeen mikrobioak."
+ ],
+ "hint_doctor_vaccine": [
+  "Txerto batek gorputza babesten laguntzen du."
+ ],
+ "hint_first_aid": [
+  "Lehenengoa beti heldu baten bila joatea da."
+ ],
+ "hint_germs": [
+  "Bakterioak eta birusak oso-oso txikiak dira."
+ ],
+ "hint_hands": [
+  "Pentsatu non ezkuta daitekeen zikinkeria."
+ ],
+ "hint_immune": [
+  "Gorputzak bere defendatzaileak ditu."
+ ],
+ "hint_infections": [
+  "Pentsatu nola pasatzen den pertsona batetik bestera."
+ ],
+ "hint_medicine": [
+  "Antibiotikoek bakterioen aurka egiten dute."
+ ],
+ "hint_medicine_safety": [
+  "Botikak heldu batek bakarrik ematen dizkizu."
+ ],
+ "hint_sneeze": [
+  "Pentsatu zer ukitzen duen eskuak gero."
+ ],
+ "hint_vaccines": [
+  "Txerto batek zerbait irakasten dio gorputzari."
+ ],
+ "opt_a_friend": [
+  "lagun batek"
+ ],
+ "opt_a_grownup": [
+  "heldu batek"
+ ],
+ "opt_all_done": [
+  "amaitu du"
+ ],
+ "opt_bacteria": [
+  "bakterioa"
+ ],
+ "opt_be_quiet": [
+  "isilik egon behar da"
+ ],
+ "opt_broken": [
+  "defentsak hautsita daude"
+ ],
+ "opt_by_itself": [
+  "berez etortzen da"
+ ],
+ "opt_call_emergency": [
+  "laguntza eskatzeko deitu"
+ ],
+ "opt_can_see": [
+  "bai"
+ ],
+ "opt_clean_plaster": [
+  "ondo garbitu eta tirita bat jarri"
+ ],
+ "opt_clean_towel": [
+  "bakoitzarentzat eskuoihal garbi bat"
+ ],
+ "opt_colour": [
+  "odolari kolorea eman"
+ ],
+ "opt_cough_hands": [
+  "eztulaz, doministikuz eta eskuz"
+ ],
+ "opt_defend": [
+  "gorputza defendatu"
+ ],
+ "opt_eat_now": [
+  "berehala jan"
+ ],
+ "opt_expensive": [
+  "garestiak dira"
+ ],
+ "opt_fact": [
+  "egia"
+ ],
+ "opt_false": [
+  "gezurra"
+ ],
+ "opt_free": [
+  "doakoak dira"
+ ],
+ "opt_get_grownup": [
+  "heldu baten bila joan"
+ ],
+ "opt_go_anyway": [
+  "eskolara joan hala ere"
+ ],
+ "opt_how_to_use": [
+  "nola erabili esaten du"
+ ],
+ "opt_in_hand": [
+  "eskuan"
+ ],
+ "opt_in_sleeve": [
+  "mahukan"
+ ],
+ "opt_just_plaster": [
+  "tirita bat bakarrik jarri"
+ ],
+ "opt_keep_quiet": [
+  "beretzat gorde"
+ ],
+ "opt_leave_dirt": [
+  "lurra barruan utzi"
+ ],
+ "opt_looks_nice": [
+  "polita da"
+ ],
+ "opt_makes_sick": [
+  "gaixotzeko"
+ ],
+ "opt_many_viruses": [
+  "hotzeria-birus desberdin asko daude"
+ ],
+ "opt_may_ask": [
+  "galderak egin daitezke"
+ ],
+ "opt_missing_spots": [
+  "erpuruak eta hatz artekoak ahaztu ditu"
+ ],
+ "opt_myself": [
+  "neuk"
+ ],
+ "opt_myth": [
+  "mitoa"
+ ],
+ "opt_never_others": [
+  "ez eskerrik asko esan eta heldu bati kontatu"
+ ],
+ "opt_palms_enough": [
+  "nahikoa dira ahurrak"
+ ],
+ "opt_pharmacy_doctor": [
+  "farmaziak edo medikuak"
+ ],
+ "opt_play_on": [
+  "jolasten jarraitu"
+ ],
+ "opt_protects": [
+  "babestuta egoteko"
+ ],
+ "opt_quick_splash": [
+  "zipriztin azkar bat"
+ ],
+ "opt_rest_drink": [
+  "atseden hartu eta zerbait edan"
+ ],
+ "opt_run_around": [
+  "egun osoan korrika ibili"
+ ],
+ "opt_share_ok": [
+  "pilula hartu"
+ ],
+ "opt_shared_towel": [
+  "ondo dago handia"
+ ],
+ "opt_soap_water": [
+  "ura eta xaboia"
+ ],
+ "opt_song_long": [
+  "abesti txiki batek irauten duen beste"
+ ],
+ "opt_spirit_only": [
+  "gel hidroalkoholikoa"
+ ],
+ "opt_stay_home": [
+  "etxean geratu"
+ ],
+ "opt_tell_grownup": [
+  "heldu bati esan"
+ ],
+ "opt_too_small": [
+  "ez, txikiegia da"
+ ],
+ "opt_trains": [
+  "defentsak entrenatzen ditu"
+ ],
+ "opt_true": [
+  "egia"
+ ],
+ "opt_try_one": [
+  "bat dastatu"
+ ],
+ "opt_virus": [
+  "birusa"
+ ],
+ "opt_wait_see": [
+  "itxaron eta ikusi"
+ ],
+ "opt_wash_after": [
+  "eskuak garbitu"
+ ],
+ "opt_wash_first": [
+  "lehenengo eskuak garbitu"
+ ],
+ "opt_wash_tips": [
+  "hatz-puntak ere bai"
+ ],
+ "opt_water_grownup": [
+  "ur epela eta heldu baten bila joan"
+ ],
+ "poison_emergency": [
+  "Norbait gaizki badago edo esnatzen ez bada, deitu {emergency} zenbakira orain."
+ ],
+ "poison_heard": [
+  "Ondo egin duzu esatea. Joan heldu baten bila berehala."
+ ],
+ "poison_line": [
+  "Helduak {poison} zerbitzura dei dezake: {poison_number}. Badakite zer egin."
+ ],
+ "poison_no_line": [
+  "Helduak medikuari dei diezaioke eta gertatutakoa kontatu."
+ ],
+ "progress_none": [
+  "Oraindik ez dugu osasunari buruz ezer ikusi, {name}."
+ ],
+ "progress_talked": [
+  "{name} eta biok hau ikusi dugu: {topics}."
+ ],
+ "q_after_nose": [
+  "Sofiek mukiak kendu ditu. Eta orain – eskuak garbitu, ala jolasten jarraitu?"
+ ],
+ "q_antibiotics_cold": [
+  "Mitoa ala egia: antibiotikoek hotzeria sendatzen dute."
+ ],
+ "q_ask_doctor": [
+  "Medikuari galderak egin dakizkioke, ala isilik egon behar da?"
+ ],
+ "q_ask_who": [
+  "Nork esan dezake zenbat botika hartu – farmaziak edo medikuak, ala lagun batek?"
+ ],
+ "q_before_food": [
+  "Ida lorategian jolasean ibili da, eta orain bazkaltzeko ordua da. Lehenengo eskuak garbitu behar ditu, ala berehala jan?"
+ ],
+ "q_big_burn": [
+  "Norbaitek besoaren zati handi batean erredura larria egin du. {emergency} zenbakira deitzen da, ala tirita bat jartzen da bakarrik?"
+ ],
+ "q_burn_water": [
+  "Astak hatza erre du lapiko bero batekin. Zer egiten da – hatza ur epel jariakorraren azpian jarri eta heldu baten bila joan, ala itxaron eta ikusi?"
+ ],
+ "q_chickenpox_once": [
+  "Egia ala gezurra: barizela izan dutenetako gehienak bizitza osorako immune geratzen dira."
+ ],
+ "q_cold_cause": [
+  "Bakterioa ala birusa: zerk eragiten du hotzeria?"
+ ],
+ "q_cold_goes": [
+  "Egia ala gezurra: hotzeria normalean berez pasatzen da."
+ ],
+ "q_cold_rest": [
+  "Lærke hotzeriarekin dago. Zerk laguntzen dio gehien gorputzari – atseden hartu eta zerbait edan, ala egun osoan korrika ibili?"
+ ],
+ "q_forgotten_spots": [
+  "Noahk eskuen barruko aldea bakarrik garbitzen du. Erpuruak eta hatz artekoak ahaztu ditu, ala amaitu du?"
+ ],
+ "q_found_pills": [
+  "Zure anaia txikiak pilula kutxa bat aurkitu du mahai gainean. Zer egiten duzu – berehala heldu baten bila joan, ala bat dastatu?"
+ ],
+ "q_friends_medicine": [
+  "Frejak buruko mina du. Bere lagunak esaten dio: «Nire pilula bat har dezakezu.» Frejak ez, eskerrik asko esan eta heldu bati kontatu behar dio, ala pilula hartu?"
+ ],
+ "q_germs_see": [
+  "Birus bat begiekin ikus daiteke? Ez, txikiegia da – ala bai?"
+ ],
+ "q_germs_spread": [
+  "Nola pasatzen da hotzeria pertsona batetik bestera – eztulaz, doministikuz eta eskuz, ala berez etortzen da?"
+ ],
+ "q_good_bacteria": [
+  "Egia ala gezurra: bakterio guztiak arriskutsuak dira."
+ ],
+ "q_lice_dirty": [
+  "Egia ala gezurra: zikina bazaude bakarrik harrapatzen dira zorriak."
+ ],
+ "q_many_colds": [
+  "Zergatik har daiteke hotzeria behin eta berriz – hotzeria-birus desberdin asko daudelako, ala defentsak hautsita daudelako?"
+ ],
+ "q_memory_cells": [
+  "Egia ala gezurra: gorputzak lehen izan duen gaixotasun bat gogora dezake."
+ ],
+ "q_nails_dirt": [
+  "Clarak zikinkeria du azazkalen azpian. Hatz-puntak ere garbitu behar ditu, ala nahikoa dira ahurrak?"
+ ],
+ "q_own_towel": [
+  "Gelan denek erabiltzen duten eskuoihal handi bat dago. Hobea da bakoitzarentzat eskuoihal garbi bat, ala ondo dago handia?"
+ ],
+ "q_read_package": [
+  "Zergatik irakurtzen du helduak kutxa botika bat eman aurretik – nola erabili esaten duelako, ala polita delako?"
+ ],
+ "q_sick_home": [
+  "Maltek sukarra du eta gaizki dago. Etxean geratu behar du, ala eskolara joan hala ere?"
+ ],
+ "q_small_cut": [
+  "Sebastianek urradura txiki bat egin du belaunean. Zein da hurrengo urrats egokia – ondo garbitu eta tirita bat jarri, ala lurra barruan utzi?"
+ ],
+ "q_sneeze_where": [
+  "Emilek doministiku egin behar du. Mahukan egin behar du, ala eskuan?"
+ ],
+ "q_stomach_hands": [
+  "Gastroenteritisa dabilenean – eskuak urez eta xaboiz garbitu behar dira, ala nahikoa da gel hidroalkoholikoa?"
+ ],
+ "q_tell_grownup": [
+  "Oscarrek sabeleko mina du eta gaizki dago. Heldu bati esan behar dio, ala beretzat gorde?"
+ ],
+ "q_vaccine_free": [
+  "Zenbat balio dute haurren txertoek Danimarkan – doakoak dira, ala garestiak?"
+ ],
+ "q_vaccine_others": [
+  "Egia ala gezurra: txertoek oraindik txertatu gabeko haurtxo txikiak ere babes ditzakete."
+ ],
+ "q_vaccine_train": [
+  "Zer egiten du txerto batek – defentsak entrenatzen ditu, ala gaixotu egiten zaitu?"
+ ],
+ "q_vaccine_why": [
+  "Zergatik txertatzen dira haurrak – gaixotasunen aurka babestuta egoteko, ala gaixotzeko?"
+ ],
+ "q_wash_long": [
+  "Zenbat denboran igurtzi behar da xaboia – abesti txiki batek irauten duen beste, ala zipriztin azkar bat bakarrik?"
+ ],
+ "q_white_cells": [
+  "Zer egiten dute globulu zuriek – gorputza defendatu, ala odolari kolorea eman?"
+ ],
+ "q_who_gives": [
+  "Nork eman diezazkizuke botikak – heldu batek, ala zuk zeuk har ditzakezu?"
+ ],
+ "qa_antibiotics_cold": [
+  "Ez. Antibiotikoek ez dute hotzeriaren aurka egiten, hotzeria birusek eragiten dutelako. Berez pasatzen da. Hala dio sundhed.dk webgune daniarrak."
+ ],
+ "qa_bacteria_virus": [
+  "Bakterioek eta birusek gaixo jar gaitzakete, baina bakterio asko onak dira. Antibiotikoek bakterioen aurka egiten dute, baina ez birusen aurka – horregatik ez dute hotzeria sendatzen. Hala dio sundhed.dk webgune daniarrak."
+ ],
+ "qa_cold_spread": [
+  "Bai. Hotzeria kutsatzen da eztul egitean, doministiku egitean eta mukiak kentzean – eta asko eskuen eta gauzen bidez. Hala dio sundhed.dk webgune daniarrak."
+ ],
+ "qa_offer_talk": [
+  "Gehiago hitz egingo dugu honi buruz: {topic}?"
+ ],
+ "qa_offer_wash": [
+  "Zurekin garbituko ditut eskuak?"
+ ],
+ "qa_vaccine_how": [
+  "Txerto batek defentsak entrenatzen ditu, gaixotasuna etortzen bada gorputzak azkar geldiarazi ahal izateko. Hala dio sundhed.dk webgune daniarrak."
+ ],
+ "qa_wash_long": [
+  "Igurtzi xaboia 15 eta 20 segundo artean – ahurrak, eskuen bizkarra, hatz artean, erpuruen inguruan, hatz-puntak eta eskumuturrak. Gero urberritu eta lehortu. Hala dio Sundhedsstyrelsen osasun-agintaritza daniarrak."
+ ],
+ "refer_dose": [
+  "Horri farmaziak edo medikuak erantzun diezaioke – kutxan edo errezetan ere badago. Zenbakia nahi duzu?"
+ ],
+ "refer_dose_short": [
+  "Zenbat botika hartu farmaziak edo medikuak esan dezake – kutxan edo errezetan ere badago."
+ ],
+ "refer_numbers": [
+  "Hona hemen zenbakiak."
+ ],
+ "refer_sick": [
+  "Ezin dut esan norbait gaixo dagoen – medikuak bai. Esan heldu bati. Zenbakia nahi duzu?"
+ ],
+ "refer_sick_short": [
+  "Ezin dut esan norbait gaixo dagoen – medikuak bai. Esan heldu bati."
+ ],
+ "step_why_after_nose": [
+  "Mukiak kendu ondoren, eskuak garbitzen dira. Horrela birusa ez da haietan geratzen."
+ ],
+ "step_why_antibiotics_cold": [
+  "Mitoa. Hotzeria birusek eragiten dute, eta antibiotikoek ez dute birusen aurka egiten."
+ ],
+ "step_why_ask_doctor": [
+  "Medikuari beti galde dakioke zer gertatuko den, eta zergatik."
+ ],
+ "step_why_ask_who": [
+  "Farmaziak edo medikuak. Kutxan edo errezetan ere badago."
+ ],
+ "step_why_before_food": [
+  "Jan aurretik eskuak garbitzen dira – batez ere kanpoan jolastu ondoren. Horrela zikinkeria eta mikrobioak ez dira janarira joaten."
+ ],
+ "step_why_big_burn": [
+  "{emergency} zenbakira deitzen da. Erredura handi bat mediku batek ikusi behar du berehala."
+ ],
+ "step_why_burn_water": [
+  "Berehala ur epel jariakorraren azpian, denbora luzez. Eta heldu baten bila joan."
+ ],
+ "step_why_chickenpox_once": [
+  "Egia. Gehienek txikitan izaten dute barizela eta gero bizitza osorako immune geratzen dira."
+ ],
+ "step_why_cold_cause": [
+  "Birus bat. Hotzeria beti birusek eragiten dute."
+ ],
+ "step_why_cold_goes": [
+  "Egia. Hotzeria berez pasatzen da. Ez dago laburrago egiten duen botikarik."
+ ],
+ "step_why_cold_rest": [
+  "Atseden hartu eta zerbait edan. Horrela gorputzak bere indarrak sendatzeko erabil ditzake."
+ ],
+ "step_why_forgotten_spots": [
+  "Erpuruak, hatz artekoak eta hatz-puntak askotan ahazten dira. Xaboiak leku guztietara iritsi behar du."
+ ],
+ "step_why_found_pills": [
+  "Heldu baten bila berehala joan. Zerbait hartu badu, helduak laguntza eskatzeko deitzen du."
+ ],
+ "step_why_friends_medicine": [
+  "Ez, eskerrik asko, eta heldu bati kontatu. Ez dira inoiz beste baten botikak hartzen."
+ ],
+ "step_why_germs_see": [
+  "Ez. Bakterioak eta birusak txikiegiak dira ikusteko."
+ ],
+ "step_why_germs_spread": [
+  "Eztulaz, doministikuz eta eskuz. Hotzeria kutsatzen den birus batek eragiten du."
+ ],
+ "step_why_good_bacteria": [
+  "Gezurra. Bakterio asko onak dira eta beti bizi dira gure barruan. Gutxi batzuek bakarrik gaixotzen gaituzte."
+ ],
+ "step_why_lice_dirty": [
+  "Gezurra. Edonork izan ditzake zorriak, eta xanpu arruntak ez ditu kentzen. Zorriek ez dute zerikusirik zikinkeriarekin."
+ ],
+ "step_why_many_colds": [
+  "Hotzeria-birus desberdin asko daudelako. Batekiko immune bihurtzen zara, baina ez besteekiko."
+ ],
+ "step_why_memory_cells": [
+  "Egia. Gorputzak memoria-zelulak gordetzen ditu, hurrengoan azkarrago borrokatu ahal izateko."
+ ],
+ "step_why_nails_dirt": [
+  "Hatz-puntak eta azazkalak ere bai. Hor ezkutatzen da zikinkeria."
+ ],
+ "step_why_own_towel": [
+  "Onena bakoitzarentzat eskuoihal garbi bat da. Askok erabiltzen duten eskuoihal batek mikrobioak zabal ditzake."
+ ],
+ "step_why_read_package": [
+  "Botika nola erabili esaten duelako. Hori beti egiten da lehenengo."
+ ],
+ "step_why_sick_home": [
+  "Gaixo zaudenean, etxean geratzen zara ondo egon arte. Zuretzat ona da – eta besteak ez dira kutsatzen."
+ ],
+ "step_why_small_cut": [
+  "Ondo garbitu eta tirita bat jarri. Horrela mikrobioak ez dira sartzen."
+ ],
+ "step_why_sneeze_where": [
+  "Mahukan. Eskuak gero dena ukitzen du, eta birusa berarekin doa."
+ ],
+ "step_why_stomach_hands": [
+  "Ura eta xaboia. Gastroenteritisarekin, gela bakarrik ez da nahikoa."
+ ],
+ "step_why_tell_grownup": [
+  "Heldu bati esan. Helduak zaindu dezake eta erabaki medikuari deitu behar zaion."
+ ],
+ "step_why_vaccine_free": [
+  "Doakoak dira. Haurren txertaketa-programa haur guztiei eskaintzen zaie."
+ ],
+ "step_why_vaccine_others": [
+  "Egia. Handiak txertatuta daudenean, ez dituzte txikiak hain erraz kutsatzen."
+ ],
+ "step_why_vaccine_train": [
+  "Defentsak entrenatzen ditu, gorputzak gaixotasuna azkar geldiarazi ahal izateko."
+ ],
+ "step_why_vaccine_why": [
+  "Babestuta egoteko. Txertoak gorputzari gaixotasuna ezagutzen irakasten dio, defendatu ahal izateko."
+ ],
+ "step_why_wash_long": [
+  "Igurtzi xaboia 15 eta 20 segundo artean. Abesti txiki bat erloju ona da."
+ ],
+ "step_why_white_cells": [
+  "Gorputza defendatzen dute. Globulu zuriek bakterioen eta birusen aurka borrokatzen dute."
+ ],
+ "step_why_who_gives": [
+  "Heldu batek. Botikak heldu batek bakarrik ematen dizkizu."
+ ],
+ "subject": [
+  "osasuna"
+ ],
+ "talk_being_sick_1": [
+  "Gaixo zaudenean, gorputza sendatzen ari da lanpetuta. Orduan atsedena behar du."
+ ],
+ "talk_being_sick_2": [
+  "Ona da zerbait edatea, adibidez ura."
+ ],
+ "talk_being_sick_3": [
+  "Gaixo zaudenean, etxean geratzen zara ondo egon arte, besteak ez kutsatzeko."
+ ],
+ "talk_being_sick_4": [
+  "Eta heldu batek zaindu behar zaitu. Esan beti heldu bati gaizki sentitzen zarenean."
+ ],
+ "talk_bye": [
+  "Eskerrik asko nirekin hitz egiteagatik, {name}."
+ ],
+ "talk_clean_1": [
+  "Azazkalen azpian zikinkeria ezkuta daiteke. Horregatik, eskuak garbitzean hatz-puntak eta azazkalak ere garbitzen dira."
+ ],
+ "talk_clean_2": [
+  "Eskuak eskuoihal garbi batekin lehortzen dira. Askok erabiltzen duten eskuoihal batek mikrobioak pasa ditzake batetik bestera."
+ ],
+ "talk_clean_3": [
+  "Ez da koilararik, sardexkarik edo edalontzirik partekatzen besteekin."
+ ],
+ "talk_clean_4": [
+  "Zorriek ez dute zerikusirik zikinkeriarekin. Edonork izan ditzake. Buruak elkarrengandik gertu daudenean kutsatzen dira, edo txanoa, eskuila edo orrazia partekatzen direnean."
+ ],
+ "talk_doctor_vaccine_1": [
+  "Medikuarenean, medikuak begiratu eta entzuten du, eta beti galde daiteke zer gertatuko den."
+ ],
+ "talk_doctor_vaccine_2": [
+  "Txerto bat ziztada txiki bat da, gorputzari gaixotasun bat ezagutzen irakasten diona. Horrela gorputzak defendatu egin dezake gaixotasuna etortzen bada."
+ ],
+ "talk_doctor_vaccine_3": [
+  "Danimarkan haur guztiei doako txertoak eskaintzen zaizkie hainbat gaixotasun larriren aurka. Haurren txertaketa-programa deitzen da."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Ziztada batek pixka bat min eman dezake. Guztiz normala da pixka bat beldurgarria iruditzea – eta heldu bati eskutik heltzea."
+ ],
+ "talk_first_aid_1": [
+  "Zauri txiki bat ur garbiz eta xaboi leun pixka batez garbitzen da. Gero tirita bat jartzen da."
+ ],
+ "talk_first_aid_2": [
+  "Tiritak zauria garbi mantentzen du, mikrobioak sar ez daitezen."
+ ],
+ "talk_first_aid_3": [
+  "Erre bazara, jarri lekua berehala ur epel jariakorraren azpian – denbora luzez, gutxienez 20 minutuz. Eta joan heldu baten bila."
+ ],
+ "talk_first_aid_4": [
+  "Zauri handiekin edo erredura handiekin {emergency} zenbakira deitzen da."
+ ],
+ "talk_germs_1": [
+  "Bakterioak eta birusak hain txikiak dira, ezin baitira begiekin ikusi."
+ ],
+ "talk_germs_2": [
+  "Bakterio asko onak dira. Beti bizi dira gure barruan, adibidez sabelean. Bakterio eta birus gutxi batzuek bakarrik gaixo gaitzakete."
+ ],
+ "talk_germs_3": [
+  "Pertsona batetik bestera pasatzen dira eztul eta doministiku egiten dugunean, eta eskuen bidez. Horregatik laguntzen du eskuak garbitzeak."
+ ],
+ "talk_germs_4": [
+  "Gorputza ona da defendatzen. Askotan berez sendatzen zara."
+ ],
+ "talk_hands_1": [
+  "Eskuak garbitzen ditugu zikinkeria, bakterioak eta birusak kentzeko, gaixotu ez gaitezen – eta besteak kutsa ez ditzagun."
+ ],
+ "talk_hands_2": [
+  "Eskuak garbitzen dira komunera joan ondoren, jan aurretik, mukiak kendu ondoren, kanpoan jolastu ondoren eta eskuak zikin daudenean."
+ ],
+ "talk_hands_3": [
+  "Lehenengo ura eskuetan, gero xaboia. Xaboia leku guztietan igurzten da: ahurrak, bizkarra, hatz artean, erpuruen inguruan, hatz-puntak eta eskumuturrak."
+ ],
+ "talk_hands_4": [
+  "Xaboia 15 eta 20 segundo artean igurzten da – abesti txiki batek irauten duen beste. Gero xaboia urberritzen da eta eskuak lehortzen dira."
+ ],
+ "talk_immune_1": [
+  "Gorputzak bere defentsa du bakterioen eta birusen aurka. Immunitate-sistema deitzen da."
+ ],
+ "talk_immune_2": [
+  "Azala harresi bat bezalakoa da, mikrobioak kanpoan uzten dituena. Horregatik da garrantzitsua zauri bat garbi mantentzea."
+ ],
+ "talk_immune_3": [
+  "Globulu zuriak gorputzaren defendatzaileak dira. Hezur-muinean egiten dira eta bakterioen eta birusen aurka borrokatzen dute."
+ ],
+ "talk_immune_4": [
+  "Gorputzak gaixotasun baten aurka borrokatu duenean, gogoratu egiten du. Hurrengoan defentsa azkarragoa da."
+ ],
+ "talk_immune_5": [
+  "Hotzeria baten ondoren, birus horrekiko immune zara – baina beste asko daude."
+ ],
+ "talk_infections_1": [
+  "Hotzeria birusek eragiten dute. Eztulaz, doministikuz eta eskuz kutsatzen da, eta normalean astebete edo bi astetan pasatzen da."
+ ],
+ "talk_infections_2": [
+  "Gripea ere birusek eragiten dute. Horregatik antibiotikoek ez dute gripea ere sendatzen."
+ ],
+ "talk_infections_3": [
+  "Gastroenteritisa gorakoen eta beherakoaren bidez kutsatzen da, eskuen, gauzen eta janariaren bidez. Garrantzitsuena nahikoa edatea da. Eta eskuak urez eta xaboiz garbitzea komunera joan ondoren eta jan aurretik."
+ ],
+ "talk_infections_4": [
+  "Barizela haurren gaixotasun bat da, sukarrarekin eta azalean babak dituena. Oso erraz kutsatzen da, baina izan dutenetako gehienak bizitza osorako immune geratzen dira."
+ ],
+ "talk_infections_5": [
+  "Kutsatze asko saihesten dira eskuak garbituz, mahukan eztul eta doministiku eginez eta gaixo zaudenean etxean geratuz."
+ ],
+ "talk_medicine_1": [
+  "Botikak pilulak, xarabea edo krema izan daitezke. Medikuak edo farmaziak badakite zein den egokia."
+ ],
+ "talk_medicine_2": [
+  "Zenbat hartu kutxan edo errezetan dago – eta haur batetik bestera aldatzen da. Haurrak ez dira heldu txikiak."
+ ],
+ "talk_medicine_3": [
+  "Horregatik heldu batek beti irakurtzen ditu lehenengo kutxa eta prospektua. Zalantzarik badago, farmaziari edo medikuari galdetzen zaio."
+ ],
+ "talk_medicine_4": [
+  "Antibiotikoak bakterioen aurkako botikak dira. Ez dute birusen aurka egiten – eta beraz ez hotzeriaren aurka."
+ ],
+ "talk_medicine_5": [
+  "Behar ez denean antibiotikoak hartzen badira, bakterioak erresistente bihur daitezke. Orduan botikak ez du gehiago funtzionatzen."
+ ],
+ "talk_medicine_6": [
+  "Botikak heldu batek bakarrik ematen dizkizu, eta haur txikiak iristen ez diren lekuan gordetzen dira."
+ ],
+ "talk_medicine_safety_1": [
+  "Botikek lagun dezakete gaixo zaudenean. Baina botika okerra arriskutsua izan daiteke."
+ ],
+ "talk_medicine_safety_2": [
+  "Horregatik botikak heldu batek bakarrik ematen dizkizu – inoiz ez zuk zeuk aurkitutako zerbait."
+ ],
+ "talk_medicine_safety_3": [
+  "Ez dira inoiz beste baten botikak hartzen. Medikuak eman dion pertsonarentzat dira."
+ ],
+ "talk_medicine_safety_4": [
+  "Botikak haur txikiak iristen ez diren lekuan gorde behar dira."
+ ],
+ "talk_sneeze_1": [
+  "Eztul eta doministiku egitean, tanta txikiak ateratzen dira. Haietan kutsatzen diren birusak egon daitezke."
+ ],
+ "talk_sneeze_2": [
+  "Horregatik mahukan egiten da eztul eta doministiku – ez eskuan. Eskuak gero ate-heldulekuak eta jostailuak ukitzen ditu."
+ ],
+ "talk_sneeze_3": [
+  "Mukiak kendu ondoren, eskuak garbitzen dira."
+ ],
+ "talk_sneeze_4": [
+  "Gaixo zaudenean, etxean geratzen zara, besteak ez kutsatzeko."
+ ],
+ "talk_start": [
+  "Hitz egin dezagun honi buruz: {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "Txerto batek defentsak entrenatzen ditu. Gero gorputzak benetako gaixotasuna aurkitzen badu, antigorputzak azkar egin eta geldiarazi dezake gaixotu aurretik."
+ ],
+ "talk_vaccines_2": [
+  "Danimarkan haur guztiei doako txertoak eskaintzen zaizkie haurren txertaketa-programan – oso txikitatik 12 urte inguru arte."
+ ],
+ "talk_vaccines_3": [
+  "Programak babesten du, besteak beste, elgorriaren, hazizturraren, errubeolaren, kukutxeztularen, tetanosaren eta poliomielitisaren aurka."
+ ],
+ "talk_vaccines_4": [
+  "Txertoek ez dute txertatua bakarrik babesten. Inguruan daudenak ere babesten dituzte, adibidez haurtxo oso txikiak."
+ ],
+ "topic_being_sick": [
+  "gaixo egotea"
+ ],
+ "topic_clean": [
+  "azazkalak, ilea eta eskuoihalak"
+ ],
+ "topic_doctor_vaccine": [
+  "medikua eta txertoak"
+ ],
+ "topic_first_aid": [
+  "lehen sorospen pixka bat"
+ ],
+ "topic_germs": [
+  "bakterioak eta birusak"
+ ],
+ "topic_hands": [
+  "eskuak eta eskuak garbitzea"
+ ],
+ "topic_immune": [
+  "immunitate-sistema"
+ ],
+ "topic_infections": [
+  "kutsatzea eta gaixotasunak"
+ ],
+ "topic_medicine": [
+  "botikak eta antibiotikoak"
+ ],
+ "topic_medicine_safety": [
+  "botikak eta segurtasuna"
+ ],
+ "topic_sneeze": [
+  "eztula eta doministikua"
+ ],
+ "topic_unknown": [
+  "Ez dut gai hori ezagutzen. Hauei buruz hitz egin dezaket: {topics}."
+ ],
+ "topic_vaccines": [
+  "nola funtzionatzen duten txertoek"
+ ],
+ "wash_backs": [
+  "Eskuaren bizkarrean – lehenengo bata, gero bestea."
+ ],
+ "wash_between": [
+  "Gurutzatu hatzak – garbitu ondo tartean."
+ ],
+ "wash_done": [
+  "Hara! Orain eskuak garbi dituzu. Oso ondo!"
+ ],
+ "wash_dry": [
+  "Eta lehortu ondo eskuoihal garbi batekin."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Hatz-puntak ahurrean – hazka, hazka, hazka."
+ ],
+ "wash_palms": [
+  "Igurtzi, igurtzi, igurtzi – ahurra ahurraren kontra."
+ ],
+ "wash_rinse": [
+  "Urberritu xaboia uraren azpian."
+ ],
+ "wash_soap": [
+  "Xaboi pixka bat – hasiko gara!"
+ ],
+ "wash_start": [
+  "Zatoz, garbitu ditzagun eskuak elkarrekin! Abestu nirekin nahi baduzu."
+ ],
+ "wash_stopped": [
+  "Ados, garbitzeari utziko diogu."
+ ],
+ "wash_thumbs": [
+  "Heldu erpuruari eta biratu."
+ ],
+ "wash_title": [
+  "Eskuak garbitzea"
+ ],
+ "wash_wet": [
+  "Eskuak uretara – plisti, plasta, plisti!"
+ ],
+ "wash_wrists": [
+  "Eskumuturraren inguruan – askok ahazten dute."
+ ]
+}

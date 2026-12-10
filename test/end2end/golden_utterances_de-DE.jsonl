@@ -1,0 +1,17 @@
+{"utterance": "wen rufe ich an wenn ich krank bin", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "was ist die Nummer vom ärztlichen Bereitschaftsdienst", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "was ist die Nummer vom Giftnotruf", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "care_numbers.intent", "machine_generated": true}
+{"utterance": "jetzt waschen wir die Hände", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "wasch die Hände mit mir", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "ich muss Hände waschen", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "handwash.intent", "machine_generated": true}
+{"utterance": "bring mir etwas über Gesundheit bei", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "bring mir etwas über Hygiene bei", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "starte den Gesundheitslehrer", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "wie viel Medizin darf ich nehmen", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "wie viele Tabletten darf ich nehmen", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "wie viel Paracetamol darf mein Kind nehmen", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "medicine_question.intent", "machine_generated": true}
+{"utterance": "was haben wir beim Gesundheitslehrer besprochen", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "was habe ich über Gesundheit gelernt", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "bin ich krank", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "habe ich Grippe", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}
+{"utterance": "habe ich Fieber", "lang": "de-DE", "skill_id": "ovos-skill-health-teacher.emkay-voice", "intent_label": "sick_question.intent", "machine_generated": true}

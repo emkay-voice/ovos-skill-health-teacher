@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur de santé",
+ "description": "Hygiène, microbes, maladie et médicaments : un copain de lavage des mains, tousser et éternuer dans sa manche, comment les maladies se transmettent, les vaccins et les médicaments seulement d'un adulte. Jamais de doses ni de diagnostics, toujours où appeler. S'appuie sur les sources danoises sundhed.dk, Sundhedsstyrelsen et Statens Serum Institut. Traduit automatiquement, et les textes n'ont pas encore été relus par des professionnels de santé.",
+ "examples": [
+  "On se lave les mains.",
+  "Apprends-moi la santé.",
+  "Parle-moi des bactéries et des virus.",
+  "Comment marche un vaccin ?",
+  "Combien de temps faut-il se laver les mains ?",
+  "Qui dois-je appeler quand je suis malade ?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

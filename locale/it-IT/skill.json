@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante di salute",
+ "description": "Igiene, germi, malattia e medicine: un amico per lavarsi le mani, tossire e starnutire nella manica, come si trasmettono le malattie, i vaccini e le medicine solo da un adulto. Mai dosi né diagnosi, sempre dove chiamare. Si basa sulle fonti danesi sundhed.dk, Sundhedsstyrelsen e Statens Serum Institut. Tradotto automaticamente, e i testi non sono ancora stati rivisti da professionisti sanitari.",
+ "examples": [
+  "Adesso ci laviamo le mani.",
+  "Insegnami la salute.",
+  "Parlami di batteri e virus.",
+  "Come funziona un vaccino?",
+  "Per quanto tempo bisogna lavarsi le mani?",
+  "Chi devo chiamare quando sono malato?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

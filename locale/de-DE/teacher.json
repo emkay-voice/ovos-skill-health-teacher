@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Wenn die Arztpraxis zu hat, kann man {after_hours} unter {after_hours_number} anrufen."
+ ],
+ "care_after_hours_find": [
+  "Wenn die Arztpraxis zu hat, kann man {after_hours} anrufen. Die Nummer steht auf {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Wenn die Arztpraxis zu hat, kann man {after_hours} anrufen."
+ ],
+ "care_checked": [
+  "Geprüft {date} · {site}"
+ ],
+ "care_doctor": [
+  "Der Erwachsene kann eure Hausarztpraxis anrufen."
+ ],
+ "care_emergency": [
+  "Ist jemand gerade in Gefahr, ruf {emergency} an."
+ ],
+ "care_emergency_name": [
+  "Notruf"
+ ],
+ "care_intro": [
+  "Wenn du krank wirst oder dich verletzt, sag es einem Erwachsenen."
+ ],
+ "care_poison": [
+  "Hat jemand etwas geschluckt, das er nicht sollte, ruf {poison} unter {poison_number} an."
+ ],
+ "care_title": [
+  "Hier kann man anrufen"
+ ],
+ "close_hands_1": [
+  "Willst du üben? Sag „jetzt waschen wir die Hände“, dann wasche ich die Hände mit dir."
+ ],
+ "close_medicine_1": [
+  "Denk dran: Medizin nur von einem Erwachsenen, und Fragen zu Medizin an die Apotheke oder die Ärztin."
+ ],
+ "close_medicine_safety_1": [
+  "Wie viel Medizin man nimmt, steht auf der Packung oder dem Rezept. Die Apotheke oder die Ärztin beantwortet Fragen zu Medizin."
+ ],
+ "hint_being_sick": [
+  "Denk daran, was der Körper braucht, um gesund zu werden."
+ ],
+ "hint_clean": [
+  "Denk daran, wo sich Bakterien verstecken können."
+ ],
+ "hint_doctor_vaccine": [
+  "Eine Impfung hilft, den Körper zu schützen."
+ ],
+ "hint_first_aid": [
+  "Das Erste ist immer: einen Erwachsenen holen."
+ ],
+ "hint_germs": [
+  "Bakterien und Viren sind sehr, sehr klein."
+ ],
+ "hint_hands": [
+  "Denk daran, wo sich Schmutz verstecken kann."
+ ],
+ "hint_immune": [
+  "Der Körper hat seine eigenen Verteidiger."
+ ],
+ "hint_infections": [
+  "Denk daran, wie es von einem zum anderen kommt."
+ ],
+ "hint_medicine": [
+  "Antibiotika wirken gegen Bakterien."
+ ],
+ "hint_medicine_safety": [
+  "Medizin bekommt man nur von einem Erwachsenen."
+ ],
+ "hint_sneeze": [
+  "Denk daran, was die Hand danach anfasst."
+ ],
+ "hint_vaccines": [
+  "Eine Impfung bringt dem Körper etwas bei."
+ ],
+ "opt_a_friend": [
+  "ein Freund"
+ ],
+ "opt_a_grownup": [
+  "ein Erwachsener"
+ ],
+ "opt_all_done": [
+  "er ist fertig"
+ ],
+ "opt_bacteria": [
+  "Bakterium"
+ ],
+ "opt_be_quiet": [
+  "man muss still sein"
+ ],
+ "opt_broken": [
+  "das Immunsystem ist kaputt"
+ ],
+ "opt_by_itself": [
+  "sie kommt einfach von selbst"
+ ],
+ "opt_call_emergency": [
+  "Hilfe rufen"
+ ],
+ "opt_can_see": [
+  "ja"
+ ],
+ "opt_clean_plaster": [
+  "sauber waschen und ein Pflaster drauf"
+ ],
+ "opt_clean_towel": [
+  "ein sauberes Handtuch für jeden"
+ ],
+ "opt_colour": [
+  "sie geben dem Blut Farbe"
+ ],
+ "opt_cough_hands": [
+  "durch Husten, Niesen und Hände"
+ ],
+ "opt_defend": [
+  "sie verteidigen den Körper"
+ ],
+ "opt_eat_now": [
+  "gleich essen"
+ ],
+ "opt_expensive": [
+  "sie sind teuer"
+ ],
+ "opt_fact": [
+  "Fakt"
+ ],
+ "opt_false": [
+  "falsch"
+ ],
+ "opt_free": [
+  "sie sind kostenlos"
+ ],
+ "opt_get_grownup": [
+  "einen Erwachsenen holen"
+ ],
+ "opt_go_anyway": [
+  "trotzdem in die Schule"
+ ],
+ "opt_how_to_use": [
+  "dort steht, wie sie benutzt wird"
+ ],
+ "opt_in_hand": [
+  "in die Hand"
+ ],
+ "opt_in_sleeve": [
+  "in den Ärmel"
+ ],
+ "opt_just_plaster": [
+  "nur ein Pflaster drauf"
+ ],
+ "opt_keep_quiet": [
+  "für sich behalten"
+ ],
+ "opt_leave_dirt": [
+  "die Erde drinlassen"
+ ],
+ "opt_looks_nice": [
+  "sie sieht schön aus"
+ ],
+ "opt_makes_sick": [
+  "um krank zu werden"
+ ],
+ "opt_many_viruses": [
+  "es gibt viele verschiedene Erkältungsviren"
+ ],
+ "opt_may_ask": [
+  "man darf fragen"
+ ],
+ "opt_missing_spots": [
+  "er hat die Daumen und zwischen den Fingern vergessen"
+ ],
+ "opt_myself": [
+  "ich selbst"
+ ],
+ "opt_myth": [
+  "Mythos"
+ ],
+ "opt_never_others": [
+  "nein danke sagen und es einem Erwachsenen sagen"
+ ],
+ "opt_palms_enough": [
+  "die Handflächen reichen"
+ ],
+ "opt_pharmacy_doctor": [
+  "die Apotheke oder die Ärztin"
+ ],
+ "opt_play_on": [
+  "weiterspielen"
+ ],
+ "opt_protects": [
+  "um geschützt zu sein"
+ ],
+ "opt_quick_splash": [
+  "ein schneller Spritzer"
+ ],
+ "opt_rest_drink": [
+  "Ruhe und etwas trinken"
+ ],
+ "opt_run_around": [
+  "den ganzen Tag herumrennen"
+ ],
+ "opt_share_ok": [
+  "die Tablette nehmen"
+ ],
+ "opt_shared_towel": [
+  "das große ist in Ordnung"
+ ],
+ "opt_soap_water": [
+  "Seife und Wasser"
+ ],
+ "opt_song_long": [
+  "so lange wie ein kleines Lied"
+ ],
+ "opt_spirit_only": [
+  "Desinfektionsmittel"
+ ],
+ "opt_stay_home": [
+  "zu Hause bleiben"
+ ],
+ "opt_tell_grownup": [
+  "es einem Erwachsenen sagen"
+ ],
+ "opt_too_small": [
+  "nein, es ist zu klein"
+ ],
+ "opt_trains": [
+  "trainiert das Immunsystem"
+ ],
+ "opt_true": [
+  "wahr"
+ ],
+ "opt_try_one": [
+  "eine probieren"
+ ],
+ "opt_virus": [
+  "Virus"
+ ],
+ "opt_wait_see": [
+  "abwarten"
+ ],
+ "opt_wash_after": [
+  "Hände waschen"
+ ],
+ "opt_wash_first": [
+  "zuerst die Hände waschen"
+ ],
+ "opt_wash_tips": [
+  "auch die Fingerspitzen"
+ ],
+ "opt_water_grownup": [
+  "lauwarmes Wasser und einen Erwachsenen holen"
+ ],
+ "poison_emergency": [
+  "Geht es jemandem schlecht, oder wacht er nicht auf, ruf jetzt {emergency} an."
+ ],
+ "poison_heard": [
+  "Gut, dass du es sagst. Hol sofort einen Erwachsenen."
+ ],
+ "poison_line": [
+  "Der Erwachsene kann {poison} unter {poison_number} anrufen. Dort weiß man, was zu tun ist."
+ ],
+ "poison_no_line": [
+  "Der Erwachsene kann die Ärztin anrufen und erzählen, was passiert ist."
+ ],
+ "progress_none": [
+  "Wir haben noch nichts über Gesundheit besprochen, {name}."
+ ],
+ "progress_talked": [
+  "{name} und ich haben {topics} besprochen."
+ ],
+ "q_after_nose": [
+  "Sofie hat sich die Nase geputzt. Und jetzt – Hände waschen oder weiterspielen?"
+ ],
+ "q_antibiotics_cold": [
+  "Mythos oder Fakt: Antibiotika helfen gegen Erkältung."
+ ],
+ "q_ask_doctor": [
+  "Darf man der Ärztin Fragen stellen, oder muss man still sein?"
+ ],
+ "q_ask_who": [
+  "Wer kann sagen, wie viel Medizin man nimmt – die Apotheke oder die Ärztin, oder ein Freund?"
+ ],
+ "q_before_food": [
+  "Ida hat im Garten gespielt, und jetzt gibt es Essen. Soll sie zuerst die Hände waschen oder gleich essen?"
+ ],
+ "q_big_burn": [
+  "Jemand hat sich schlimm an einem großen Teil des Arms verbrannt. Ruft man {emergency} an, oder klebt man nur ein Pflaster drauf?"
+ ],
+ "q_burn_water": [
+  "Asta hat sich den Finger an einem heißen Topf verbrannt. Was tut man – den Finger unter lauwarmes fließendes Wasser halten und einen Erwachsenen holen, oder abwarten?"
+ ],
+ "q_chickenpox_once": [
+  "Wahr oder falsch: Die meisten, die Windpocken hatten, sind ihr Leben lang immun."
+ ],
+ "q_cold_cause": [
+  "Bakterium oder Virus: Was macht eine Erkältung?"
+ ],
+ "q_cold_goes": [
+  "Wahr oder falsch: Eine Erkältung geht meist von selbst vorbei."
+ ],
+ "q_cold_rest": [
+  "Lærke ist erkältet. Was hilft dem Körper am besten – Ruhe und etwas trinken, oder den ganzen Tag herumrennen?"
+ ],
+ "q_forgotten_spots": [
+  "Noah wäscht nur die Innenseite seiner Hände. Hat er die Daumen und die Stellen zwischen den Fingern vergessen, oder ist er fertig?"
+ ],
+ "q_found_pills": [
+  "Dein kleiner Bruder hat eine Packung Tabletten auf dem Tisch gefunden. Was machst du – sofort einen Erwachsenen holen oder eine probieren?"
+ ],
+ "q_friends_medicine": [
+  "Freja hat Kopfweh. Ihre Freundin sagt: „Du kannst eine von meinen Tabletten haben.“ Soll Freja nein danke sagen und es einem Erwachsenen sagen, oder die Tablette nehmen?"
+ ],
+ "q_germs_see": [
+  "Kann man ein Virus mit den Augen sehen? Nein, es ist zu klein – oder ja?"
+ ],
+ "q_germs_spread": [
+  "Wie kommt eine Erkältung von einem zum anderen – durch Husten, Niesen und Hände, oder kommt sie einfach von selbst?"
+ ],
+ "q_good_bacteria": [
+  "Wahr oder falsch: Alle Bakterien sind gefährlich."
+ ],
+ "q_lice_dirty": [
+  "Wahr oder falsch: Läuse bekommt man nur, wenn man schmutzig ist."
+ ],
+ "q_many_colds": [
+  "Warum kann man immer wieder erkältet sein – weil es viele verschiedene Erkältungsviren gibt, oder weil das Immunsystem kaputt ist?"
+ ],
+ "q_memory_cells": [
+  "Wahr oder falsch: Der Körper kann sich an eine Krankheit erinnern, die er schon hatte."
+ ],
+ "q_nails_dirt": [
+  "Clara hat Schmutz unter den Nägeln. Soll sie auch die Fingerspitzen waschen, oder reichen die Handflächen?"
+ ],
+ "q_own_towel": [
+  "Im Klassenzimmer hängt ein großes Handtuch, das alle benutzen. Ist ein sauberes Handtuch für jeden besser, oder ist das große in Ordnung?"
+ ],
+ "q_read_package": [
+  "Warum liest der Erwachsene die Packung, bevor man Medizin bekommt – weil dort steht, wie sie benutzt wird, oder weil sie schön aussieht?"
+ ],
+ "q_sick_home": [
+  "Malte hat Fieber und fühlt sich schlecht. Soll er zu Hause bleiben oder trotzdem in die Schule gehen?"
+ ],
+ "q_small_cut": [
+  "Sebastian hat eine kleine Schürfwunde am Knie. Was ist der kluge nächste Schritt – sauber waschen und ein Pflaster drauf, oder die Erde drinlassen?"
+ ],
+ "q_sneeze_where": [
+  "Emil muss niesen. Soll er in den Ärmel oder in die Hand niesen?"
+ ],
+ "q_stomach_hands": [
+  "Wenn Magen-Darm umgeht – soll man die Hände mit Seife und Wasser waschen, oder reicht Desinfektionsmittel?"
+ ],
+ "q_tell_grownup": [
+  "Oscar hat Bauchweh und fühlt sich schlecht. Soll er es einem Erwachsenen sagen oder für sich behalten?"
+ ],
+ "q_vaccine_free": [
+  "Was kosten die Kinderimpfungen in Dänemark – sie sind kostenlos, oder sie sind teuer?"
+ ],
+ "q_vaccine_others": [
+  "Wahr oder falsch: Impfungen können auch kleine Babys schützen, die noch nicht geimpft sind."
+ ],
+ "q_vaccine_train": [
+  "Was macht eine Impfung – trainiert sie das Immunsystem, oder macht sie krank?"
+ ],
+ "q_vaccine_why": [
+  "Warum bekommen Kinder Impfungen – um vor Krankheiten geschützt zu sein, oder um krank zu werden?"
+ ],
+ "q_wash_long": [
+  "Wie lange soll man die Seife einreiben – so lange wie ein kleines Lied, oder nur ein schneller Spritzer?"
+ ],
+ "q_white_cells": [
+  "Was machen die weißen Blutkörperchen – verteidigen sie den Körper, oder geben sie dem Blut Farbe?"
+ ],
+ "q_who_gives": [
+  "Wer darf dir Medizin geben – ein Erwachsener, oder darfst du sie selbst nehmen?"
+ ],
+ "qa_antibiotics_cold": [
+  "Nein. Antibiotika wirken nicht gegen Erkältung, denn eine Erkältung kommt von Viren. Sie geht von selbst vorbei. Das schreibt das dänische sundhed.dk."
+ ],
+ "qa_bacteria_virus": [
+  "Bakterien und Viren können uns beide krank machen, aber viele Bakterien sind gut. Antibiotika wirken gegen Bakterien, aber nicht gegen Viren – deshalb helfen sie nicht gegen Erkältung. Das schreibt das dänische sundhed.dk."
+ ],
+ "qa_cold_spread": [
+  "Ja. Eine Erkältung steckt an, wenn man hustet, niest und sich die Nase putzt – und viel über Hände und Dinge. Das schreibt das dänische sundhed.dk."
+ ],
+ "qa_offer_talk": [
+  "Sollen wir mehr über {topic} reden?"
+ ],
+ "qa_offer_wash": [
+  "Soll ich mit dir die Hände waschen?"
+ ],
+ "qa_vaccine_how": [
+  "Eine Impfung trainiert das Immunsystem, damit der Körper die Krankheit schnell stoppen kann, wenn sie kommt. Das schreibt das dänische sundhed.dk."
+ ],
+ "qa_wash_long": [
+  "Reib die Seife 15 bis 20 Sekunden ein – Handflächen, Handrücken, zwischen den Fingern, um die Daumen, die Fingerspitzen und die Handgelenke. Danach abspülen und abtrocknen. Das schreibt die dänische Gesundheitsbehörde Sundhedsstyrelsen."
+ ],
+ "refer_dose": [
+  "Das kann die Apotheke oder die Ärztin beantworten – es steht auch auf der Packung oder dem Rezept. Möchtest du die Nummer?"
+ ],
+ "refer_dose_short": [
+  "Wie viel Medizin man nimmt, kann die Apotheke oder die Ärztin beantworten – es steht auch auf der Packung oder dem Rezept."
+ ],
+ "refer_numbers": [
+  "Hier sind die Nummern."
+ ],
+ "refer_sick": [
+  "Ob jemand krank ist, kann ich nicht beantworten – das kann die Ärztin. Sag es einem Erwachsenen. Möchtest du die Nummer?"
+ ],
+ "refer_sick_short": [
+  "Ob jemand krank ist, kann ich nicht beantworten – das kann die Ärztin. Sag es einem Erwachsenen."
+ ],
+ "step_why_after_nose": [
+  "Nach dem Naseputzen wäscht man die Hände. Dann bleibt das Virus nicht daran hängen."
+ ],
+ "step_why_antibiotics_cold": [
+  "Mythos. Eine Erkältung kommt von Viren, und Antibiotika wirken nicht gegen Viren."
+ ],
+ "step_why_ask_doctor": [
+  "Man darf die Ärztin immer fragen, was passiert und warum."
+ ],
+ "step_why_ask_who": [
+  "Die Apotheke oder die Ärztin. Es steht auch auf der Packung oder dem Rezept."
+ ],
+ "step_why_before_food": [
+  "Vor dem Essen wäscht man die Hände – besonders nach dem Spielen draußen. Dann kommen Schmutz und Bakterien nicht ins Essen."
+ ],
+ "step_why_big_burn": [
+  "Man ruft {emergency} an. Eine große Verbrennung muss sofort eine Ärztin ansehen."
+ ],
+ "step_why_burn_water": [
+  "Sofort unter lauwarmes fließendes Wasser, lange. Und einen Erwachsenen holen."
+ ],
+ "step_why_chickenpox_once": [
+  "Wahr. Die meisten bekommen Windpocken als Kind und sind danach ihr Leben lang immun."
+ ],
+ "step_why_cold_cause": [
+  "Ein Virus. Eine Erkältung kommt immer von Viren."
+ ],
+ "step_why_cold_goes": [
+  "Wahr. Eine Erkältung geht von selbst vorbei. Es gibt keine Medizin, die sie kürzer macht."
+ ],
+ "step_why_cold_rest": [
+  "Ruhe und etwas trinken. Dann kann der Körper seine Kraft zum Gesundwerden nutzen."
+ ],
+ "step_why_forgotten_spots": [
+  "Die Daumen, die Stellen zwischen den Fingern und die Fingerspitzen werden oft vergessen. Die Seife muss überall hin."
+ ],
+ "step_why_found_pills": [
+  "Sofort einen Erwachsenen holen. Hat er etwas gegessen, ruft der Erwachsene Hilfe."
+ ],
+ "step_why_friends_medicine": [
+  "Nein danke, und es einem Erwachsenen sagen. Man nimmt nie die Medizin von anderen."
+ ],
+ "step_why_germs_see": [
+  "Nein. Bakterien und Viren sind viel zu klein, um sie zu sehen."
+ ],
+ "step_why_germs_spread": [
+  "Durch Husten, Niesen und Hände. Eine Erkältung kommt von einem Virus, das ansteckt."
+ ],
+ "step_why_good_bacteria": [
+  "Falsch. Viele Bakterien sind gut und leben immer in uns. Nur wenige machen uns krank."
+ ],
+ "step_why_lice_dirty": [
+  "Falsch. Jeder kann Läuse bekommen, und normales Shampoo wäscht sie nicht weg. Läuse haben nichts mit Schmutz zu tun."
+ ],
+ "step_why_many_colds": [
+  "Weil es viele verschiedene Erkältungsviren gibt. Man wird gegen eines immun, aber nicht gegen die anderen."
+ ],
+ "step_why_memory_cells": [
+  "Wahr. Der Körper behält Gedächtniszellen, damit er beim nächsten Mal schneller kämpfen kann."
+ ],
+ "step_why_nails_dirt": [
+  "Auch die Fingerspitzen und die Nägel. Dort versteckt sich der Schmutz."
+ ],
+ "step_why_own_towel": [
+  "Ein sauberes Handtuch für jeden ist am besten. Ein Handtuch, das viele benutzen, kann Bakterien verbreiten."
+ ],
+ "step_why_read_package": [
+  "Weil dort steht, wie die Medizin benutzt wird. Das macht man immer zuerst."
+ ],
+ "step_why_sick_home": [
+  "Wenn man krank ist, bleibt man zu Hause, bis man wieder gesund ist. Das ist gut für einen selbst – und die anderen werden nicht angesteckt."
+ ],
+ "step_why_small_cut": [
+  "Sauber waschen und ein Pflaster drauf. Dann kommen die Bakterien nicht hinein."
+ ],
+ "step_why_sneeze_where": [
+  "In den Ärmel. Die Hand fasst danach alles Mögliche an, und dann geht das Virus mit."
+ ],
+ "step_why_stomach_hands": [
+  "Seife und Wasser. Bei Magen-Darm reicht Desinfektionsmittel allein nicht."
+ ],
+ "step_why_tell_grownup": [
+  "Es einem Erwachsenen sagen. Der Erwachsene kann auf ihn aufpassen und entscheiden, ob man die Ärztin anruft."
+ ],
+ "step_why_vaccine_free": [
+  "Sie sind kostenlos. Das Kinderimpfprogramm ist ein Angebot für alle Kinder."
+ ],
+ "step_why_vaccine_others": [
+  "Wahr. Wenn die Großen geimpft sind, stecken sie die Kleinen nicht so leicht an."
+ ],
+ "step_why_vaccine_train": [
+  "Sie trainiert das Immunsystem, damit der Körper die Krankheit schnell stoppen kann."
+ ],
+ "step_why_vaccine_why": [
+  "Um geschützt zu sein. Die Impfung bringt dem Körper bei, die Krankheit zu erkennen, damit er sich wehren kann."
+ ],
+ "step_why_wash_long": [
+  "Reib die Seife 15 bis 20 Sekunden ein. Ein kleines Lied ist eine gute Uhr."
+ ],
+ "step_why_white_cells": [
+  "Sie verteidigen den Körper. Weiße Blutkörperchen kämpfen gegen Bakterien und Viren."
+ ],
+ "step_why_who_gives": [
+  "Ein Erwachsener. Medizin bekommt man nur von einem Erwachsenen."
+ ],
+ "subject": [
+  "Gesundheit"
+ ],
+ "talk_being_sick_1": [
+  "Wenn man krank ist, ist der Körper damit beschäftigt, gesund zu werden. Dann braucht er Ruhe."
+ ],
+ "talk_being_sick_2": [
+  "Es ist gut, etwas zu trinken, zum Beispiel Wasser."
+ ],
+ "talk_being_sick_3": [
+  "Wenn man krank ist, bleibt man zu Hause, bis man gesund ist, damit man niemanden ansteckt."
+ ],
+ "talk_being_sick_4": [
+  "Und ein Erwachsener soll auf einen aufpassen. Sag immer einem Erwachsenen Bescheid, wenn es dir schlecht geht."
+ ],
+ "talk_bye": [
+  "Danke, dass du mit mir geredet hast, {name}."
+ ],
+ "talk_clean_1": [
+  "Unter den Nägeln kann sich Schmutz verstecken. Deshalb wäscht man beim Händewaschen auch die Fingerspitzen und die Nägel."
+ ],
+ "talk_clean_2": [
+  "Die Hände trocknet man an einem sauberen Handtuch ab. Ein Handtuch, das viele benutzen, kann Bakterien von einem zum anderen tragen."
+ ],
+ "talk_clean_3": [
+  "Man teilt auch keinen Löffel, keine Gabel und keine Tasse mit anderen."
+ ],
+ "talk_clean_4": [
+  "Kopfläuse haben nichts mit Schmutz zu tun. Jeder kann Läuse bekommen. Sie stecken an, wenn Köpfe nah beieinander sind oder wenn man Mütze, Bürste oder Kamm teilt."
+ ],
+ "talk_doctor_vaccine_1": [
+  "Bei der Ärztin schaut und hört sie hin, und man darf immer fragen, was passiert."
+ ],
+ "talk_doctor_vaccine_2": [
+  "Eine Impfung ist ein kleiner Piks, der dem Körper beibringt, eine Krankheit zu erkennen. Dann kann sich der Körper wehren, wenn die Krankheit kommt."
+ ],
+ "talk_doctor_vaccine_3": [
+  "In Dänemark bekommen alle Kinder kostenlose Impfungen gegen mehrere schwere Krankheiten angeboten. Das heißt Kinderimpfprogramm."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Ein Piks kann ein bisschen pieken. Es ist ganz in Ordnung, das ein bisschen unheimlich zu finden – und einen Erwachsenen an der Hand zu halten."
+ ],
+ "talk_first_aid_1": [
+  "Eine kleine Wunde wäscht man mit sauberem Wasser und etwas milder Seife. Dann kommt ein Pflaster drauf."
+ ],
+ "talk_first_aid_2": [
+  "Das Pflaster hält die Wunde sauber, damit keine Bakterien hineinkommen."
+ ],
+ "talk_first_aid_3": [
+  "Hat man sich verbrannt, kommt die Stelle sofort unter fließendes, lauwarmes Wasser – lange, mindestens 20 Minuten. Und hol einen Erwachsenen."
+ ],
+ "talk_first_aid_4": [
+  "Bei großen Wunden oder großen Verbrennungen ruft man {emergency} an."
+ ],
+ "talk_germs_1": [
+  "Bakterien und Viren sind so klein, dass man sie mit den Augen nicht sehen kann."
+ ],
+ "talk_germs_2": [
+  "Viele Bakterien sind gut. Sie leben immer in uns, zum Beispiel im Bauch. Nur wenige Bakterien und Viren können uns krank machen."
+ ],
+ "talk_germs_3": [
+  "Sie kommen von einem zum anderen, wenn wir husten und niesen, und über die Hände. Deshalb hilft Händewaschen."
+ ],
+ "talk_germs_4": [
+  "Der Körper kann sich gut wehren. Oft wird man von selbst wieder gesund."
+ ],
+ "talk_hands_1": [
+  "Wir waschen die Hände, um Schmutz, Bakterien und Viren loszuwerden, damit wir nicht krank werden – und andere nicht anstecken."
+ ],
+ "talk_hands_2": [
+  "Man wäscht die Hände nach der Toilette, vor dem Essen, nach dem Naseputzen, nach dem Spielen draußen und wenn die Hände schmutzig sind."
+ ],
+ "talk_hands_3": [
+  "Zuerst Wasser auf die Hände, dann Seife. Die Seife wird überall eingerieben: Handflächen, Handrücken, zwischen den Fingern, um die Daumen, Fingerspitzen und Handgelenke."
+ ],
+ "talk_hands_4": [
+  "Die Seife wird 15 bis 20 Sekunden eingerieben – so lange wie ein kleines Lied. Dann spült man die Seife ab und trocknet die Hände."
+ ],
+ "talk_immune_1": [
+  "Der Körper hat seine eigene Abwehr gegen Bakterien und Viren. Sie heißt Immunsystem."
+ ],
+ "talk_immune_2": [
+  "Die Haut ist wie eine Mauer, die Bakterien draußen hält. Deshalb ist es wichtig, eine Wunde sauber zu halten."
+ ],
+ "talk_immune_3": [
+  "Die weißen Blutkörperchen sind die Verteidiger des Körpers. Sie werden im Knochenmark gemacht und kämpfen gegen Bakterien und Viren."
+ ],
+ "talk_immune_4": [
+  "Wenn der Körper eine Krankheit bekämpft hat, erinnert er sich daran. Beim nächsten Mal geht die Abwehr schneller."
+ ],
+ "talk_immune_5": [
+  "Nach einer Erkältung ist man gegen genau dieses Virus immun – aber es gibt viele andere."
+ ],
+ "talk_infections_1": [
+  "Eine Erkältung kommt von Viren. Sie steckt durch Husten, Niesen und Hände an und geht meist in ein bis zwei Wochen vorbei."
+ ],
+ "talk_infections_2": [
+  "Die Grippe kommt auch von Viren. Deshalb helfen Antibiotika auch nicht gegen Grippe."
+ ],
+ "talk_infections_3": [
+  "Magen-Darm steckt über Erbrochenes und Durchfall an, über Hände, Dinge und Essen. Das Wichtigste ist, genug zu trinken. Und die Hände nach der Toilette und vor dem Essen mit Seife und Wasser zu waschen."
+ ],
+ "talk_infections_4": [
+  "Windpocken sind eine Kinderkrankheit mit Fieber und Bläschen auf der Haut. Sie stecken sehr leicht an, aber die meisten, die sie hatten, sind ihr Leben lang immun."
+ ],
+ "talk_infections_5": [
+  "Viel Ansteckung vermeidet man, wenn man die Hände wäscht, in den Ärmel hustet und niest und zu Hause bleibt, wenn man krank ist."
+ ],
+ "talk_medicine_1": [
+  "Medizin kann Tabletten, Saft oder Creme sein. Die Ärztin oder die Apotheke weiß, was passt."
+ ],
+ "talk_medicine_2": [
+  "Wie viel man nimmt, steht auf der Packung oder dem Rezept – und das ist von Kind zu Kind verschieden. Kinder sind keine kleinen Erwachsenen."
+ ],
+ "talk_medicine_3": [
+  "Deshalb liest ein Erwachsener immer zuerst die Packung und den Beipackzettel. Ist man unsicher, fragt man die Apotheke oder die Ärztin."
+ ],
+ "talk_medicine_4": [
+  "Antibiotika sind Medizin gegen Bakterien. Sie wirken nicht gegen Viren – und deshalb nicht gegen Erkältung."
+ ],
+ "talk_medicine_5": [
+  "Nimmt man Antibiotika, wenn es nicht nötig ist, können die Bakterien widerstandsfähig werden. Dann wirkt die Medizin nicht mehr."
+ ],
+ "talk_medicine_6": [
+  "Medizin bekommt man nur von einem Erwachsenen, und sie steht dort, wo kleine Kinder nicht hinkommen."
+ ],
+ "talk_medicine_safety_1": [
+  "Medizin kann helfen, wenn man krank ist. Aber die falsche Medizin kann gefährlich sein."
+ ],
+ "talk_medicine_safety_2": [
+  "Deshalb bekommt man Medizin nur von einem Erwachsenen – nie etwas, das man selbst findet."
+ ],
+ "talk_medicine_safety_3": [
+  "Man nimmt nie die Medizin von anderen. Sie ist für den, dem die Ärztin sie gegeben hat."
+ ],
+ "talk_medicine_safety_4": [
+  "Medizin gehört dorthin, wo kleine Kinder nicht hinkommen."
+ ],
+ "talk_sneeze_1": [
+  "Wenn man hustet und niest, kommen kleine Tröpfchen heraus. Darin können Viren sein, die anstecken."
+ ],
+ "talk_sneeze_2": [
+  "Deshalb hustet und niest man in den Ärmel – nicht in die Hand. Die Hand fasst danach Türklinken und Spielsachen an."
+ ],
+ "talk_sneeze_3": [
+  "Nach dem Naseputzen wäscht man die Hände."
+ ],
+ "talk_sneeze_4": [
+  "Wenn man krank ist, bleibt man zu Hause, damit man die anderen nicht ansteckt."
+ ],
+ "talk_start": [
+  "Lass uns über {topic} reden, {name}."
+ ],
+ "talk_vaccines_1": [
+  "Eine Impfung trainiert das Immunsystem. Trifft der Körper später die echte Krankheit, kann er schnell Antikörper machen und sie stoppen, bevor man krank wird."
+ ],
+ "talk_vaccines_2": [
+  "In Dänemark bekommen alle Kinder im Kinderimpfprogramm kostenlose Impfungen angeboten – vom Babyalter bis etwa 12 Jahre."
+ ],
+ "talk_vaccines_3": [
+  "Das Programm schützt unter anderem vor Masern, Mumps, Röteln, Keuchhusten, Tetanus und Polio."
+ ],
+ "talk_vaccines_4": [
+  "Impfungen schützen nicht nur den, der geimpft wird. Sie schützen auch die um ihn herum, zum Beispiel ganz kleine Babys."
+ ],
+ "topic_being_sick": [
+  "krank sein"
+ ],
+ "topic_clean": [
+  "Nägel, Haare und Handtücher"
+ ],
+ "topic_doctor_vaccine": [
+  "die Ärztin und Impfungen"
+ ],
+ "topic_first_aid": [
+  "ein bisschen Erste Hilfe"
+ ],
+ "topic_germs": [
+  "Bakterien und Viren"
+ ],
+ "topic_hands": [
+  "Hände und Händewaschen"
+ ],
+ "topic_immune": [
+  "das Immunsystem"
+ ],
+ "topic_infections": [
+  "Ansteckung und Krankheiten"
+ ],
+ "topic_medicine": [
+  "Medizin und Antibiotika"
+ ],
+ "topic_medicine_safety": [
+  "Medizin und Sicherheit"
+ ],
+ "topic_sneeze": [
+  "Husten und Niesen"
+ ],
+ "topic_unknown": [
+  "Das Thema kenne ich nicht. Ich kann über {topics} reden."
+ ],
+ "topic_vaccines": [
+  "wie Impfungen wirken"
+ ],
+ "wash_backs": [
+  "Auf den Handrücken – erst den einen, dann den anderen."
+ ],
+ "wash_between": [
+  "Finger verschränken – gut dazwischen waschen."
+ ],
+ "wash_done": [
+  "So! Jetzt sind deine Hände sauber. Gut gemacht!"
+ ],
+ "wash_dry": [
+  "Und gut an einem sauberen Handtuch abtrocknen."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Fingerspitzen in die Handfläche – kratz, kratz, kratz."
+ ],
+ "wash_palms": [
+  "Reiben, reiben, reiben – Handfläche an Handfläche."
+ ],
+ "wash_rinse": [
+  "Die Seife unter dem Wasser abspülen."
+ ],
+ "wash_soap": [
+  "Ein bisschen Seife – jetzt geht's los!"
+ ],
+ "wash_start": [
+  "Komm, wir waschen zusammen die Hände! Sing mit, wenn du magst."
+ ],
+ "wash_stopped": [
+  "Okay, wir hören mit dem Waschen auf."
+ ],
+ "wash_thumbs": [
+  "Den Daumen umfassen und drehen."
+ ],
+ "wash_title": [
+  "Händewaschen"
+ ],
+ "wash_wet": [
+  "Hände ins Wasser – platsch, platsch, platsch!"
+ ],
+ "wash_wrists": [
+  "Um das Handgelenk – das vergessen viele."
+ ]
+}

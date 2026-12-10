@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Osasun-irakaslea",
+ "description": "Higienea, mikrobioak, gaixotasuna eta botikak: eskuak garbitzeko laguna, mahukan eztul eta doministiku egitea, nola kutsatzen diren gaixotasunak, txertoak eta botikak heldu batengandik bakarrik. Inoiz ez dosirik ez diagnostikorik, beti nora deitu. Iturri daniarretan oinarritua: sundhed.dk, Sundhedsstyrelsen eta Statens Serum Institut. Itzulpen automatikoa, eta testuak oraindik ez ditu osasun-profesionalik berrikusi.",
+ "examples": [
+  "Orain eskuak garbituko ditugu.",
+  "Irakatsi osasunari buruz.",
+  "Hitz egin bakterioei eta birusei buruz.",
+  "Nola funtzionatzen du txerto batek?",
+  "Zenbat denboran garbitu behar dira eskuak?",
+  "Nori deitu behar diot gaixo nagoenean?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

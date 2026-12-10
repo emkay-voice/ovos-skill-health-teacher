@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Gezondheidsleraar",
+ "description": "Hygiëne, bacteriën, ziekte en medicijnen: een handenwasmaatje, hoesten en niezen in je mouw, hoe ziektes zich verspreiden, vaccins en medicijnen alleen van een volwassene. Nooit doseringen of diagnoses, altijd waar je kunt bellen. Gebaseerd op de Deense bronnen sundhed.dk, Sundhedsstyrelsen en Statens Serum Institut. Machinevertaald, en de teksten zijn nog niet nagekeken door zorgverleners.",
+ "examples": [
+  "Nu wassen we onze handen.",
+  "Leer me over gezondheid.",
+  "Vertel me over bacteriën en virussen.",
+  "Hoe werkt een vaccin?",
+  "Hoe lang moet je je handen wassen?",
+  "Wie moet ik bellen als ik ziek ben?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

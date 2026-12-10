@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre de salut",
+ "description": "Higiene, microbis, malaltia i medicaments: un company per rentar-se les mans, tossir i esternudar a la màniga, com s'encomanen les malalties, les vacunes i els medicaments només d'un adult. Mai dosis ni diagnòstics, sempre on trucar. Es basa en les fonts daneses sundhed.dk, Sundhedsstyrelsen i Statens Serum Institut. Traducció automàtica, i els textos encara no els ha revisat cap professional sanitari.",
+ "examples": [
+  "Ara ens rentem les mans.",
+  "Ensenya'm sobre salut.",
+  "Parla'm de bacteris i virus.",
+  "Com funciona una vacuna?",
+  "Quanta estona s'han de rentar les mans?",
+  "A qui truco quan estic malalt?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

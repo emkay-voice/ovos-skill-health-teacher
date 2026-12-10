@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre de saúde",
+ "description": "Hixiene, microbios, enfermidade e medicamentos: un compañeiro para lavar as mans, tusir e espirrar na manga, como se contaxian as enfermidades, as vacinas e os medicamentos só dun adulto. Nunca doses nin diagnósticos, sempre onde chamar. Baséase nas fontes dinamarquesas sundhed.dk, Sundhedsstyrelsen e Statens Serum Institut. Tradución automática, e os textos aínda non os revisou ningún profesional sanitario.",
+ "examples": [
+  "Agora lavamos as mans.",
+  "Apréndeme sobre saúde.",
+  "Fálame de bacterias e virus.",
+  "Como funciona unha vacina?",
+  "Canto tempo hai que lavar as mans?",
+  "A quen chamo cando estou enfermo?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

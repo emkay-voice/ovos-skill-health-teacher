@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-health-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
+ "package_name": "ovos-skill-health-teacher",
+ "pip_spec": "ovos-skill-health-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Profesor de salud",
+ "description": "Higiene, gérmenes, enfermedad y medicinas: un compañero para lavarse las manos, toser y estornudar en la manga, cómo se contagian las enfermedades, las vacunas y las medicinas solo de un adulto. Nunca dosis ni diagnósticos, siempre dónde llamar. Se basa en las fuentes danesas sundhed.dk, Sundhedsstyrelsen y Statens Serum Institut. Traducción automática, y los textos aún no los ha revisado ningún profesional sanitario.",
+ "examples": [
+  "Ahora nos lavamos las manos.",
+  "Enséñame sobre salud.",
+  "Háblame de bacterias y virus.",
+  "¿Cómo funciona una vacuna?",
+  "¿Cuánto tiempo hay que lavarse las manos?",
+  "¿A quién llamo cuando estoy enfermo?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "health",
+  "hygiene",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-health-teacher/main/icon.png"
+}

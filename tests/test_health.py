@@ -296,6 +296,32 @@ def test_a_dose_is_never_given_in_the_common_query(skill, monkeypatch, said):
     assert not re.search(r"\d", qa["answer"])
 
 
+def intent_lines(lang_, name):
+    with open(join(LOCALE, lang_, name), encoding="utf-8") as f:
+        return [l.strip() for l in f if l.strip() and "{" not in l and "(" not in l]
+
+
+@pytest.mark.parametrize("lang_", LANGS)
+def test_dose_and_am_i_ill_are_referred_in_every_language(skill, monkeypatch, lang_):
+    """The machine translated languages must refer too, not only Danish and English."""
+    lang(monkeypatch, lang_)
+    for name in ("medicine_question.intent", "sick_question.intent"):
+        for said in intent_lines(lang_, name):
+            qa = skill.answer_question(said)
+            assert qa and qa["conf"] == 1.0 and qa["then"] == "care", f"{lang_}: {said}"
+            assert not re.search(r"\d", qa["answer"]), f"{lang_}: {said}"
+
+
+@pytest.mark.parametrize("lang_", [l for l in LANGS if l not in OWN])
+def test_machine_translations_say_so(lang_):
+    with open(join(LOCALE, lang_, "skill.json"), encoding="utf-8") as f:
+        skill_json = json.load(f)
+    with open(join(LOCALE, lang_, "controlpanel.json"), encoding="utf-8") as f:
+        panel = json.load(f)
+    assert panel.get("health.not_reviewed"), lang_
+    assert skill_json["description"] != "", lang_
+
+
 @pytest.mark.parametrize("said", ["er jeg syg", "har jeg influenza", "har mit barn feber"])
 def test_am_i_ill_is_never_answered(skill, monkeypatch, said):
     lang(monkeypatch, "da-DK")

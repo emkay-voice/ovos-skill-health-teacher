@@ -1,0 +1,767 @@
+{
+ "care_after_hours": [
+  "Cuando el médico está cerrado, se puede llamar a {after_hours} al {after_hours_number}."
+ ],
+ "care_after_hours_find": [
+  "Cuando el médico está cerrado, se puede llamar a {after_hours}. El número está en {after_hours_find}."
+ ],
+ "care_after_hours_noline": [
+  "Cuando el médico está cerrado, se puede llamar a {after_hours}."
+ ],
+ "care_checked": [
+  "Comprobado {date} · {site}"
+ ],
+ "care_doctor": [
+  "El adulto puede llamar a vuestro médico de cabecera."
+ ],
+ "care_emergency": [
+  "Si alguien está en peligro ahora mismo, llama al {emergency}."
+ ],
+ "care_emergency_name": [
+  "Emergencias"
+ ],
+ "care_intro": [
+  "Si te pones malo o te haces daño, díselo a un adulto."
+ ],
+ "care_poison": [
+  "Si alguien ha tomado algo que no debía, llama a {poison} al {poison_number}."
+ ],
+ "care_title": [
+  "Dónde llamar"
+ ],
+ "close_hands_1": [
+  "¿Quieres practicar? Di «ahora nos lavamos las manos» y me lavo las manos contigo."
+ ],
+ "close_medicine_1": [
+  "Recuerda: medicinas solo de un adulto, y las preguntas sobre medicinas, a la farmacia o al médico."
+ ],
+ "close_medicine_safety_1": [
+  "Cuánta medicina hay que tomar está en la caja o en la receta. La farmacia o el médico responden preguntas sobre medicinas."
+ ],
+ "hint_being_sick": [
+  "Piensa en lo que necesita el cuerpo para curarse."
+ ],
+ "hint_clean": [
+  "Piensa en dónde se pueden esconder los gérmenes."
+ ],
+ "hint_doctor_vaccine": [
+  "Una vacuna ayuda a proteger el cuerpo."
+ ],
+ "hint_first_aid": [
+  "Lo primero siempre es buscar a un adulto."
+ ],
+ "hint_germs": [
+  "Las bacterias y los virus son muy, muy pequeños."
+ ],
+ "hint_hands": [
+  "Piensa en dónde se puede esconder la suciedad."
+ ],
+ "hint_immune": [
+  "El cuerpo tiene sus propios defensores."
+ ],
+ "hint_infections": [
+  "Piensa en cómo pasa de una persona a otra."
+ ],
+ "hint_medicine": [
+  "Los antibióticos funcionan contra las bacterias."
+ ],
+ "hint_medicine_safety": [
+  "Las medicinas solo te las da un adulto."
+ ],
+ "hint_sneeze": [
+  "Piensa en lo que toca la mano después."
+ ],
+ "hint_vaccines": [
+  "Una vacuna le enseña algo al cuerpo."
+ ],
+ "opt_a_friend": [
+  "un amigo"
+ ],
+ "opt_a_grownup": [
+  "un adulto"
+ ],
+ "opt_all_done": [
+  "ya ha terminado"
+ ],
+ "opt_bacteria": [
+  "bacteria"
+ ],
+ "opt_be_quiet": [
+  "hay que estar callado"
+ ],
+ "opt_broken": [
+  "las defensas están rotas"
+ ],
+ "opt_by_itself": [
+  "viene solo"
+ ],
+ "opt_call_emergency": [
+  "llamar para pedir ayuda"
+ ],
+ "opt_can_see": [
+  "sí"
+ ],
+ "opt_clean_plaster": [
+  "lavarlo bien y poner una tirita"
+ ],
+ "opt_clean_towel": [
+  "una toalla limpia para cada uno"
+ ],
+ "opt_colour": [
+  "le dan color a la sangre"
+ ],
+ "opt_cough_hands": [
+  "con la tos, los estornudos y las manos"
+ ],
+ "opt_defend": [
+  "defienden el cuerpo"
+ ],
+ "opt_eat_now": [
+  "comer enseguida"
+ ],
+ "opt_expensive": [
+  "son caras"
+ ],
+ "opt_fact": [
+  "realidad"
+ ],
+ "opt_false": [
+  "falso"
+ ],
+ "opt_free": [
+  "son gratis"
+ ],
+ "opt_get_grownup": [
+  "buscar a un adulto"
+ ],
+ "opt_go_anyway": [
+  "ir al colegio igualmente"
+ ],
+ "opt_how_to_use": [
+  "pone cómo se usa"
+ ],
+ "opt_in_hand": [
+  "en la mano"
+ ],
+ "opt_in_sleeve": [
+  "en la manga"
+ ],
+ "opt_just_plaster": [
+  "solo poner una tirita"
+ ],
+ "opt_keep_quiet": [
+  "guardárselo"
+ ],
+ "opt_leave_dirt": [
+  "dejar la tierra dentro"
+ ],
+ "opt_looks_nice": [
+  "es bonita"
+ ],
+ "opt_makes_sick": [
+  "para ponerse malos"
+ ],
+ "opt_many_viruses": [
+  "hay muchos virus del resfriado distintos"
+ ],
+ "opt_may_ask": [
+  "se pueden hacer preguntas"
+ ],
+ "opt_missing_spots": [
+  "se ha olvidado de los pulgares y de entre los dedos"
+ ],
+ "opt_myself": [
+  "yo solo"
+ ],
+ "opt_myth": [
+  "mito"
+ ],
+ "opt_never_others": [
+  "decir no gracias y contárselo a un adulto"
+ ],
+ "opt_palms_enough": [
+  "bastan las palmas"
+ ],
+ "opt_pharmacy_doctor": [
+  "la farmacia o el médico"
+ ],
+ "opt_play_on": [
+  "seguir jugando"
+ ],
+ "opt_protects": [
+  "para estar protegidos"
+ ],
+ "opt_quick_splash": [
+  "un chapuzón rápido"
+ ],
+ "opt_rest_drink": [
+  "descansar y beber algo"
+ ],
+ "opt_run_around": [
+  "correr todo el día"
+ ],
+ "opt_share_ok": [
+  "tomar la pastilla"
+ ],
+ "opt_shared_towel": [
+  "la grande está bien"
+ ],
+ "opt_soap_water": [
+  "agua y jabón"
+ ],
+ "opt_song_long": [
+  "lo que dura una canción corta"
+ ],
+ "opt_spirit_only": [
+  "gel hidroalcohólico"
+ ],
+ "opt_stay_home": [
+  "quedarse en casa"
+ ],
+ "opt_tell_grownup": [
+  "decírselo a un adulto"
+ ],
+ "opt_too_small": [
+  "no, es demasiado pequeño"
+ ],
+ "opt_trains": [
+  "entrena las defensas"
+ ],
+ "opt_true": [
+  "verdadero"
+ ],
+ "opt_try_one": [
+  "probar una"
+ ],
+ "opt_virus": [
+  "virus"
+ ],
+ "opt_wait_see": [
+  "esperar a ver"
+ ],
+ "opt_wash_after": [
+  "lavarse las manos"
+ ],
+ "opt_wash_first": [
+  "lavarse las manos primero"
+ ],
+ "opt_wash_tips": [
+  "también las yemas"
+ ],
+ "opt_water_grownup": [
+  "agua tibia y buscar a un adulto"
+ ],
+ "poison_emergency": [
+  "Si alguien se encuentra mal o no se despierta, llama al {emergency} ahora."
+ ],
+ "poison_heard": [
+  "Qué bien que lo digas. Busca a un adulto enseguida."
+ ],
+ "poison_line": [
+  "El adulto puede llamar a {poison} al {poison_number}. Ellos saben qué hacer."
+ ],
+ "poison_no_line": [
+  "El adulto puede llamar al médico y contar lo que ha pasado."
+ ],
+ "progress_none": [
+  "Todavía no hemos visto nada sobre salud, {name}."
+ ],
+ "progress_talked": [
+  "{name} y yo hemos visto {topics}."
+ ],
+ "q_after_nose": [
+  "Sofie se ha sonado la nariz. ¿Y ahora qué – lavarse las manos, o seguir jugando?"
+ ],
+ "q_antibiotics_cold": [
+  "Mito o realidad: los antibióticos curan el resfriado."
+ ],
+ "q_ask_doctor": [
+  "¿Se le pueden hacer preguntas al médico, o hay que estar callado?"
+ ],
+ "q_ask_who": [
+  "¿Quién puede decir cuánta medicina tomar – la farmacia o el médico, o un amigo?"
+ ],
+ "q_before_food": [
+  "Ida ha jugado en el jardín y ahora es hora de comer. ¿Debe lavarse las manos primero, o comer enseguida?"
+ ],
+ "q_big_burn": [
+  "Alguien se ha quemado mucho en una parte grande del brazo. ¿Se llama al {emergency}, o solo se pone una tirita?"
+ ],
+ "q_burn_water": [
+  "Asta se ha quemado el dedo con una olla caliente. ¿Qué se hace – poner el dedo bajo agua tibia corriendo y buscar a un adulto, o esperar a ver?"
+ ],
+ "q_chickenpox_once": [
+  "Verdadero o falso: la mayoría de quienes han pasado la varicela quedan inmunes toda la vida."
+ ],
+ "q_cold_cause": [
+  "Bacteria o virus: ¿qué causa el resfriado?"
+ ],
+ "q_cold_goes": [
+  "Verdadero o falso: un resfriado suele pasar solo."
+ ],
+ "q_cold_rest": [
+  "Lærke está resfriada. ¿Qué ayuda más al cuerpo – descansar y beber algo, o correr todo el día?"
+ ],
+ "q_forgotten_spots": [
+  "Noah solo se lava la parte de dentro de las manos. ¿Se ha olvidado de los pulgares y de entre los dedos, o ya ha terminado?"
+ ],
+ "q_found_pills": [
+  "Tu hermano pequeño ha encontrado una caja de pastillas en la mesa. ¿Qué haces – buscas a un adulto enseguida, o pruebas una?"
+ ],
+ "q_friends_medicine": [
+  "Freja tiene dolor de cabeza. Su amiga le dice: «Puedes tomar una de mis pastillas.» ¿Debe Freja decir no gracias y contárselo a un adulto, o tomar la pastilla?"
+ ],
+ "q_germs_see": [
+  "¿Se puede ver un virus con los ojos? No, es demasiado pequeño – ¿o sí?"
+ ],
+ "q_germs_spread": [
+  "¿Cómo pasa un resfriado de una persona a otra – con la tos, los estornudos y las manos, o viene solo?"
+ ],
+ "q_good_bacteria": [
+  "Verdadero o falso: todas las bacterias son peligrosas."
+ ],
+ "q_lice_dirty": [
+  "Verdadero o falso: solo te salen piojos si estás sucio."
+ ],
+ "q_many_colds": [
+  "¿Por qué uno puede resfriarse una y otra vez – porque hay muchos virus del resfriado distintos, o porque las defensas están rotas?"
+ ],
+ "q_memory_cells": [
+  "Verdadero o falso: el cuerpo puede recordar una enfermedad que ya ha tenido."
+ ],
+ "q_nails_dirt": [
+  "Clara tiene suciedad debajo de las uñas. ¿Debe lavarse también las yemas de los dedos, o bastan las palmas?"
+ ],
+ "q_own_towel": [
+  "En la clase hay una toalla grande que usan todos. ¿Es mejor una toalla limpia para cada uno, o la grande está bien?"
+ ],
+ "q_read_package": [
+  "¿Por qué el adulto lee la caja antes de darte una medicina – porque pone cómo se usa, o porque es bonita?"
+ ],
+ "q_sick_home": [
+  "Malte tiene fiebre y se encuentra mal. ¿Debe quedarse en casa, o ir al colegio igualmente?"
+ ],
+ "q_small_cut": [
+  "Sebastian se ha hecho un rasguño pequeño en la rodilla. ¿Cuál es el siguiente paso inteligente – lavarlo bien y poner una tirita, o dejar la tierra dentro?"
+ ],
+ "q_sneeze_where": [
+  "Emil va a estornudar. ¿Debe estornudar en la manga o en la mano?"
+ ],
+ "q_stomach_hands": [
+  "Cuando hay gastroenteritis – ¿hay que lavarse las manos con agua y jabón, o basta con gel hidroalcohólico?"
+ ],
+ "q_tell_grownup": [
+  "Oscar tiene dolor de barriga y se encuentra mal. ¿Debe decírselo a un adulto, o guardárselo?"
+ ],
+ "q_vaccine_free": [
+  "¿Cuánto cuestan las vacunas infantiles en Dinamarca – son gratis, o son caras?"
+ ],
+ "q_vaccine_others": [
+  "Verdadero o falso: las vacunas también pueden proteger a los bebés pequeños que aún no están vacunados."
+ ],
+ "q_vaccine_train": [
+  "¿Qué hace una vacuna – entrena las defensas, o te pone malo?"
+ ],
+ "q_vaccine_why": [
+  "¿Por qué se vacuna a los niños – para estar protegidos contra enfermedades, o para ponerse malos?"
+ ],
+ "q_wash_long": [
+  "¿Cuánto tiempo hay que frotar el jabón – lo que dura una canción corta, o solo un chapuzón rápido?"
+ ],
+ "q_white_cells": [
+  "¿Qué hacen los glóbulos blancos – defienden el cuerpo, o le dan color a la sangre?"
+ ],
+ "q_who_gives": [
+  "¿Quién te puede dar medicinas – un adulto, o puedes tomarlas tú solo?"
+ ],
+ "qa_antibiotics_cold": [
+  "No. Los antibióticos no funcionan contra el resfriado, porque el resfriado lo causan virus. Se pasa solo. Así lo explica la web danesa sundhed.dk."
+ ],
+ "qa_bacteria_virus": [
+  "Las bacterias y los virus pueden ponernos malos, pero muchas bacterias son buenas. Los antibióticos funcionan contra las bacterias, pero no contra los virus – por eso no curan el resfriado. Así lo explica la web danesa sundhed.dk."
+ ],
+ "qa_cold_spread": [
+  "Sí. El resfriado se contagia al toser, estornudar y sonarse la nariz – y mucho a través de las manos y las cosas. Así lo explica la web danesa sundhed.dk."
+ ],
+ "qa_offer_talk": [
+  "¿Hablamos más de {topic}?"
+ ],
+ "qa_offer_wash": [
+  "¿Me lavo las manos contigo?"
+ ],
+ "qa_vaccine_how": [
+  "Una vacuna entrena las defensas, para que el cuerpo pueda parar la enfermedad rápido si llega. Así lo explica la web danesa sundhed.dk."
+ ],
+ "qa_wash_long": [
+  "Frota el jabón entre 15 y 20 segundos – las palmas, el dorso de las manos, entre los dedos, alrededor de los pulgares, las yemas de los dedos y las muñecas. Después aclara y sécate. Así lo explica la autoridad sanitaria danesa Sundhedsstyrelsen."
+ ],
+ "refer_dose": [
+  "Eso te lo puede decir la farmacia o el médico – también está en la caja o en la receta. ¿Quieres el número?"
+ ],
+ "refer_dose_short": [
+  "Cuánta medicina hay que tomar te lo puede decir la farmacia o el médico – también está en la caja o en la receta."
+ ],
+ "refer_numbers": [
+  "Aquí tienes los números."
+ ],
+ "refer_sick": [
+  "No puedo decir si alguien está enfermo – el médico sí puede. Díselo a un adulto. ¿Quieres el número?"
+ ],
+ "refer_sick_short": [
+  "No puedo decir si alguien está enfermo – el médico sí puede. Díselo a un adulto."
+ ],
+ "step_why_after_nose": [
+  "Después de sonarte la nariz, te lavas las manos. Así el virus no se queda en ellas."
+ ],
+ "step_why_antibiotics_cold": [
+  "Mito. El resfriado lo causan virus, y los antibióticos no funcionan contra los virus."
+ ],
+ "step_why_ask_doctor": [
+  "Siempre se le puede preguntar al médico qué va a pasar, y por qué."
+ ],
+ "step_why_ask_who": [
+  "La farmacia o el médico. También está en la caja o en la receta."
+ ],
+ "step_why_before_food": [
+  "Antes de comer, te lavas las manos – sobre todo si has jugado fuera. Así la suciedad y los gérmenes no van a la comida."
+ ],
+ "step_why_big_burn": [
+  "Se llama al {emergency}. Una quemadura grande tiene que verla un médico enseguida."
+ ],
+ "step_why_burn_water": [
+  "Enseguida bajo agua tibia corriendo, mucho rato. Y buscar a un adulto."
+ ],
+ "step_why_chickenpox_once": [
+  "Verdadero. La mayoría pasa la varicela de pequeño y después queda inmune toda la vida."
+ ],
+ "step_why_cold_cause": [
+  "Un virus. El resfriado siempre lo causan virus."
+ ],
+ "step_why_cold_goes": [
+  "Verdadero. Un resfriado se pasa solo. No hay ninguna medicina que lo haga más corto."
+ ],
+ "step_why_cold_rest": [
+  "Descansar y beber algo. Así el cuerpo puede usar sus fuerzas para curarse."
+ ],
+ "step_why_forgotten_spots": [
+  "Los pulgares, entre los dedos y las yemas se olvidan a menudo. El jabón tiene que llegar a todas partes."
+ ],
+ "step_why_found_pills": [
+  "Buscar a un adulto enseguida. Si se ha tomado algo, el adulto llama para pedir ayuda."
+ ],
+ "step_why_friends_medicine": [
+  "No gracias, y contárselo a un adulto. Nunca se toman las medicinas de otra persona."
+ ],
+ "step_why_germs_see": [
+  "No. Las bacterias y los virus son demasiado pequeños para verlos."
+ ],
+ "step_why_germs_spread": [
+  "Con la tos, los estornudos y las manos. El resfriado lo causa un virus que se contagia."
+ ],
+ "step_why_good_bacteria": [
+  "Falso. Muchas bacterias son buenas y viven siempre en nosotros. Solo unas pocas nos ponen malos."
+ ],
+ "step_why_lice_dirty": [
+  "Falso. A cualquiera le pueden salir piojos, y el champú normal no los quita. Los piojos no tienen nada que ver con la suciedad."
+ ],
+ "step_why_many_colds": [
+  "Porque hay muchos virus del resfriado distintos. Te haces inmune a uno, pero no a los demás."
+ ],
+ "step_why_memory_cells": [
+  "Verdadero. El cuerpo guarda células de memoria para poder luchar más rápido la próxima vez."
+ ],
+ "step_why_nails_dirt": [
+  "Las yemas de los dedos y las uñas también. Ahí es donde se esconde la suciedad."
+ ],
+ "step_why_own_towel": [
+  "Lo mejor es una toalla limpia para cada uno. Una toalla que usan muchos puede repartir gérmenes."
+ ],
+ "step_why_read_package": [
+  "Porque pone cómo se usa la medicina. Eso se hace siempre primero."
+ ],
+ "step_why_sick_home": [
+  "Cuando estás enfermo, te quedas en casa hasta que te pones bien. Es bueno para ti – y los demás no se contagian."
+ ],
+ "step_why_small_cut": [
+  "Lavarlo bien y poner una tirita. Así no entran los gérmenes."
+ ],
+ "step_why_sneeze_where": [
+  "En la manga. La mano toca de todo después, y el virus se va con ella."
+ ],
+ "step_why_stomach_hands": [
+  "Agua y jabón. Con la gastroenteritis, el gel hidroalcohólico solo no basta."
+ ],
+ "step_why_tell_grownup": [
+  "Decírselo a un adulto. El adulto puede cuidarlo y decidir si hay que llamar al médico."
+ ],
+ "step_why_vaccine_free": [
+  "Son gratis. El programa de vacunación infantil se ofrece a todos los niños."
+ ],
+ "step_why_vaccine_others": [
+  "Verdadero. Cuando los mayores están vacunados, no contagian tan fácilmente a los pequeños."
+ ],
+ "step_why_vaccine_train": [
+  "Entrena las defensas, para que el cuerpo pueda parar la enfermedad rápido."
+ ],
+ "step_why_vaccine_why": [
+  "Para estar protegidos. La vacuna enseña al cuerpo a reconocer la enfermedad, para que pueda defenderse."
+ ],
+ "step_why_wash_long": [
+  "Frota el jabón entre 15 y 20 segundos. Una canción corta es un buen reloj."
+ ],
+ "step_why_white_cells": [
+  "Defienden el cuerpo. Los glóbulos blancos luchan contra las bacterias y los virus."
+ ],
+ "step_why_who_gives": [
+  "Un adulto. Las medicinas solo te las da un adulto."
+ ],
+ "subject": [
+  "salud"
+ ],
+ "talk_being_sick_1": [
+  "Cuando estás enfermo, el cuerpo está ocupado curándose. Entonces necesita descansar."
+ ],
+ "talk_being_sick_2": [
+  "Es bueno beber algo, por ejemplo agua."
+ ],
+ "talk_being_sick_3": [
+  "Cuando estás enfermo, te quedas en casa hasta que te pones bien, para no contagiar a los demás."
+ ],
+ "talk_being_sick_4": [
+  "Y tiene que haber un adulto que te cuide. Díselo siempre a un adulto cuando te encuentres mal."
+ ],
+ "talk_bye": [
+  "Gracias por hablar conmigo, {name}."
+ ],
+ "talk_clean_1": [
+  "Debajo de las uñas se puede esconder suciedad. Por eso, al lavarte las manos, también te lavas las yemas de los dedos y las uñas."
+ ],
+ "talk_clean_2": [
+  "Las manos se secan con una toalla limpia. Una toalla que usan muchos puede pasar gérmenes de uno a otro."
+ ],
+ "talk_clean_3": [
+  "Tampoco se comparte la cuchara, el tenedor ni el vaso con otros."
+ ],
+ "talk_clean_4": [
+  "Los piojos no tienen nada que ver con la suciedad. A cualquiera le pueden salir. Se contagian cuando las cabezas están juntas o cuando se comparte gorro, cepillo o peine."
+ ],
+ "talk_doctor_vaccine_1": [
+  "En el médico, el médico mira y escucha, y siempre puedes preguntar qué va a pasar."
+ ],
+ "talk_doctor_vaccine_2": [
+  "Una vacuna es un pinchazo pequeño que enseña al cuerpo a reconocer una enfermedad. Así el cuerpo puede defenderse si la enfermedad llega."
+ ],
+ "talk_doctor_vaccine_3": [
+  "En Dinamarca, a todos los niños se les ofrecen vacunas gratis contra varias enfermedades graves. Se llama el programa de vacunación infantil."
+ ],
+ "talk_doctor_vaccine_4": [
+  "Un pinchazo puede escocer un poco. Es totalmente normal que dé un poco de miedo – y darle la mano a un adulto."
+ ],
+ "talk_first_aid_1": [
+  "Una herida pequeña se lava con agua limpia y un poco de jabón suave. Después se pone una tirita."
+ ],
+ "talk_first_aid_2": [
+  "La tirita mantiene la herida limpia, para que no entren gérmenes."
+ ],
+ "talk_first_aid_3": [
+  "Si te has quemado, pon la zona enseguida bajo agua tibia corriendo – mucho rato, al menos 20 minutos. Y busca a un adulto."
+ ],
+ "talk_first_aid_4": [
+  "Con heridas grandes o quemaduras grandes se llama al {emergency}."
+ ],
+ "talk_germs_1": [
+  "Las bacterias y los virus son tan pequeños que no se pueden ver con los ojos."
+ ],
+ "talk_germs_2": [
+  "Muchas bacterias son buenas. Viven siempre en nosotros, por ejemplo en la barriga. Solo unas pocas bacterias y virus pueden ponernos malos."
+ ],
+ "talk_germs_3": [
+  "Pasan de una persona a otra cuando tosemos y estornudamos, y con las manos. Por eso ayuda lavarse las manos."
+ ],
+ "talk_germs_4": [
+  "El cuerpo sabe defenderse bien. Muchas veces te curas solo."
+ ],
+ "talk_hands_1": [
+  "Nos lavamos las manos para quitar la suciedad, las bacterias y los virus, para no ponernos malos – y no contagiar a otros."
+ ],
+ "talk_hands_2": [
+  "Te lavas las manos después del baño, antes de comer, después de sonarte, después de jugar fuera y cuando tienes las manos sucias."
+ ],
+ "talk_hands_3": [
+  "Primero agua en las manos, después jabón. El jabón se frota por todas partes: palmas, dorso, entre los dedos, alrededor de los pulgares, las yemas y las muñecas."
+ ],
+ "talk_hands_4": [
+  "El jabón se frota entre 15 y 20 segundos – lo que dura una canción corta. Después se aclara el jabón y te secas las manos."
+ ],
+ "talk_immune_1": [
+  "El cuerpo tiene su propia defensa contra las bacterias y los virus. Se llama sistema inmunitario."
+ ],
+ "talk_immune_2": [
+  "La piel es como un muro que deja fuera a los gérmenes. Por eso es importante mantener limpia una herida."
+ ],
+ "talk_immune_3": [
+  "Los glóbulos blancos son los defensores del cuerpo. Se fabrican en la médula de los huesos y luchan contra las bacterias y los virus."
+ ],
+ "talk_immune_4": [
+  "Cuando el cuerpo ha luchado contra una enfermedad, la recuerda. La próxima vez la defensa va más rápido."
+ ],
+ "talk_immune_5": [
+  "Después de un resfriado, eres inmune a ese virus en concreto – pero hay muchos otros."
+ ],
+ "talk_infections_1": [
+  "El resfriado lo causan virus. Se contagia con la tos, los estornudos y las manos, y suele pasar en una o dos semanas."
+ ],
+ "talk_infections_2": [
+  "La gripe también la causan virus. Por eso los antibióticos tampoco curan la gripe."
+ ],
+ "talk_infections_3": [
+  "La gastroenteritis se contagia por los vómitos y la diarrea, a través de las manos, las cosas y la comida. Lo más importante es beber suficiente. Y lavarse las manos con agua y jabón después del baño y antes de comer."
+ ],
+ "talk_infections_4": [
+  "La varicela es una enfermedad de niños con fiebre y granitos en la piel. Se contagia muy fácilmente, pero la mayoría de quienes la han pasado quedan inmunes toda la vida."
+ ],
+ "talk_infections_5": [
+  "Se evitan muchos contagios lavándose las manos, tosiendo y estornudando en la manga y quedándose en casa cuando estás enfermo."
+ ],
+ "talk_medicine_1": [
+  "Las medicinas pueden ser pastillas, jarabe o crema. El médico o la farmacia saben cuál conviene."
+ ],
+ "talk_medicine_2": [
+  "Cuánto hay que tomar está en la caja o en la receta – y cambia de un niño a otro. Los niños no son adultos pequeños."
+ ],
+ "talk_medicine_3": [
+  "Por eso un adulto siempre lee primero la caja y el prospecto. Si hay dudas, se pregunta a la farmacia o al médico."
+ ],
+ "talk_medicine_4": [
+  "Los antibióticos son medicinas contra las bacterias. No funcionan contra los virus – y por eso no curan el resfriado."
+ ],
+ "talk_medicine_5": [
+  "Si se toman antibióticos cuando no hace falta, las bacterias pueden hacerse resistentes. Entonces la medicina deja de funcionar."
+ ],
+ "talk_medicine_6": [
+  "Las medicinas solo te las da un adulto, y se guardan donde los niños pequeños no llegan."
+ ],
+ "talk_medicine_safety_1": [
+  "Las medicinas pueden ayudar cuando estás enfermo. Pero la medicina equivocada puede ser peligrosa."
+ ],
+ "talk_medicine_safety_2": [
+  "Por eso las medicinas solo te las da un adulto – nunca algo que encuentres tú."
+ ],
+ "talk_medicine_safety_3": [
+  "Nunca se toman las medicinas de otra persona. Son para quien se las ha dado el médico."
+ ],
+ "talk_medicine_safety_4": [
+  "Las medicinas se guardan donde los niños pequeños no llegan."
+ ],
+ "talk_sneeze_1": [
+  "Cuando toses y estornudas, salen gotitas. En ellas puede haber virus que se contagian."
+ ],
+ "talk_sneeze_2": [
+  "Por eso se tose y se estornuda en la manga – no en la mano. La mano toca después los pomos de las puertas y los juguetes."
+ ],
+ "talk_sneeze_3": [
+  "Después de sonarte la nariz, te lavas las manos."
+ ],
+ "talk_sneeze_4": [
+  "Cuando estás enfermo, te quedas en casa, para no contagiar a los demás."
+ ],
+ "talk_start": [
+  "Hablemos de {topic}, {name}."
+ ],
+ "talk_vaccines_1": [
+  "Una vacuna entrena las defensas. Si el cuerpo se encuentra después con la enfermedad de verdad, puede fabricar anticuerpos rápido y pararla antes de que te pongas malo."
+ ],
+ "talk_vaccines_2": [
+  "En Dinamarca, a todos los niños se les ofrecen vacunas gratis en el programa de vacunación infantil – desde muy pequeños hasta los 12 años más o menos."
+ ],
+ "talk_vaccines_3": [
+  "El programa protege, entre otras, contra el sarampión, las paperas, la rubéola, la tos ferina, el tétanos y la polio."
+ ],
+ "talk_vaccines_4": [
+  "Las vacunas no solo protegen al que se vacuna. También protegen a los que están cerca, por ejemplo a los bebés muy pequeños."
+ ],
+ "topic_being_sick": [
+  "estar enfermo"
+ ],
+ "topic_clean": [
+  "uñas, pelo y toallas"
+ ],
+ "topic_doctor_vaccine": [
+  "el médico y las vacunas"
+ ],
+ "topic_first_aid": [
+  "un poco de primeros auxilios"
+ ],
+ "topic_germs": [
+  "bacterias y virus"
+ ],
+ "topic_hands": [
+  "las manos y lavarse las manos"
+ ],
+ "topic_immune": [
+  "el sistema inmunitario"
+ ],
+ "topic_infections": [
+  "contagios y enfermedades"
+ ],
+ "topic_medicine": [
+  "medicinas y antibióticos"
+ ],
+ "topic_medicine_safety": [
+  "medicinas y seguridad"
+ ],
+ "topic_sneeze": [
+  "toser y estornudar"
+ ],
+ "topic_unknown": [
+  "No conozco ese tema. Puedo hablar de {topics}."
+ ],
+ "topic_vaccines": [
+  "cómo funcionan las vacunas"
+ ],
+ "wash_backs": [
+  "En el dorso de la mano – primero una, luego la otra."
+ ],
+ "wash_between": [
+  "Entrelaza los dedos – lava bien entre ellos."
+ ],
+ "wash_done": [
+  "¡Listo! Ya tienes las manos limpias. ¡Muy bien!"
+ ],
+ "wash_dry": [
+  "Y sécalas bien con una toalla limpia."
+ ],
+ "wash_left": [
+  "{left} s"
+ ],
+ "wash_nails": [
+  "Las yemas en la palma – rasca, rasca, rasca."
+ ],
+ "wash_palms": [
+  "Frota, frota, frota – palma con palma."
+ ],
+ "wash_rinse": [
+  "Aclara el jabón bajo el agua."
+ ],
+ "wash_soap": [
+  "Un poco de jabón – ¡vamos allá!"
+ ],
+ "wash_start": [
+  "¡Ven, nos lavamos las manos juntos! Canta conmigo si quieres."
+ ],
+ "wash_stopped": [
+  "Vale, paramos de lavarnos."
+ ],
+ "wash_thumbs": [
+  "Agarra el pulgar y gíralo."
+ ],
+ "wash_title": [
+  "Lavado de manos"
+ ],
+ "wash_wet": [
+  "Las manos al agua – chof, chof, chof!"
+ ],
+ "wash_wrists": [
+  "Alrededor de la muñeca – muchos se olvidan."
+ ]
+}
