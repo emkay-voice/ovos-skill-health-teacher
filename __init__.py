@@ -168,17 +168,12 @@ class HealthTeacherSkill(TeacherSkill):
         return a
 
     def care_answer(self, poison: bool = False) -> Answer:
-        """Who to call, a line each, with the emergency number big on the board
-        and where and when it was checked under it."""
-        r, care = self._teacher().renderer, self.care()
-        lines = care_lines(r, care, poison)
-        # one drawing for the whole answer: the emergency number's card (a card per number:
-        # emkay-voice/ovos-teacher-core#61)
-        cards = [d for _, _, d in lines if d]
-        card = next((d for d in cards if d["number"] == care.get("emergency")), cards[0] if cards else None)
-        a = Answer(r.pair("care_title")[1], kind="care_poison" if poison else "care", conf=0.95, drawing=card)
-        for said, written, _ in lines:
-            a.add((said, written))
+        """Who to call, a line each – and each number's card beside its line,
+        big, with where and when it was checked under it."""
+        r = self._teacher().renderer
+        a = Answer(r.pair("care_title")[1], kind="care_poison" if poison else "care", conf=0.95)
+        for said, written, card in care_lines(r, self.care(), poison):
+            a.add((said, written), drawing=card)
         return a
 
     def then_care(self, data: dict):

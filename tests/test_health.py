@@ -450,12 +450,14 @@ def test_no_numbers_without_a_yes(skill, monkeypatch):
     assert "Vil du have nummeret?" in text and "1 1 2" not in text
 
 
-def test_the_numbers_have_the_emergency_card(skill, monkeypatch):
+def test_each_number_has_its_card(skill, monkeypatch):
+    """teacher-core's drawing per line: the card of the number said, while it is said."""
     lang(monkeypatch, "da-DK", "DK", "84")
     skill.handle_care_numbers(Message("x", {}))
-    drawing = skill.boards[-1]["drawing"]
-    assert drawing["kind"] == "number" and drawing["number"] == "112" and drawing["checked_label"]
-    assert len(skill.boards[-1]["lines"]) >= 3
+    cards = [b["drawing"]["number"] for b in skill.boards if b.get("drawing")]
+    assert "112" in cards and len(set(cards)) >= 2
+    assert all(b["drawing"]["checked_label"] for b in skill.boards if b.get("drawing"))
+    assert skill.boards[0]["drawing"] is None                  # "if you get ill, tell a grown-up": no card
 
 
 def test_yes_to_a_talk_offer_starts_the_talk(skill, monkeypatch):
