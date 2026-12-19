@@ -1,0 +1,13 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.jamband.background.start:
+    when: A little background tune from the jam band, if it is installed and the setting is on
+    data: '{intro, lang, parts, source, steady, style, tempo, tune, volume}'
+  ovos.jamband.background.stop:
+    when: stops the jam band's background music
+    data: '{finish, source}'
+listens:
+  ovos.jamband.background.start.response:
+    does: 'the jam band''s answer: whether background music started'
